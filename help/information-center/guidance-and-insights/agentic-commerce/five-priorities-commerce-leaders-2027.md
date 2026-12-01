@@ -2,7 +2,6 @@
 title: 'Agentic Commerce 2027: Fünf Schwerpunkte für Commerce Leaders'
 description: Weiterleitungsanleitungen für Marken, die sich auf KI-gestütztes Einkaufen vorbereiten und die Datenbereitschaft, Auffindbarkeit, Infrastruktur, Messung und Experimentierung abdecken.
 role: Leader
-recommendations: noCatalog
 autotag-review: '2026-11-13T23:51:37.941Z'
 TQID: 'https://experienceleague.adobe.com/CpeVDHdshsRznMyA0kj851-vvNbrPGbgdW2ZFMc8KlA'
 product_v2:
@@ -30,7 +29,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: fce1883288916620e0574412e01d67bad84309f5
+source-git-commit: 0b8e355a8131e5b7e2f2e6b83e825cc06f245e9c
 workflow-type: tm+mt
 source-wordcount: '1165'
 ht-degree: 0%
@@ -38,7 +37,7 @@ ht-degree: 0%
 
 # Agentischer Handel im Jahr 2027: fünf Prioritäten für führende Unternehmen
 
-![Fünf nummerierte Prioritäten für führende Unternehmen in einem vertikalen Zeitrahmen: Datenbereitschaft, Auffindbarkeit, Infrastruktur, Messung und Experimentieren](../../assets/guidance-and-insights/agentic-commerce-five-priorities-2027-hero.svg "Fünf Prioritäten für führende Unternehmen im Jahr 2027"){width="800"}
+![Fünf nummerierte Prioritäten für führende Unternehmen in einem vertikalen Zeitrahmen: Datenbereitschaft, Auffindbarkeit, Infrastruktur, Messung und Experimentieren](../../assets/guidance-and-insights/agentic-commerce-five-priorities-2027-hero.svg "Fünf Prioritäten für führende Unternehmen in 2027"){width="800"}
 
 <table style="table-layout:auto">
 <tr style="border: 0;">
@@ -88,7 +87,7 @@ Strukturierte Produktinformationen, barrierefreie Inhalte, genaue Verfügbarkeit
 
 >[!BEGINSHADEBOX]
 
-**Die Chance:** Kundinnen und Kunden beim Kauf von Journey früher zu erreichen und neue Möglichkeiten zu schaffen, sich mit Kundinnen und Kunden außerhalb Ihrer eigenen Storefront auszutauschen.
+**Die Chance:** Erreichen Sie Kunden früher im Kauf-Journey und erstellen Sie neue Möglichkeiten, sich mit Kunden außerhalb Ihrer eigenen Storefront zu vernetzen.
 
 >[!ENDSHADEBOX]
 
@@ -106,7 +105,7 @@ Technologien wie das Model Context Protocol (MCP) helfen dabei, Möglichkeiten f
 
 >[!BEGINSHADEBOX]
 
-**Die Chance:** Erstellen Sie vernetztere Einkaufserlebnisse, die die Reibungspunkte zwischen Produktsuche und -kauf reduzieren und gleichzeitig angemessene Sicherheit, Governance und Kundenkontrolle beibehalten.
+**Die Gelegenheit:** Erstellen Sie vernetztere Einkaufserlebnisse, die die Reibungspunkte zwischen Produkterkennung und Kauf reduzieren und gleichzeitig angemessene Sicherheit, Governance und Kundenkontrolle beibehalten.
 
 >[!ENDSHADEBOX]
 
@@ -122,7 +121,7 @@ Dazu kann die Überwachung der Produktsichtbarkeit in KI-generierten Empfehlunge
 
 >[!BEGINSHADEBOX]
 
-**Die Chance:** Verschaffen Sie sich ein klareres Verständnis für neue Shopping-Journey und erkennen Sie, wo KI-gesteuerte Erlebnisse geschäftlichen Nutzen schaffen.
+**Die Chance:** Verschaffen Sie sich ein genaueres Verständnis für neue Shopping-Journey und erkennen Sie, wo KI-gesteuerte Erlebnisse geschäftlichen Wert schaffen.
 
 >[!ENDSHADEBOX]
 
@@ -138,7 +137,7 @@ Diese Experimente können Teams dabei helfen, Kundenerwartungen zu verstehen, M�
 
 >[!BEGINSHADEBOX]
 
-**Die Chance:** Nutzen Sie neue KI-Funktionen für praktische Kundenerlebnisse und schaffen Sie eine Grundlage für zukünftige Innovationen.
+**Die Gelegenheit:** Wandeln Sie neue KI-Funktionen in praktische Kundenerlebnisse um und schaffen Sie gleichzeitig eine Grundlage für zukünftige Innovationen.
 
 >[!ENDSHADEBOX]
 
@@ -166,12 +165,12 @@ Bei der Zukunft des Handels geht es nicht nur darum, wo die Kunden einkaufen. Es
 
 >[!BEGINSHADEBOX]
 
-**Bereit, Ihr Unternehmen für KI-gestützten Handel vorzubereiten?**
+**Sind Sie bereit, Ihr Unternehmen für KI-gestützten Handel vorzubereiten?**
 
-[Erkunden Sie Adobe Commerce as a Cloud Service](https://business.adobe.com/de/products/commerce.html) und entdecken Sie, wie Adobe Ihnen dabei helfen kann, vernetztere, intelligentere Einkaufserlebnisse zu schaffen.
+[Erkunden Sie Adobe Commerce as a Cloud Service](https://business.adobe.com/de/products/commerce.html) und erfahren Sie, wie Sie mit Adobe vernetztere, intelligentere Einkaufserlebnisse erstellen können.
 
 >[!ENDSHADEBOX]
 
 ## Ergänzende Leitlinien
 
-* [Entwerfen einer Commerce-Plattform für Käufer und KI](architectural-foundations-agentic-commerce.md)Agenten - Erfahren Sie, wie Sie Personen und KI-Agenten aus einer einzigen Datenquelle bedienen können.
+* [Eine Commerce-Plattform für Käufer und KI-Agenten entwerfen](architectural-foundations-agentic-commerce.md): Erfahren Sie, wie Sie Personen und KI-Agenten aus einer einzigen Datenquelle bedienen können.
