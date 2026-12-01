@@ -16,8 +16,8 @@ ht-degree: 3%
 - [Voraussetzungen](prerequisites.md)
 - Katalog verbinden {#connect}
   - [Verbindungspfad auswählen](connect-to-abv/overview.md)
-  - [ [!DNL Adobe Commerce] Katalog verbinden](connect-to-abv/cloud-on-prem.md)
-  - [ [!DNL Adobe Commerce Optimizer] Katalog verbinden](connect-to-abv/optimizer.md)
+  - [&#x200B; [!DNL Adobe Commerce] Katalog verbinden](connect-to-abv/cloud-on-prem.md)
+  - [&#x200B; [!DNL Adobe Commerce Optimizer] Katalog verbinden](connect-to-abv/optimizer.md)
   - Verbinden eines Commerce-Katalogs eines Drittanbieters {#third-party}
     - [Funktionsweise der Integration von Drittanbietern](connect-to-abv/third-party/overview.md)
     - [Katalogdaten vorbereiten](connect-to-abv/third-party/prepare-catalog-data.md)
