@@ -167,7 +167,7 @@ Bei der Zukunft des Handels geht es nicht nur darum, wo die Kunden einkaufen. Es
 
 **Sind Sie bereit, Ihr Unternehmen für KI-gestützten Handel vorzubereiten?**
 
-[Erkunden Sie Adobe Commerce as a Cloud Service](https://business.adobe.com/products/commerce.html) und erfahren Sie, wie Sie mit Adobe vernetztere, intelligentere Einkaufserlebnisse erstellen können.
+[Erkunden Sie Adobe Commerce as a Cloud Service](https://business.adobe.com/de/products/commerce.html) und erfahren Sie, wie Sie mit Adobe vernetztere, intelligentere Einkaufserlebnisse erstellen können.
 
 >[!ENDSHADEBOX]
 
