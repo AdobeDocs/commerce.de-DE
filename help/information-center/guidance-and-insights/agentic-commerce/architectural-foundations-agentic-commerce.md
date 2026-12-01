@@ -2,7 +2,6 @@
 title: Entwerfen einer Commerce-Plattform für Käufer und KI-Agenten
 description: Erfahren Sie, wie Sie eine Commerce-Plattform aufbauen, die menschlichen Käufern und KI-Agenten aus einer einzigen Datenquelle dient, von der Kataloggestaltung und MCP bis zur Telemetrie.
 role: Developer, Leader
-recommendations: noCatalog
 autotag-review: '2026-10-20T20:32:40.424Z'
 TQID: 'https://experienceleague.adobe.com/ub4oTxr4IfLGgqqz0S1npY-sn0FZb3mKq-GdjD9eDjI'
 product_v2:
@@ -49,7 +48,7 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 885ac15bc30ac9d9fe9ab416db7fdbfcad0ff026
+source-git-commit: 0b8e355a8131e5b7e2f2e6b83e825cc06f245e9c
 workflow-type: tm+mt
 source-wordcount: '1323'
 ht-degree: 0%
@@ -57,7 +56,7 @@ ht-degree: 0%
 
 # Entwerfen einer Commerce-Plattform für Käufer und KI-Agenten
 
-![Hero-Illustration einer agentischen Commerce-Plattform, auf der Menschen und KI-Agenten mit einer einzigen Quelle der Wahrheit interagieren](../../assets/guidance-and-insights/agentic-commerce-hero.png "Die architektonischen Grundlagen einer agentischen Commerce-Plattform"){width="800"}
+![Heroische Illustration einer agentischen Commerce-Plattform, auf der Menschen und KI-Agenten mit einer einzigen Quelle der Wahrheit interagieren](../../assets/guidance-and-insights/agentic-commerce-hero.png "Die architektonischen Grundlagen einer agentischen Commerce-Plattform"){width="800"}
 
 <table style="table-layout:auto">
 <tr style="border: 0;">
@@ -73,17 +72,17 @@ Doch wenn es Zeit ist, einen Kauf abzuschließen, bevorzugen die Kunden immer no
 
 Wichtig ist, dass KI in dieser Phase nicht verschwindet. Wenn Kundinnen und Kunden in die Storefront einer Marke gelangen, kann die agentische KI das Erlebnis verbessern, indem sie die Produktauswahl führt, Empfehlungen in Echtzeit personalisiert, Einwände beantwortet, ergänzende Elemente bündelt und den Checkout optimiert. In diesen vertrauenswürdigen Umgebungen wird KI zu einem Konversionsbeschleuniger, was die Abschlussraten verbessert und den durchschnittlichen Bestellwert erhöht.
 
-Um in dieser neuen Landschaft wettbewerbsfähig zu bleiben, benötigen Unternehmen eine Commerce-**, die strukturiert, verwaltet und für den menschlichen und Agentenkonsum optimiert**. Adobe Commerce ist für diesen Wandel konzipiert und die folgenden Grundsätze beschreiben, was erforderlich ist, um wirklich bereit für den Agenten zu sein.
+Um in dieser neuen Landschaft wettbewerbsfähig zu bleiben, benötigen Unternehmen eine Commerce-Basis, die **strukturiert, verwaltet und für den menschlichen und agenten Verbrauch optimiert ist**. Adobe Commerce ist für diesen Wandel konzipiert und die folgenden Grundsätze beschreiben, was erforderlich ist, um wirklich bereit für den Agenten zu sein.
 
 ## Eine Commerce-Architektur, die für zwei Zielgruppen erstellt wurde
 
 ![Abbildung mit Storefronts und Apps für Menschen auf der linken Seite und Chat-Assistenten und autonomen Agenten auf der rechten Seite, die beide aus einem zentralen Commerce-Kern von Produkten, Preisen, Inventar, Werbeaktionen, Warenkorb und Checkout stammen, der über APIs und MCP verfügbar gemacht wird](../../assets/guidance-and-insights/agentic-commerce-foundational-model.png){width="800" zoomable="yes"}
 
-*Was Kunden sehen und was Agenten konsumieren, bleibt konsistent, präzise und markenintern.*
+*Was Kunden sehen und was Agenten konsumieren, bleibt konsistent, präzise und markenbezogen.*
 
 Der moderne Commerce-Stack muss jetzt zwei gleichermaßen wichtige Zielgruppen bedienen: Personen und KI-Agenten. Menschlich orientierte Erlebnisse wie Storefronts und Apps bleiben für die Interaktion, den Markenausdruck und die Kundenloyalität unverzichtbar. Daneben gibt es jedoch eine sich schnell ausbreitende Oberfläche, die auf die Agenten zugeschnitten ist: maschinenlesbare Endpunkte, die LLMs und autonome Agenten mit strukturierten Fakten, verwalteten Inhalten und Transaktionsfunktionen versorgen.
 
-Agenten erzielen die beste Leistung bei der Arbeit mit sauberen, strukturierten Daten, die über vorhersehbare APIs bereitgestellt werden, anstatt zu versuchen, JavaScript zu interpretieren oder Geschäftsregeln aus Präsentationsebenen abzuleiten. Das bedeutet, dass Produktspezifikationen, Preise, Verfügbarkeit und Werbelogik als adressierbare Ressourcen vorhanden sein müssen, die über APIs und standardisierte Schnittstellen wie MCP-Server bereitgestellt werden. Wenn sowohl für Menschen als auch für Agenten bestimmte Oberflächen aus derselben zugrunde liegenden Wahrheitsquelle schöpfen, stellen Marken sicher, dass das, was Kunden sehen und was Agenten konsistent, genau und markenintern konsumieren.
+Agenten erzielen die beste Leistung bei der Arbeit mit sauberen, strukturierten Daten, die über vorhersehbare APIs bereitgestellt werden, anstatt zu versuchen, JavaScript zu interpretieren oder Geschäftsregeln aus Präsentationsebenen abzuleiten. Das bedeutet, dass Produktspezifikationen, Preise, Verfügbarkeit und Werbelogik als adressierbare Ressourcen vorhanden sein müssen, die über APIs und standardisierte Schnittstellen wie MCP-Server bereitgestellt werden. Wenn sowohl für Menschen als auch für Agenten bestimmte Oberflächen aus derselben zugrunde liegenden Quelle der Wahrheit schöpfen, stellen Marken sicher, dass das, was Kunden sehen und was Agenten konsistent, genau und markenintern konsumieren.
 
 Diese Architektur mit zwei Oberflächen bildet die Grundlage für den agentischen Handel.
 
@@ -91,7 +90,7 @@ Diese Architektur mit zwei Oberflächen bildet die Grundlage für den agentische
 
 ![Diagramm mit strukturierten Produktentitäten (SKUs, Attribute, Varianten, Bundles, Preise und Verfügbarkeit), die von Katalogebenen und Richtlinien geformt und dann über Katalogansichten an eine MarkenStorefront, einen Marktplatz, einen Partner-Feed, eine Mobile App und eine KI- oder Agentenoberfläche bereitgestellt werden](../../assets/guidance-and-insights/agentic-commerce-agent-interaction.png){width="800" zoomable="yes"}
 
-*Eine kontrollierte Quelle der Wahrheit, geformt pro Kanal, ohne jemals die Produktdaten zu verzerren.*
+*Eine geregelte Quelle der Wahrheit, geformt pro Kanal, ohne die Produktdaten zu verzerren.*
 
 Der Katalog bildet den Kern des agenten Handels. Sie muss für Maschinen strukturiert, auf Konformität ausgelegt und flexibel genug sein, um die gesamte Bandbreite an menschlichen und agenten Interaktionen zu unterstützen. Das Katalogmodell von Adobe Commerce, das auf Katalogansichten, Richtlinien, Ebenen und strukturierten Produktentitäten basiert, ist für diese Zukunft konzipiert.
 
@@ -103,7 +102,7 @@ Katalogansichten definieren, wo und wie Produktdaten bereitgestellt werden, sei 
 
 *MCP standardisiert, wie Agenten Aktionen in natürlicher Absicht anfordern, und Adobe Commerce führt sie als gesteuerte, deterministische Aktionen aus.*
 
-Damit Agent Commerce End-to-End funktioniert, müssen E-Commerce-Plattformen standardisierte Protokolle unterstützen, die es Agenten ermöglichen, Aktionen sicher auszuführen, wie z. B. Warenkorberstellung, Checkout-Initiierung, Zahlungsorchestrierung, Inventarvalidierung, Promotions und Rücksendungen.
+Damit Agent Commerce End-to-End funktioniert, müssen E-Commerce-Plattformen standardisierte Protokolle unterstützen, die es Agenten ermöglichen, Aktionen sicher auszuführen, z. B. Warenkorberstellung, Checkout-Initiierung, Zahlungsorchestrierung, Inventarvalidierung, Promotions und Rücksendungen.
 
 Durch native Unterstützung des Model Context Protocol (MCP) strukturiert und stellt Adobe Commerce-Funktionen auf eine Weise bereit, die LLMs konsistent interpretieren können. MCP standardisiert, wie Produktdaten, Geschäftsregeln und Transaktionskontext LLMs präsentiert werden, um sicherzustellen, dass Agenten zuverlässig über sie reden können, während Unternehmen Governance und Kontrolle behalten. Mit dem Commerce MCP können Unternehmen benutzerdefinierte agentische Erlebnisse wie Einkaufsassistenten, die Erstellung von Agentenkörben, Support-Agenten und vieles mehr erstellen.
 
@@ -134,4 +133,4 @@ E-Commerce ist nicht mehr auf Storefronts und Suchergebnisse beschränkt. LLMs u
 * [Richtlinien](/help/optimizer/setup/policies.md)
 * [Entwickler-Tools für KI-Codierung für Adobe Commerce App Builder](/help/cloud-service/migration/coding-tools.md)
 * [Commerce-APIs](../../apis/commerce-apis.md)
-* [Commerce Developer Agent-Wiedergabeliste](https://experienceleague.adobe.com/de/playlists/commerce-developer-agent) - Sehen Sie sich technische Videos zum Einrichten und Verwenden des Commerce Developer Agent an.
+* [Commerce Developer Agent-Playlist](https://experienceleague.adobe.com/en/playlists/commerce-developer-agent) - Sehen Sie sich technische Videos zum Einrichten und Verwenden des Commerce Developer Agent an.

@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Security
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 885ac15bc30ac9d9fe9ab416db7fdbfcad0ff026
+source-git-commit: 36290545f5b405f0ab8d0e75da8758a16047348d
 workflow-type: tm+mt
-source-wordcount: '265'
+source-wordcount: '288'
 ht-degree: 0%
 ---
 
@@ -57,8 +57,9 @@ Entwickelnde, Architekten, technische Leiter, Commerce-Strategen und Business-Te
 
 ## Exploring starten
 
-- [Entwerfen einer Commerce-Plattform für Käufer und KI](agentic-commerce/architectural-foundations-agentic-commerce.md)Agenten - Erfahren Sie, wie Sie Personen und KI-Agenten aus einer einzigen Datenquelle bedienen können. Der Artikel behandelt einen Katalog für maschinelles Denken, das Model Context Protocol (MCP) und Open Agent Commerce-Protokolle sowie die Telemetrie, die zeigt, wie Agenten Ihre Marke repräsentieren.
-- [Agentischer Handel im Jahr 2027: fünf Prioritäten für Commerce-](agentic-commerce/five-priorities-commerce-leaders-2027.md) - Vorbereitung auf KI-gestütztes Einkaufen mit Prioritäten für Produktdaten, Auffindbarkeit, Infrastruktur, Messung und Experimentieren.
-- [Verbessern Sie die Produkterkennung mit der Adobe Commerce Live Search](catalog-management/improve-product-discovery-live-search.md) - Erfahren Sie, wie Sie Suchleistungseinblicke und semantische Suche verwenden können, um Kundinnen und Kunden bei der Suche nach relevanten Produkten zu unterstützen.
+- [Eine Commerce-Plattform für Käufer und KI-Agenten entwerfen](agentic-commerce/architectural-foundations-agentic-commerce.md): Erfahren Sie, wie Sie Personen und KI-Agenten aus einer einzigen Datenquelle bedienen können. Der Artikel behandelt einen Katalog für maschinelles Denken, das Model Context Protocol (MCP) und Open Agent Commerce-Protokolle sowie die Telemetrie, die zeigt, wie Agenten Ihre Marke repräsentieren.
+- [Agent Commerce im Jahr 2027: Fünf Prioritäten für Commerce-Führungskräfte](agentic-commerce/five-priorities-commerce-leaders-2027.md) - Vorbereiten auf KI-gestütztes Einkaufen mit Prioritäten für Produktdaten, Auffindbarkeit, Infrastruktur, Messung und Experimentieren.
+- [Produkterkennung auf KI-Oberflächen](agentic-commerce/product-discovery-ai-surfaces.md): Erfahren Sie, wie barrierefreie Produktfakten und kundenorientierte Kataloginhalte KI-Systemen helfen, Produkte zu entdecken, zu verstehen und zu empfehlen.
+- [Verbessern Sie die Produkterkennung mit der Adobe Commerce Live Search](catalog-management/improve-product-discovery-live-search.md). Erfahren Sie, wie Sie mit Einblicken in die Suchleistung und semantischer Suche Kundinnen und Kunden dabei unterstützen, relevante Produkte zu finden.
 
 Artikel werden diesem Abschnitt bei ihrer Veröffentlichung hinzugefügt. Schauen Sie zurück auf Expertenperspektiven, Implementierungsstrategien und Empfehlungen, die Sie sofort nutzen können.
