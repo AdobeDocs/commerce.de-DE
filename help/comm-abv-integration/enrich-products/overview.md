@@ -15,7 +15,7 @@ Nachdem Sie [einen Commerce-Katalog verbunden haben](../connect-to-abv/overview.
 | Opportunity | Funktion | Wohin genehmigte Änderungen gehen |
 | --- | --- | --- |
 | [Produktkatalog-Anreicherung](enrich-product-catalog.md) | Schlägt klarere Produktnamen und Beschreibungen vor, wenn die Kopie dünn, vage oder inkonsistent ist. | Ihr Katalog. Das Ziel hängt von Ihrer [Katalogquelle](../overview.md#supported-sources) ab. |
-| [Anreicherung der Produktdetailseite](enrich-product-detail-pages.md) | kennzeichnet Produktdetails, auf die KI-Agenten nicht in der Storefront zugreifen können. | Bereitstellung für KI-Agenten am CDN-Edge durch [Optimierung bei Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview). Die Storefront mit Einkaufsbummel ist unverändert. |
+| [Anreicherung der Produktdetailseite](enrich-product-detail-pages.md) | kennzeichnet Produktdetails, auf die KI-Agenten nicht in der Storefront zugreifen können. | Bereitstellung für KI-Agenten am CDN-Edge durch [Optimierung bei Edge](https://experienceleague.adobe.com/de/docs/brand-visibility/using/resources/optimize-at-edge/overview). Die Storefront mit Einkaufsbummel ist unverändert. |
 
 ## Commerce-Opportunities öffnen {#open-opportunities}
 
@@ -48,4 +48,4 @@ Ein bereitgestellter Katalogvorschlag wird als **[!UICONTROL Stale]** gekennzeic
 
 <!-- TBD (SME): Confirm which view Stale suggestions appear in, and whether Stale also applies to PDP enrichment. -->
 
-Informationen zu Überprüfungs-, Bereitstellungs- und Rollback-Schritten in der [!DNL Adobe Brand Visibility]-Benutzeroberfläche finden Sie in der Dokumentation zu [[!DNL Adobe Brand Visibility] Opportunities](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog).
+Informationen zu Überprüfungs-, Bereitstellungs- und Rollback-Schritten in der [!DNL Adobe Brand Visibility]-Benutzeroberfläche finden Sie in der Dokumentation zu [[!DNL Adobe Brand Visibility] Opportunities](https://experienceleague.adobe.com/de/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog).

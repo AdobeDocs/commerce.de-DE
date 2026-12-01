@@ -28,7 +28,7 @@ Im Rahmen der Möglichkeit zur Produktkataloganreicherung werden Produkte gefund
 
 <!-- TBD (SME): The previous draft said "Catalog Agent uses product data available through Adobe Commerce Optimizer." Confirm whether "Catalog Agent" is a user-facing name worth introducing, and whether the data source is Adobe Commerce Optimizer for all catalog sources. -->
 
-Informationen zur Überprüfung und Bereitstellung von Vorschlägen finden Sie unter [Produktkatalog anreichern](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog) in der [!DNL Adobe Brand Visibility]-Dokumentation. Auf dieser Seite wird erläutert, was nach der Bereitstellung in Ihrem Katalog geschieht.
+Informationen zur Überprüfung und Bereitstellung von Vorschlägen finden Sie unter [Produktkatalog anreichern](https://experienceleague.adobe.com/de/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog) in der [!DNL Adobe Brand Visibility]-Dokumentation. Auf dieser Seite wird erläutert, was nach der Bereitstellung in Ihrem Katalog geschieht.
 
 ## Wohin die bereitgestellte Anreicherung geht {#where-enrichment-goes}
 

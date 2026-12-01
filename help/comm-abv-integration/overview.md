@@ -22,7 +22,7 @@ Ihr Katalog bleibt die Quelle der Wahrheit. Sie können jeden Vorschlag überpr�
 
 >[!NOTE]
 >
->In diesem Handbuch wird der Commerce-Teil der Integration behandelt. Allgemeine Informationen zu [!DNL Adobe Brand Visibility] finden Sie in der [[!DNL Adobe Brand Visibility] Dokumentation](https://experienceleague.adobe.com/en/docs/brand-visibility/using/home).
+>In diesem Handbuch wird der Commerce-Teil der Integration behandelt. Allgemeine Informationen zu [!DNL Adobe Brand Visibility] finden Sie in der [[!DNL Adobe Brand Visibility] Dokumentation](https://experienceleague.adobe.com/de/docs/brand-visibility/using/home).
 
 ## Für wen ist dieses Handbuch? {#who-this-is-for}
 
@@ -38,7 +38,7 @@ Die Integration bietet zwei Arten der Optimierung. Weitere Informationen finden 
 | --- | --- | --- |
 | Änderungen | Produktnamen und -beschreibungen | Eine KI-orientierte Version der Produktseite mit strukturierten Produktdaten |
 | Wer sieht es? | Jeder, auf jedem Kanal, der Ihren Katalog verwendet | Nur KI-Agenten. Käufer sehen keine Änderungen an Ihren Seiten. |
-| So wird es bereitgestellt | In den Katalog geschrieben (siehe Tabelle unten) | [Optimieren in Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview), am Edge des Content Delivery Network (CDN) |
+| So wird es bereitgestellt | In den Katalog geschrieben (siehe Tabelle unten) | [Optimieren in Edge](https://experienceleague.adobe.com/de/docs/brand-visibility/using/resources/optimize-at-edge/overview), am Edge des Content Delivery Network (CDN) |
 
 ## Unterstützte Katalogquellen {#supported-sources}
 

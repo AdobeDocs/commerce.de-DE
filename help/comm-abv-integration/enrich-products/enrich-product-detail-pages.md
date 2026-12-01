@@ -28,11 +28,11 @@ ht-degree: 0%
 
 Die Opportunity der Produktdetailseite (PDP)-Anreicherung findet Produktseiten, auf denen KI-Agenten nicht auf alle Produktdetails zugreifen können, die in Ihrem verbundenen Katalog verfügbar sind. Er vergleicht die Storefront-Inhalte, die KI-Agenten lesen können, mit Ihren Katalogdaten und Oberflächen, auf denen Attribute, Varianten und Produktmerkmale fehlen.
 
-Wenn Sie eine PDP-Optimierung bereitstellen, wird sie über [Optimieren bei Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview) am CDN-Edge bereitgestellt und nur für KI-Agenten bereitgestellt. Kundinnen und Kunden sehen Ihre Seiten unverändert und Ihr Katalog, Ihr Storefront-Code und Ihr Commerce-Backend werden nicht geändert.
+Wenn Sie eine PDP-Optimierung bereitstellen, wird sie über [Optimieren bei Edge](https://experienceleague.adobe.com/de/docs/brand-visibility/using/resources/optimize-at-edge/overview) am CDN-Edge bereitgestellt und nur für KI-Agenten bereitgestellt. Kundinnen und Kunden sehen Ihre Seiten unverändert und Ihr Katalog, Ihr Storefront-Code und Ihr Commerce-Backend werden nicht geändert.
 
 Die PDP-Anreicherung funktioniert für jede [Katalogquelle](../overview.md#supported-sources) auf die gleiche Weise.
 
-Informationen zur Überprüfung und Bereitstellung von Vorschlägen finden Sie unter [Produktdetailseiten anreichern](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-detail-pages) in der [!DNL Adobe Brand Visibility]-Dokumentation.
+Informationen zur Überprüfung und Bereitstellung von Vorschlägen finden Sie unter [Produktdetailseiten anreichern](https://experienceleague.adobe.com/de/docs/brand-visibility/using/dashboards/opportunities/enrich-product-detail-pages) in der [!DNL Adobe Brand Visibility]-Dokumentation.
 
 ## Überprüfen einer bereitgestellten Optimierung {#verify}
 
