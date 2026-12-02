@@ -64,7 +64,7 @@ Adobe Commerce-Services bieten zusammensetzbare Funktionen, die Storefront-Erleb
 
 ## Wie stellt Commerce eine Verbindung zu -Services her?
 
-Für Services, die dies erfordern, verbindet der [Commerce Services Connector](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas) eine Commerce-Instanz mithilfe von API-Schlüsseln und einem SaaS-Datenspeicher mit unterstützten Services. Die Schritte für die Verbindung und Datensynchronisation hängen vom Bereitstellungsmodell und vom Service ab.
+Für Services, die dies erfordern, verbindet der [Commerce Services Connector](https://experienceleague.adobe.com/de/docs/commerce/user-guides/integration-services/saas) eine Commerce-Instanz mithilfe von API-Schlüsseln und einem SaaS-Datenspeicher mit unterstützten Services. Die Schritte für die Verbindung und Datensynchronisation hängen vom Bereitstellungsmodell und vom Service ab.
 
 Wenn der Commerce Services-Connector konfiguriert ist, haben Sie Zugriff auf die folgenden Funktionen:
 
@@ -151,7 +151,7 @@ Storefront-Services sind eine Gruppe von KI-gestützten Funktionen, die die Prod
 >
 >Adobe Commerce Optimizer bietet native Katalog- und Merchandising-Funktionen, anstatt die separaten Live Search-, Katalog-Service- und Produktempfehlungs-Services zu verwenden. Siehe [Was ist Adobe Commerce Optimizer?](../optimizer/overview.md)
 >
->Bei Adobe Commerce-Bereitstellungen, die mit Optimizer integriert sind, übernimmt der Adobe Commerce Optimizer-Connector die Katalog- und Preissynchronisierung, ohne dass für diese Synchronisierung der Commerce Services-Connector erforderlich ist. Für andere Integrationen wie [Zahlungs-Services](../payment-services/compatibility.md) und [Datenverbindung](../data-connection/connect-data.md#configure-the-commerce-services-connector) ist weiterhin der Commerce Services Connector erforderlich. Siehe [Einrichten des Connectors für Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/get-started/get-started).
+>Bei Adobe Commerce-Bereitstellungen, die mit Optimizer integriert sind, übernimmt der Adobe Commerce Optimizer-Connector die Katalog- und Preissynchronisierung, ohne dass für diese Synchronisierung der Commerce Services-Connector erforderlich ist. Für andere Integrationen wie [Zahlungs-Services](../payment-services/compatibility.md) und [Datenverbindung](../data-connection/connect-data.md#configure-the-commerce-services-connector) ist weiterhin der Commerce Services Connector erforderlich. Siehe [Einrichten des Connectors für Adobe Commerce](https://experienceleague.adobe.com/de/docs/commerce/aco-optimizer-connector/get-started/get-started).
 
 >[!TAB Integrations-Services]
 
@@ -234,11 +234,11 @@ Mit Daten-Tools können Sie den Informationsfluss zwischen Ihrer Commerce-Instan
       </p>
    </td>
    <td valign="top">
-      <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard" target="_blank">
+      <a href="https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard" target="_blank">
       <img alt="Überwachen der Datensynchronisation" src="../assets/icons/Monitoring.svg" width="40">
       </a>
       <div>
-          <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard" target="_blank">
+          <a href="https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard" target="_blank">
          <strong>Dashboard für das Daten-Management</strong>
          </a>
       </div>
@@ -264,7 +264,7 @@ Unabhängig davon, ob Sie Ihr Unternehmen skalieren, Kundenerlebnisse verbessern
 | Erstellen personalisierter Omni-Channel-Erlebnisse | Ihre Commerce-Daten sind isoliert, sodass Sie keine personalisierten Erlebnisse kanalübergreifend bereitstellen können. | Verwenden Sie [Datenverbindung](../data-connection/overview.md), um Verhaltens-, Transaktions- und Profildaten an Adobe Experience Platform zu senden. Erstellen Sie anspruchsvolle Kundensegmente, erstellen Sie Kampagnen mit Transaktionsabbruch, sprechen Sie Lookalike-Zielgruppen an und analysieren Sie saisonale Trends auf Ihrem gesamten Kunden-Journey. |
 | Optimierung der Verwaltung digitaler Assets | Die Verwaltung von Produkt-Images und Rich-Media-Inhalten über mehrere Systeme hinweg ist zeitaufwendig und fehleranfällig. | Die [AEM Assets-Integration](../aem-assets-integration/overview.md) bietet zentralisiertes Asset-Management, indem sie Adobe Commerce mit einem Adobe Experience Manager Assets-Projekt verbindet, Workflows vereinfacht und konsistente Markenerlebnisse an allen Berührungspunkten sicherstellt. |
 | Optimieren der Zahlungsverarbeitung | Begrenzte Zahlungsoptionen und schlechte Zahlungserfahrungen schaden der Kundenzufriedenheit und der Konversion. | [Zahlungs-Services](../payment-services/guide-overview.md) bietet mehrere Zahlungsmethoden, einschließlich zinsfreier Raten, mit einem einheitlichen Dashboard zur Verwaltung von Zahlungen, Bestellungen und Rechnungen. |
-| Datensynchronisierung skaliert verwalten | Die ressourcenintensive Indizierung verlangsamt Ihre Site, und Sie können Probleme bei der Datensynchronisation nicht einfach verfolgen. | [SaaS-Datenexport](../data-export/overview.md), [SaaS-Preisindizierer](../price-index/price-indexing.md) und das [Data Management Dashboard](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard) synchronisieren automatisch Katalog-, Auftrags- und Bestandsdaten, entlasten Preisberechnungen auf die Cloud-Infrastruktur von Adobe und bieten Echtzeiteinblicke in den Synchronisierungsstatus. |
+| Datensynchronisierung skaliert verwalten | Die ressourcenintensive Indizierung verlangsamt Ihre Site, und Sie können Probleme bei der Datensynchronisation nicht einfach verfolgen. | [SaaS-Datenexport](../data-export/overview.md), [SaaS-Preisindizierer](../price-index/price-indexing.md) und das [Data Management Dashboard](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard) synchronisieren automatisch Katalog-, Auftrags- und Bestandsdaten, entlasten Preisberechnungen auf die Cloud-Infrastruktur von Adobe und bieten Echtzeiteinblicke in den Synchronisierungsstatus. |
 | Verlorene Kunden zurückgewinnen und Renditen reduzieren | Hohe Kundenabwanderungs- und Produktrenditen wirken sich negativ auf die Rentabilität aus. | Kombinieren Sie [Datenverbindung](../data-connection/overview.md) mit Adobe Journey Optimizer und Real-Time CDP, um Rückgabemuster zu identifizieren, Win-Back-Kampagnen zu erstellen, Kundinnen und Kunden nach Verhalten zu segmentieren und personalisierte Rückgewinnungskampagnen über E-Mail und SMS zu senden. |
 | Treffen von datengesteuerten Merchandising-Entscheidungen | Sie sind sich nicht sicher, welche Produkte beworben werden sollen und wann Werbeaktionen durchgeführt werden sollen. | [Live Search](../live-search/overview.md) bietet Suchleistungseinblicke und Merchandising-Tools, um auf Schlüsselmetriken zuzugreifen, Suchbegriffe zu analysieren und intelligente Merchandising-Regeln zu verwenden, um Produkte basierend auf echtem Kundenverhalten und Geschäftszielen zu fördern oder zu begraben. |
 | Einhaltung sensibler Daten | Sie müssen vertrauliche Kundendaten verarbeiten und gleichzeitig die HIPAA-Konformität gewährleisten. | [Datenverbindung](../data-connection/overview.md) ist HIPAA-fähig, sodass Sie Backoffice-Daten mit Experience Platform teilen können, ohne die Einhaltung von Vorschriften zu beeinträchtigen und Datenschutzanfragen systematisch zu verarbeiten. |
