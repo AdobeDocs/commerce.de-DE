@@ -34,9 +34,9 @@ feature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 014ae9bbe0a9bb48e6a5d574af4fc47158ad33dc
+source-git-commit: eaffbfd6845ab15100e2c4a8350c0dfa1f363668
 workflow-type: tm+mt
-source-wordcount: '88'
+source-wordcount: '90'
 ht-degree: 0%
 ---
 
@@ -45,6 +45,7 @@ ht-degree: 0%
 Diese Handbücher führen durch gängige Implementierungs-Journey, die mehrere Adobe Commerce-Produkte und -Services umfassen. Jedes Handbuch umreißt das Problem und verweist auf die maßgebliche Dokumentation für die detaillierten Schritte.
 
 - [Neue Storefront erstellen](build-new-storefront.md)
+- [Übersicht über die Integration mit [!DNL Adobe Brand Visibility]](comm-abv-integration-overview.md)
 - [Eine vorhandene Storefront modernisieren](modernize-storefront.md)
 - [Konfigurieren von Zahlungen](configure-payments.md)
 - [Einrichten von Commerce-Services](set-up-commerce-services.md)
