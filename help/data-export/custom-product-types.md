@@ -1,6 +1,6 @@
 ---
 title: Unterstützung für benutzerdefinierte Produktarten im SaaS-Katalogdatenexport
-description: Erfahren Sie, wie das Commerce Storefront MCP Catalog Enablement-Modul den SaaS-Datenexport in die Lage versetzt, nicht erkannte, benutzerdefinierte Produktarten von Drittanbietern als einfache Produkte in Katalogdaten darzustellen, die an den Live Search- und Catalog-Service gesendet werden.
+description: Erfahren Sie, wie das Modul zur Aktivierung des Commerce Shopper MCP Server-Katalogs den SaaS-Datenexport nicht erkannte, benutzerdefinierte Produktarten von Drittanbietern als einfache Produkte in Katalogdaten darstellen lässt, die an den Live Search- und Catalog-Service gesendet werden.
 role: Admin, Developer
 hide: true
 product_v2:
@@ -25,32 +25,34 @@ role_v2:
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: fd87417a494987f33009d386019d870b306dcf73
+source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
 workflow-type: tm+mt
-source-wordcount: '336'
+source-wordcount: '334'
 ht-degree: 0%
 ---
 # Unterstützung für benutzerdefinierte Produktarten im SaaS-Katalogdatenexport
 
 >[!IMPORTANT]
 >
->Die Unterstützung für benutzerdefinierte Produktarten ist derzeit **Early Access** als Teil der [!DNL Commerce Storefront MCP] verfügbar. Dieses Modul wird in Adobe Commerce-Versionen 2.4.4 und höher unterstützt. Verfügbarkeits-, Verpackungs- und Installationsanforderungen können sich vor der allgemeinen Verfügbarkeit ändern. Um eine Einladung zu diesem **Early Access** anzufordern, senden Sie eine E-Mail an [commerceeap@adobe.com](mailto:commerceeap@adobe.com). Das Adobe-Team wird mit den nächsten Schritten und Eignungsanforderungen antworten.
+>Die Unterstützung für benutzerdefinierte Produktarten ist als Teil des Programms [!DNL Commerce Shopper MCP Server] für frühzeitigen Zugriff für Adobe Commerce 2.4.4 und höher verfügbar. Die Anforderungen an Verfügbarkeit, Verpackung und Installation können sich vor der allgemeinen Verfügbarkeit ändern.
+>
+>Um eine Einladung zu diesem Early-Access-Programm anzufordern, senden Sie eine E-Mail an [commerceeap@adobe.com](mailto:commerceeap@adobe.com). Adobe antwortet mit Eignungsanforderungen und den nächsten Schritten.
 
 ## Überblick
 
-[!DNL SaaS Data Export] erkennt die standardmäßigen Adobe Commerce-Produktarten (einfach, konfigurierbar, Bundle usw.), wenn Katalogdaten für verbundene Commerce-Services wie [Live Search](../live-search/overview.md) und [Catalog Service) &#x200B;](../catalog-service/overview.md). Mit Erweiterungen von Drittanbietern können **benutzerdefinierte Produktarten) eingeführt werden** die [!DNL SaaS Data Export] nativ nicht erkennt.
+[!DNL SaaS Data Export] erkennt die standardmäßigen Adobe Commerce-Produktarten (einfach, konfigurierbar, Bundle usw.), wenn Katalogdaten für verbundene Commerce-Services wie [Live Search](../live-search/overview.md) und [Katalog-Service](../catalog-service/overview.md) vorbereitet werden. Mit Erweiterungen von Drittanbietern können **benutzerdefinierte Produkttypen** eingeführt werden, die [!DNL SaaS Data Export] nativ erkennt.
 
-Mit dem Modul zur Aktivierung des MCP-Katalogs der Commerce-Storefront können [!DNL SaaS Data Export] diese nicht erkannten, benutzerdefinierten Produkttypen als &quot;**Produkte“** der Payload des ausgehenden Katalogs darstellen, sodass Käufer, die die [!DNL Commerce Storefront MCP] verwenden, sie über kataloggestützte Services finden können.
+Mit dem Modul zur Aktivierung des Commerce Shopper MCP Server Catalog können [!DNL SaaS Data Export] diese nicht erkannten, benutzerdefinierten Produkttypen als **einfache Produkte** in der Payload des ausgehenden Katalogs darstellen, sodass Käufer, die [!DNL Commerce Shopper MCP Server] verwenden, sie über kataloggestützte Services finden können.
 
 ## Umfang des Verhaltens
 
-- Das Modul zur Aktivierung des MCP-Katalogs der Commerce-Storefront ändert den in Adobe Commerce gespeicherten Produkttyp nicht. Die Darstellung eines benutzerdefinierten Produkttyps als einfaches Produkt gilt nur für Katalogdaten, die an [!DNL Live Search] und [!DNL Catalog Service] gesendet werden.
+- Das Aktivierungsmodul für den Commerce Shopper MCP Server Catalog ändert den in Adobe Commerce gespeicherten Produkttyp nicht. Die Darstellung eines benutzerdefinierten Produkttyps aus einer Drittanbietererweiterung als einfaches Produkt gilt nur für Katalogdaten, die an [!DNL Live Search] und [!DNL Catalog Service] gesendet werden.
 - Es ist keine Admin-Einstellung oder Laufzeitkonfiguration erforderlich. Standardwarentypen werden weiterhin normal exportiert.
 - Das Modul zielt auf benutzerdefinierte Produkttypen ab, die durch Erweiterungen von Drittanbietern eingeführt wurden, nicht auf die standardmäßigen Commerce-Produkttypen.
 
 ## Installieren des Moduls
 
-Um das Modul zur Aktivierung des MCP-Katalogs der Commerce-Storefront zu aktivieren, führen Sie Folgendes über die Befehlszeile aus:
+Um das Modul zur Aktivierung des Commerce Shopper MCP Server Catalog zu aktivieren, führen Sie Folgendes über die Befehlszeile aus:
 
 ```bash
 composer require magento/module-storefront-mcp-enablement --no-update
