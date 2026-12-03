@@ -1117,7 +1117,7 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Fehlerkorrektur - Die Validierung der Importdatei kann jetzt fehlschlagen. <!-- CCSAAS-4364 -->
 
-* Die Konfiguration **[!UICONTROL Recently Viewed/Compared Products]** wurde aus dem Abschnitt **[!UICONTROL Catalog]** in **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**entfernt, da sie in der Admin [!DNL Adobe Commerce as a Cloud Service] nicht unterstützt wird. <!-- ACCS-793 -->
+* Die Konfiguration **[!UICONTROL Recently Viewed/Compared Products]** wurde aus dem Abschnitt **[!UICONTROL Catalog]** in **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;entfernt, da sie in der Admin [!DNL Adobe Commerce as a Cloud Service] nicht unterstützt wird. <!-- ACCS-793 -->
 
 >[!ENDSHADEBOX]
 
