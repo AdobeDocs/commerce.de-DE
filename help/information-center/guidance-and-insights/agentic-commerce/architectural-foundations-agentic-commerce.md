@@ -48,9 +48,9 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 0b8e355a8131e5b7e2f2e6b83e825cc06f245e9c
+source-git-commit: 572624a9d5d86c93dd4ccca846df6f204d5e482d
 workflow-type: tm+mt
-source-wordcount: '1323'
+source-wordcount: '1330'
 ht-degree: 0%
 ---
 
@@ -133,4 +133,6 @@ E-Commerce ist nicht mehr auf Storefronts und Suchergebnisse beschränkt. LLMs u
 * [Richtlinien](/help/optimizer/setup/policies.md)
 * [Entwickler-Tools für KI-Codierung für Adobe Commerce App Builder](/help/cloud-service/migration/coding-tools.md)
 * [Commerce-APIs](../../apis/commerce-apis.md)
+* [Verbindung zum MCP-Server des Kunden herstellen](/help/shopper-mcp/connect.md)
+* [Übersicht über die Integration mit [!DNL Adobe Brand Concierge]](/help/comm-bc-integration/overview.md)
 * [Commerce Developer Agent-Playlist](https://experienceleague.adobe.com/de/playlists/commerce-developer-agent) - Sehen Sie sich technische Videos zum Einrichten und Verwenden des Commerce Developer Agent an.

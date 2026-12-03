@@ -30,19 +30,19 @@ subfeature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: ca6bb3543583c865c42b8f4d84f01e27a04f9223
+source-git-commit: ce5dee21a44fa9ef4c40256b3b60f0bbbfe24743
 workflow-type: tm+mt
-source-wordcount: '349'
+source-wordcount: '354'
 ht-degree: 0%
 ---
 
 # Schaufenster
 
-Die Storefront ist vom Commerce-Backend und den API-Ebenen getrennt. Je nach ausgewählter Architektur kann eine Storefront Daten von Commerce Foundation-APIs, Storefront Services-APIs, [!DNL Adobe Commerce Optimizer] Merchandising Services-APIs oder verbundenen Systemen über API Mesh, App Builder oder andere Integrationsmechanismen abrufen. Siehe [Architekturoptionen](../architecture-options/overview.md), wie jede Storefront mit einem Commerce-Backend kombiniert wird.
+Die Storefront ist vom Commerce-Backend und den API-Ebenen getrennt. Je nach ausgewählter Architektur kann eine Storefront Daten von Commerce Foundation-APIs, Storefront Services-APIs, [!DNL Adobe Commerce Optimizer] Merchandising Services-APIs oder verbundenen Systemen über API Mesh, App Builder oder andere Integrationsmechanismen abrufen. Unter [Architekturoptionen](../architecture-options/overview.md) finden Sie Informationen dazu, wie jede Storefront mit einem Commerce-Backend kombiniert wird.
 
 ## Commerce Storefront powered by Edge Delivery Services
 
-Die Commerce Storefront powered by [!DNL Edge Delivery Services] ist eine kundenorientierte Storefront-Option, die auf dem Adobe Commerce-Textbaustein basiert und Dropdown-Komponenten und Inhaltsblöcke verwendet. Es ist mit allen Architekturübersichten kompatibel[&#x200B; die je nach &#x200B;](../architecture-options/overview.md) eine Verbindung mit Commerce Foundation, Storefront-Services oder [!DNL Adobe Commerce Optimizer] Merchandising-Services herstellen. Siehe [Übersicht über die Adobe Commerce-Storefront](https://experienceleague.adobe.com/en/tools/commerce-storefront/).
+Die Commerce-Storefront powered by [!DNL Edge Delivery Services] ist eine kundenorientierte Storefront-Option, die auf dem Adobe Commerce-Textbaustein basiert und Dropdown-Komponenten und Inhaltsblöcke verwendet. Er ist mit jeder der [Architekturübersichten](../architecture-options/overview.md) kompatibel, die je nach Backend eine Verbindung zu Commerce Foundation, Storefront-Services oder [!DNL Adobe Commerce Optimizer] Merchandising-Services herstellen. Siehe [Übersicht über die Adobe Commerce-Storefront](https://experienceleague.adobe.com/en/tools/commerce-storefront/).
 
 ## Storefront-Services
 
@@ -52,11 +52,11 @@ Die Commerce Storefront powered by [!DNL Edge Delivery Services] ist eine kunden
 - [!DNL Live Search]
 - [!DNL Product Recommendations]
 
-Sowohl [!DNL Adobe Commerce] in der Cloud als auch lokal (falls konfiguriert) und verwenden [!DNL Adobe Commerce as a Cloud Service] Storefront-Services. Sie sind nicht ausschließlich für [!DNL Adobe Commerce as a Cloud Service] und sollten nicht als Unterscheidungsmerkmal zwischen den beiden [!DNL Adobe Commerce] Plattformoptionen verwendet werden. Siehe das [Storefront Services-GraphQL-Schema](https://developer.adobe.com/commerce/webapi/graphql/schema/storefront-services/).
+Sowohl [!DNL Adobe Commerce] in der Cloud oder lokal (wenn konfiguriert) als auch [!DNL Adobe Commerce as a Cloud Service] verwenden Storefront-Services. Sie sind nicht exklusiv für [!DNL Adobe Commerce as a Cloud Service] und sollten nicht als Unterscheidungskennzeichnung zwischen den beiden [!DNL Adobe Commerce] Plattformoptionen verwendet werden. Siehe das Schema [Storefront Services GraphQL](https://developer.adobe.com/commerce/webapi/graphql/schema/storefront-services/).
 
 ## Benutzerdefinierte Headless-Storefronts
 
-Die Storefront-Optionen jenseits der Commerce-Storefront, die von [!DNL Edge Delivery Services] unterstützt wird, umfassen je nach Plattform-Support und Implementierungsanforderungen [!DNL Luma], [!DNL PWA Studio] oder eine benutzerdefinierte Headless-Storefront. Eine benutzerdefinierte Headless-Storefront verbindet sich mit denselben API-Familien wie jede andere Storefront-Option - Commerce Foundation, Storefront Services oder Commerce Optimizer Merchandising Services - basierend auf der ausgewählten [Architekturoption](../architecture-options/overview.md).
+Die Storefront-Optionen jenseits der Commerce-Storefront mit der Unterstützung von [!DNL Edge Delivery Services] umfassen [!DNL Luma], [!DNL PWA Studio] oder eine benutzerdefinierte Headless-Storefront, je nach Plattformunterstützung und Implementierungsanforderungen. Eine benutzerdefinierte Headless-Storefront stellt basierend auf der ausgewählten [Architekturoption](../architecture-options/overview.md) eine Verbindung zu denselben API-Familien her wie jede andere Storefront-Option - Commerce Foundation, Storefront Services oder Commerce Optimizer Merchandising Services.
 
 ## Integration von Warenkorb und Checkout
 
@@ -69,3 +69,4 @@ Wo Warenkorb- und Checkout-Transaktionen verarbeitet werden, hängt vom Commerce
 
 - [Überblick über die Architektur](../architecture-options/overview.md)
 - [APIs](../apis/commerce-apis.md)
+- [Verbindung zum MCP-Server des Kunden herstellen](/help/shopper-mcp/connect.md)

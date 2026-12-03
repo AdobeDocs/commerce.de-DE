@@ -25,16 +25,16 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: fd87417a494987f33009d386019d870b306dcf73
+source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
 workflow-type: tm+mt
 source-wordcount: '1493'
 ht-degree: 0%
 ---
 # [!DNL Catalog Service] für Adobe Commerce
 
-[!DNL Catalog Service] für Adobe Commerce verbessert die Ladezeiten der Storefront, indem optimierte, schreibgeschützte Katalogdaten über eine dedizierte GraphQL-API bereitgestellt werden. Dieser Service wurde speziell entwickelt, um produktbezogene Seitenerlebnisse zu verbessern, was zu schnelleren Seitenladevorgängen und verbesserten Konversionsraten führt.
+Die Erweiterung [!DNL Catalog Service] für Adobe Commerce verbessert die Ladezeiten der Storefront, indem sie optimierte, schreibgeschützte Katalogdaten über eine dedizierte GraphQL-API bereitstellt. Dieser Service wurde speziell entwickelt, um produktbezogene Seitenerlebnisse zu verbessern, was zu schnelleren Seitenladevorgängen und verbesserten Konversionsraten führt.
 
-Die umfangreichen Ansichtsmodelldaten, die von der [!DNL Catalog Service] bereitgestellt werden, umfassen Produktdetails, Attribute, Bestand und Preise, was ein schnelles Rendern produktbezogener Storefronts ermöglicht, z. B.:
+Die von [!DNL Catalog Service] bereitgestellten umfangreichen Ansichtsmodelldaten umfassen Produktdetails, Attribute, Bestand und Preise, was eine schnelle Darstellung produktbezogener Storefront-Erlebnisse ermöglicht, z. B.:
 
 * Produktdetailseiten
 * Produktlisten- und Kategorieseiten
@@ -45,23 +45,23 @@ Die umfangreichen Ansichtsmodelldaten, die von der [!DNL Catalog Service] bereit
 
 ## Wichtige Vorteile und Funktionen
 
-* **Schnelleres Seitenladen**: Optimierte Abfragen für bis zu 10-mal schnelleren Abruf von Katalogdaten im Vergleich zum GraphQL-Kernsystem
-* **Verbesserte Konversionsraten**: Schnellere Ladezeiten führen zu einem besseren Benutzererlebnis
-* **Vereinfachte Produktarten**: Ein einheitliches Schema, das auf einfachen und komplexen Produktarten basiert, reduziert die Komplexität für Entwickler
+* **Schnelleres Laden von Seiten**: Optimierte Abfragen für bis zu 10-mal schnelleren Abruf von Katalogdaten im Vergleich zum GraphQL-Kernsystem
+* **Verbesserte Konversionsraten**: Schnellere Ladezeiten führen zu einem besseren Anwendererlebnis
+* **Vereinfachte Produkttypen**: Ein einheitliches Schema, das auf einfachen und komplexen Produkttypen basiert, reduziert die Komplexität für Entwickler
 * **Verbesserte Preisgenauigkeit**: Unterstützung für 16-stellige Werte mit 4 Dezimalstellen
-* **Entkoppelte Architektur**: Separates GraphQL-System für Katalogdaten sorgt für hohe Leistung, ohne die zentralen Commerce-Vorgänge zu beeinträchtigen
+* **Entkoppelte Architektur**: Ein separates GraphQL-System für Katalogdaten stellt eine hohe Leistung sicher, ohne die zentralen Commerce-Vorgänge zu beeinträchtigen
 * **Echtzeit-Datensynchronisation**: Der Katalog-Service wird über die SaaS-Datenexporterweiterung mit der Adobe Commerce-Anwendung synchronisiert, um sicherzustellen, dass Abfragen die aktuellen Katalogdaten zurückgeben
 * **Katalogereignisse**: Veröffentlichen Sie Benachrichtigungen zu Katalogänderungen über [!DNL Adobe I/O Events], damit Integrationen auf Produkt-, Kategorie- und Preisaktualisierungen reagieren können, ohne GraphQL abzufragen
-* **Daten-Management-Dashboard**: Überwachen und Verwalten von Datensynchronisierungsvorgängen über die Admin-Benutzeroberfläche von Adobe Commerce
-* **API-Mesh-Integration**: Optional Integration mit [API-Mesh für Adobe Developer App Builder](https://developer.adobe.com/graphql-mesh-gateway/), um die Adobe Commerce GraphQL-Systeme mit anderen internen APIs und Drittanbieter-APIs zu kombinieren, um das GraphQL-Schema des Katalog-Services zu erweitern und benutzerdefinierte Daten oder Funktionen hinzuzufügen
+* **Dashboard für das Daten-Management**: Überwachen und Verwalten von Datensynchronisierungsvorgängen über die Admin-Benutzeroberfläche von Adobe Commerce
+* **API-Mesh-Integration**: Integrieren Sie sie optional mit [API-Mesh für Adobe Developer App Builder](https://developer.adobe.com/graphql-mesh-gateway/), um die Adobe Commerce GraphQL-Systeme mit anderen internen APIs und Drittanbieter-APIs zu kombinieren, um das GraphQL-Schema des Katalog-Services zu erweitern und benutzerdefinierte Daten oder Funktionen hinzuzufügen
 
 ## Überblick über die Architektur
 
 >[!NOTE]
 >
->Wenn Sie Ihren Katalog mithilfe des zusammenstellbaren Katalogs mit Adobe Commerce Optimizer oder Adobe Commerce Optimizer Connector implementieren, lesen Sie das [Adobe Commerce Optimizer-](../optimizer/overview.md#architecture) und [Merchandising Services-Entwicklerhandbuch](https://developer.adobe.com/commerce/services/optimizer/merchandising-services/).
+>Wenn Sie Ihren Katalog mithilfe des zusammenstellbaren Katalogs mit Adobe Commerce Optimizer oder Adobe Commerce Optimizer Connector implementieren, lesen Sie das [Adobe Commerce Optimizer-Handbuch](../optimizer/overview.md#architecture) und das [Merchandising Services-Entwicklerhandbuch](https://developer.adobe.com/commerce/services/optimizer/merchandising-services/).
 
-Der [!DNL Catalog Service] verwendet [GraphQL](https://graphql.org/), um Katalogdaten, einschließlich Produkte, Produktattribute, Bestand und Preise, anzufordern und zu empfangen. GraphQL ist eine Abfragesprache, die ein Frontend-Client verwendet, um mit der in einem Backend wie Adobe Commerce definierten Anwendungsprogrammierschnittstelle (API) zu kommunizieren. GraphQL ist eine beliebte Kommunikationsmethode, da sie einfach ist und es einem Systemintegrator ermöglicht, den Inhalt und die Reihenfolge jeder Antwort anzugeben.
+[!DNL Catalog Service] verwendet [GraphQL](https://graphql.org/), um Katalogdaten, einschließlich Produkte, Produktattribute, Bestand und Preise, anzufordern und zu empfangen. GraphQL ist eine Abfragesprache, die ein Frontend-Client verwendet, um mit der in einem Backend wie Adobe Commerce definierten Anwendungsprogrammierschnittstelle (API) zu kommunizieren. GraphQL ist eine beliebte Kommunikationsmethode, da sie einfach ist und es einem Systemintegrator ermöglicht, den Inhalt und die Reihenfolge jeder Antwort anzugeben.
 
 Adobe Commerce bietet zwei GraphQL-Systeme, die unterschiedlichen Zwecken dienen:
 
@@ -79,17 +79,17 @@ Adobe Commerce bietet zwei GraphQL-Systeme, die unterschiedlichen Zwecken dienen
 * **Vorteil**: Deutlich schneller als das Kernsystem für Produktdaten
 * **Anwendungsfall**: Storefront-Produkterlebnisse, bei denen Geschwindigkeit entscheidend ist
 
-Die für den Katalog-Service verfügbaren Daten werden von der SaaS-Datenexporterweiterung bereitgestellt. Diese Erweiterung synchronisiert Daten zwischen der Commerce-Anwendung und den verbundenen Commerce Services, um sicherzustellen, dass Abfragen an die GraphQL-API-Endpunkte der Services die aktuellen Katalogdaten zurückgeben. Informationen zur Verwaltung und Fehlerbehebung bei SaaS-Datenexportvorgängen finden Sie im [SaaS-Datenexporthandbuch](../data-export/overview.md).
+Die für den Katalog-Service verfügbaren Daten werden von der SaaS-Datenexporterweiterung bereitgestellt. Diese Erweiterung synchronisiert Daten zwischen der Commerce-Anwendung und den verbundenen Commerce Services, um sicherzustellen, dass Abfragen an die GraphQL-API-Endpunkte der Services die aktuellen Katalogdaten zurückgeben. Informationen zur Verwaltung und Fehlerbehebung bei SaaS-Datenexportvorgängen finden Sie im [Handbuch zum SaaS-Datenexport](../data-export/overview.md).
 
-Wenn sich Katalogdaten in der [!DNL Catalog Service] ändern, werden abonnierte Kunden von Katalogereignissen über [!DNL Adobe I/O Events] informiert. Verwenden Sie diese Ereignisse, um Caches zu invalidieren, Suchindizes zu aktualisieren oder externe Systeme zu synchronisieren, ohne die GraphQL-API abzufragen. Informationen zu Ereignistypen, Versandgarantien und Setup finden Sie im [Handbuch zur Integration von Katalogereignissen und Adobe I/O](catalog-events-guide.md).
+Wenn sich Katalogdaten in [!DNL Catalog Service] ändern, benachrichtigen Katalogereignisse abonnierte Verbraucher über [!DNL Adobe I/O Events]. Verwenden Sie diese Ereignisse, um Caches zu invalidieren, Suchindizes zu aktualisieren oder externe Systeme zu synchronisieren, ohne die GraphQL-API abzufragen. Ereignistypen, Versandgarantien und Einrichtung finden Sie im [Handbuch zur Katalogereignis- und Adobe I/O-Integration](catalog-events-guide.md).
 
-[!DNL Catalog Service] Kunden können den [SaaS-Preisindexer](../price-index/price-indexing.md) verwenden, der schnellere Preisaktualisierungen und Synchronisierungszeiten ermöglicht.
+[!DNL Catalog Service]-Kunden können den [SaaS-Preisindexer](../price-index/price-indexing.md) verwenden, der schnellere Preisaktualisierungen und Synchronisierungszeiten ermöglicht.
 
 ## Architekturdetails
 
 Das folgende Diagramm veranschaulicht die architektonischen Unterschiede zwischen dem GraphQL-Kernsystem und dem GraphQL-Katalogdienst-System und zeigt, wie sie zusammenarbeiten, um die Leistung der Storefront zu optimieren:
 
-![Katalog-Architekturdiagramm](assets/catalog-service-architecture.png)
+![Architekturdiagramm für den Katalog](assets/catalog-service-architecture.png)
 
 ### Funktionsweise der Systeme
 
@@ -99,7 +99,7 @@ Die Progressive Web App (PWA) sendet Anfragen direkt an die Commerce-Anwendung, 
 **Katalog-Service (optimierter Ansatz):**
 Catalog Service fungiert als Gateway für Storefront-Services, das auf eine dedizierte, optimierte Datenbank mit Produktdetails, Attributen, Varianten, Preisen und Kategorien zugreift. Der Service sorgt für die Synchronisierung mit Adobe Commerce durch automatisierte Indizierung, wobei der herkömmliche Zyklus von Anfrage und Antwort umgangen wird, um die Latenz erheblich zu reduzieren.
 
-Die Kern- und Service-GraphQL-Systeme kommunizieren nicht direkt miteinander. Sie greifen auf jedes System über eine andere URL zu, und Aufrufe erfordern unterschiedliche Kopfzeileninformationen. Die beiden GraphQL-Systeme sind so konzipiert, dass sie gemeinsam verwendet werden können. Das [!DNL Catalog Service] GraphQL-System erweitert das Kernsystem, um ProduktStorefront-Erlebnisse schneller zu machen.
+Die Kern- und Service-GraphQL-Systeme kommunizieren nicht direkt miteinander. Sie greifen auf jedes System über eine andere URL zu, und Aufrufe erfordern unterschiedliche Kopfzeileninformationen. Die beiden GraphQL-Systeme sind so konzipiert, dass sie gemeinsam verwendet werden können. Das GraphQL-System [!DNL Catalog Service] erweitert das Kernsystem, um Erlebnisse in der Produkt-Storefront zu beschleunigen.
 
 Sie können optional [API Mesh für Adobe Developer App Builder](https://developer.adobe.com/graphql-mesh-gateway/) implementieren, um die beiden Adobe Commerce GraphQL-Systeme mit privaten und Drittanbieter-APIs und anderen Softwareschnittstellen unter Verwendung von Adobe Developer zu integrieren. Das Netz kann so konfiguriert werden, dass an jeden Endpunkt weitergeleitete Aufrufe die richtigen Autorisierungsinformationen in den -Kopfzeilen enthalten.
 
@@ -115,12 +115,12 @@ Da der Katalog-Service als Service funktioniert, müssen sich Integratoren keine
 
 Das Schema reduziert die Vielfalt der Produkttypen auf zwei Anwendungsfälle:
 
-* **Einfache Produkte** - Der Katalog-Service ordnet die Adobe Commerce-Produkttypen „Einfach“, „Virtuell“, „Herunterladbar“ und „Geschenkkarte“ `simpleProductViews` zu. Dieser Typ hat:
+* **Einfache Produkte**: Der Katalog-Service ordnet die Adobe Commerce-Produkttypen „Einfach“, „Virtuell“, „Herunterladbar“ und „Geschenkkarte“ `simpleProductViews` zu. Dieser Typ hat:
   * Ein einheitlicher, fester Preis und eine einheitliche Menge
   * Regulärer Preis (vor Rabatten) und Endpreis (nach Rabatten)
   * Unterstützung für Produktattribute wie Farbe, Größe und andere Eigenschaften
 
-* **Komplexe Produkte** - Der Katalog-Service ordnet die konfigurierbaren, gebündelten und gruppierten Adobe Commerce-Produkttypen `complexProductViews` zu. Komplexe Produkte sind Sammlungen mehrerer einfacher Produkte, die konfiguriert oder gebündelt werden können.
+* **Komplexe Produkte**: Der Katalog-Service ordnet die konfigurierbaren, gebündelten und gruppierten Adobe Commerce-Produkttypen `complexProductViews` zu. Komplexe Produkte sind Sammlungen mehrerer einfacher Produkte, die konfiguriert oder gebündelt werden können.
   * Jede Komponente eines einfachen Produkts kann einen eigenen Preis haben.
   * Käufer können Mengen für einzelne Komponentenprodukte angeben.
   * Produktoptionen (wie Größe, Farbe, Material) sind vereinheitlicht und funktionieren unabhängig vom Produkttyp auf die gleiche Weise. Jede Optionsauswahl verweist auf ein bestimmtes einfaches Produkt mit eigenen Attributen und einem eigenen Preis. Das Endprodukt bleibt undefiniert, bis der Käufer alle erforderlichen Optionen auswählt.
@@ -128,16 +128,16 @@ Das Schema reduziert die Vielfalt der Produkttypen auf zwei Anwendungsfälle:
 <!--
 >[!NOTE]
 >
->Custom product types introduced by third-party extensions are not covered by this mapping. For [!DNL Commerce Storefront MCP] deployments (Early Access), a catalog enablement module can represent these custom types as simple products in the catalog data sent to [!DNL Catalog Service]. See [Support for custom product types in SaaS catalog data export](../data-export/custom-product-types.md).
+>Custom product types introduced by third-party extensions are not covered by this mapping. For [!DNL Commerce Shopper MCP Server] deployments (Early Access), a catalog enablement module can represent these custom types as simple products in the catalog data sent to the [!DNL Catalog Service]. See [Support for custom product types in SaaS catalog data export](../data-export/custom-product-types.md).
 -->
 
 #### Attribute der Produktansicht
 
-Sowohl einfache als auch komplexe Produkte verfügen über kundendefinierte Attribute, die in der Storefront angezeigt werden können. Diese Attribute werden als &quot;[&quot; zurückgegeben](https://developer.adobe.com/commerce/webapi/graphql/schema/catalog-service/queries/products/#productviewattribute-type). In Adobe Commerce werden die verfügbaren Attribute definiert, wenn das Produkt erstellt wird. Sie können zusätzliche Attribute aus dem Adobe Commerce-Backend oder programmgesteuert hinzufügen. Siehe [Erweitern und Anpassen von SaaS-Datenexport-Feed-Daten](../data-export/extensibility-and-customizations.md).
+Sowohl einfache als auch komplexe Produkte verfügen über kundendefinierte Attribute, die in der Storefront angezeigt werden können. Diese Attribute werden als [ProductViewAttributes](https://developer.adobe.com/commerce/webapi/graphql/schema/catalog-service/queries/products/#productviewattribute-type) zurückgegeben. In Adobe Commerce werden die verfügbaren Attribute definiert, wenn das Produkt erstellt wird. Sie können zusätzliche Attribute aus dem Adobe Commerce-Backend oder programmgesteuert hinzufügen. Siehe [Erweitern und Anpassen von SaaS-Datenexport-Feed-Daten](../data-export/extensibility-and-customizations.md).
 
 >[!TIP]
 >
->Anstatt Datentypen zum Commerce-Backend hinzuzufügen, können Sie [API Mesh mit dem Katalog-Service](mesh.md) verwenden, um das GraphQL-Schema des Katalog-Services zu erweitern und Daten hinzuzufügen oder vorhandene Katalogdaten zu konfigurieren, um neue Funktionen zu aktivieren.
+>Anstatt Datentypen zum Commerce-Backend hinzuzufügen, können Sie [API-Mesh mit dem Katalog-Service](mesh.md) verwenden, um das GraphQL-Schema des Katalog-Services zu erweitern und Daten hinzuzufügen oder vorhandene Katalogdaten zu konfigurieren, um neue Funktionen zu aktivieren.
 
 ### Preise
 
@@ -149,14 +149,14 @@ Der Katalog-Service sorgt für genaue Preisaktualisierungen und Berechnungen, in
 
 >[!NOTE]
 >
-> Commerce-Kunden mit [!DNL Catalog Service] können mit dem SaaS-Preisindexer [&#x200B; schnellere Preisänderungen und Synchronisierungszeiten auf ihren Websites &#x200B;](../price-index/price-indexing.md).
+> Commerce-Kunden mit [!DNL Catalog Service] können mit dem [SaaS-Preisindexer](../price-index/price-indexing.md) schnellere Preisänderungen und Synchronisierungszeiten auf ihren Websites nutzen.
 
 ## Implementierung
 
 Der Implementierungsprozess umfasst Folgendes:
 
-1. [!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."} **[Installieren und Konfigurieren des Katalog-Service](installation.md)** - Installieren und konfigurieren Sie die Catalog-Service-Erweiterung und richten Sie die SaaS-Verbindung mithilfe der [!DNL Commerce Services Connector] ein.
+1. [!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."} **[Katalogdienst installieren und konfigurieren](installation.md)**—Katalogdiensterweiterung installieren und konfigurieren und SaaS-Verbindung mithilfe von [!DNL Commerce Services Connector] einrichten.
 1. **Storefront-Code aktualisieren**: Integrieren Sie GraphQL-Abfragen des Katalog-Services in Ihr Frontend.
-1. **Routing-Abfragen**: Alle Abfragen des Katalog-Services gehen über das GraphQL-Gateway (die URL wird beim Onboarding angegeben)
-1. **Überwachung und Fehlerbehebung bei der Datensynchronisation**: Überprüfen Sie die verbesserte Leistung und überwachen Sie die Ergebnisse.
-1. **(Optional) [Katalogereignisse einrichten](catalog-events-guide.md)** - Konfigurieren von [!DNL Adobe I/O Events]-Abonnements, um Benachrichtigungen über Katalogänderungen zur Cache-Invalidierung, Suchindizierung oder externen Systemsynchronisierung zu erhalten.
+1. **Routing-Abfragen**: Alle Catalog Service-Abfragen durchlaufen das GraphQL-Gateway (die URL wird beim Onboarding angegeben)
+1. **Datensynchronisation überwachen und Fehlerbehebung**: Überprüfen Sie die verbesserte Leistung und überwachen Sie die Ergebnisse
+1. **(Optional) [Katalogereignisse einrichten](catalog-events-guide.md)**: Konfigurieren Sie [!DNL Adobe I/O Events] Abonnements, um Benachrichtigungen zu Katalogänderungen bei Cache-Invalidierung, Suchindizierung oder externer Systemsynchronisierung zu erhalten.
