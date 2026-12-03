@@ -61,14 +61,14 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c1bd52e33427ed9222ef72aadf791d424fff20bb
+source-git-commit: 986d8fdf946b57e2dddef3d11cde569e7c57beb2
 workflow-type: tm+mt
-source-wordcount: '10913'
+source-wordcount: '10925'
 ht-degree: 0%
 ---
 # Versionshinweise
 
-Die folgenden Versionshinweise enthalten Aktualisierungen zu [!DNL Adobe Commerce as a Cloud Service].
+Die folgenden Versionshinweise enthalten Aktualisierungen für [!DNL Adobe Commerce as a Cloud Service].
 
 >[!NOTE]
 >
@@ -76,37 +76,37 @@ Die folgenden Versionshinweise enthalten Aktualisierungen zu [!DNL Adobe Commerc
 
 ## Änderungen an der Admin-Benutzeroberfläche
 
-Der [!DNL Adobe Commerce as a Cloud Service] Admin funktioniert jetzt wie die anderen Adobe-Produkte, die Sie bereits verwenden, und verfügt über dieselbe obere Navigationsleiste sowie denselben Produkt- und Organisationswechsel. Melden Sie sich einmal an, um nahtlos zwischen Produkten und Commerce-Instanzen zu wechseln, ohne dass Sie sich für Commerce Cloud Manager und jede Instanz separat anmelden müssen. Ein Instanzwechsel und eine durchsuchbare Commerce-Navigation helfen Ihnen, schneller an den gewünschten Ort zu gelangen.
+Der [!DNL Adobe Commerce as a Cloud Service]-Administrator funktioniert jetzt wie die anderen Adobe-Produkte, die Sie bereits verwenden, mit derselben oberen Navigation, demselben Produktwechsel und demselben Organisationswechsel. Melden Sie sich einmal an, um nahtlos zwischen Produkten und Commerce-Instanzen zu wechseln, ohne dass Sie sich für Commerce Cloud Manager und jede Instanz separat anmelden müssen. Ein Instanzwechsel und eine durchsuchbare Commerce-Navigation helfen Ihnen, schneller an den gewünschten Ort zu gelangen.
 
-Jedes Admin-Erlebnis verfügt über eine eigene URL. Instanzlinks in Commerce Cloud Manager öffnen standardmäßig das neue Commerce Admin-Erlebnis mit **[!UICONTROL Admin URL (Unified Shell UI)]**. Die klassische Benutzeroberfläche wird weiterhin unterstützt, sodass Sie weiterhin vertraute Workflows verwenden können, während Sie sich an die neue Benutzeroberfläche anpassen. Um die klassische Benutzeroberfläche zu verwenden, öffnen Sie das Bedienfeld Instanzdetails und wählen Sie **[!UICONTROL Admin URL (Classic UI)]** aus. Vorhandene Admin-URLs und Lesezeichen öffnen weiterhin die klassische Benutzeroberfläche.
+Jedes Admin-Erlebnis verfügt über eine eigene URL. Instanzlinks in Commerce Cloud Manager öffnen standardmäßig das neue Commerce Admin-Erlebnis mit **[!UICONTROL Admin URL (Unified Shell UI)]**. Die klassische Benutzeroberfläche wird weiterhin unterstützt, sodass Sie weiterhin vertraute Workflows verwenden können, während Sie sich an die neue Benutzeroberfläche anpassen. Um die klassische Benutzeroberfläche zu verwenden, öffnen Sie das Bedienfeld mit den Instanzdetails und wählen Sie **[!UICONTROL Admin URL (Classic UI)]** aus. Vorhandene Admin-URLs und Lesezeichen öffnen weiterhin die klassische Benutzeroberfläche.
 
-Weitere Informationen finden Sie unter [Commerce Admin in Adobe Unified Experience](https://experienceleague.adobe.com/de/docs/commerce-admin/start/admin/admin-unified-experience).
+Weitere Informationen finden Sie unter [Commerce-Admin in Adobe Unified Experience](https://experienceleague.adobe.com/de/docs/commerce-admin/start/admin/admin-unified-experience).
 
 ## Dezember 2026 - #1 {#latest}
 
-[!BADGE Sandbox]{type=Caution tooltip="Die aufgelisteten Elemente sind derzeit nur in Sandbox-Umgebungen verfügbar. Adobe stellt neue Versionen zunächst in Sandbox-Umgebungen zur Verfügung, um Zeit zum Testen bevorstehender Änderungen zu haben, bevor die Version in Produktionsumgebungen verfügbar ist."}
+<!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
-<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+[!BADGE Produktion]{type=Neutral tooltip="Die aufgelisteten Elemente sind derzeit in Produktionsumgebungen verfügbar."}
 
-Die folgenden Elemente werden am 2. Dezember 2026 in Produktionsumgebungen veröffentlicht.
+Die folgenden Elemente wurden am 2. Dezember 2026 in Produktionsumgebungen veröffentlicht.
 
 >[!BEGINSHADEBOX]
 
 ### Senden von Kopien benutzerdefinierter E-Mails
 
-Der [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) REST-Endpunkt akzeptiert jetzt optionale `ccEmails`- und `bccEmails`-Arrays, um Kopien einer E-Mail an zusätzliche Empfänger zu senden. <!-- ACCS-2225 -->
+Der [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) REST-Endpunkt akzeptiert jetzt optionale `ccEmails`- und `bccEmails`-Arrays zum Senden von Kopien einer E-Mail an zusätzliche Empfänger. <!-- ACCS-2225 -->
 
 ### Nominieren von Inventarquellen durch REST
 
-Die folgenden neuen Admin-REST-Endpunkte bieten Funktionen für die Quellnennung und -verfügbarkeit: <!-- ACCS-1884 -->
+Die folgenden neuen Admin-REST-Endpunkte bieten [Quellnennungen](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/inventory-source-nomination) und Verfügbarkeitsfunktionen: <!-- ACCS-1884 -->
 
-* `GET /V1/carts/:cartId/nominated-sources` und `PUT /V1/carts/:cartId/nominated-sources` lesen und legen die für jeden Warenkorbartikel nominierte Lagerquelle fest.
+* `GET /V1/carts/:cartId/nominated-sources` und `PUT /V1/carts/:cartId/nominated-sources` lesen und legen die für jeden Artikel im Warenkorb nominierte Inventarquelle fest.
 * `GET /V1/inventory/source-availability` gibt die Verfügbarkeit pro Quelle für einen Store zurück.
 * `GET /V1/inventory/stock-availability` Gibt die verkaufbare Menge auf Lagerebene für einen Store zurück.
 
 ### Benutzerdefinierte Warenkorbartikelpreise zurücksetzen
 
-Sie können jetzt einen [benutzerdefinierten Preis](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/cart-custom-price) aus einem Warenkorbartikel entfernen, ohne den Artikel zu löschen und erneut hinzuzufügen. Legen Sie das `reset_custom_price`-Erweiterungsattribut in einer `PUT /V1/carts/:cartId/items/:itemId`-Anfrage auf `true` fest. <!-- ACCS-2189 -->
+Sie können jetzt einen [benutzerdefinierten Preis](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/cart-custom-price) aus einem Warenkorbartikel entfernen, ohne den Artikel zu löschen und erneut hinzuzufügen. Das Erweiterungsattribut `reset_custom_price` in einer `PUT /V1/carts/:cartId/items/:itemId`-Anfrage auf `true` festlegen. <!-- ACCS-2189 -->
 
 ```json
 {
@@ -122,42 +122,42 @@ Sie können jetzt einen [benutzerdefinierten Preis](https://developer.adobe.com/
 
 ### Artikel im Warenkorb von Rabatten ausschließen
 
-Sie können jetzt einzelne Warenkorbartikel aus den Rabatten für Warenkorbpreisregeln ausschließen, indem Sie das `apply_discounts`-Erweiterungsattribut in `POST /V1/carts/:quoteId/items`- und `PUT /V1/carts/:cartId/items/:itemId` auf `false` setzen. <!-- ACCS-2190 -->
+Sie können jetzt einzelne Warenkorbartikel aus den Rabatten für Warenkorbpreisregeln ausschließen, indem Sie das `apply_discounts`-Erweiterungsattribut in `POST /V1/carts/:quoteId/items`- und `PUT /V1/carts/:cartId/items/:itemId`-Anfragen auf `false` festlegen. <!-- ACCS-2190 -->
 
 ### Abrufen von Kundenwunschlisten
 
-Mit den folgenden neuen REST-Endpunkten können Sie Kundenwunschlisten abrufen: <!-- ACCS-2330 -->
+Mit den folgenden neuen REST-Endpunkten können Sie [Kundenwunschlisten abrufen](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/customer-wishlists): <!-- ACCS-2330 -->
 
 * `GET /V1/customers/:customerId/wishlists` gibt die Wunschlisten des Kunden zurück.
 * `GET /V1/customers/:customerId/wishlists/:wishlistId/items` gibt die Artikel in einer Wunschliste mit ihren gespeicherten Produktoptionen zurück.
 
 ### Zollgebühren besteuern
 
-Vom `plugin.magento.out_of_process_totals_collector.api.get_total_modifications.custom_fees` Webhook zurückgegebene benutzerdefinierte Gebühren werden jetzt zu Besteuerungszwecken als Elemente mit dem Code `oope_custom_fee_<fee code>` an den `plugin.magento.out_of_process_tax_management.api.oop_tax_collection.collect_taxes` Webhook gesendet. <!-- ACCS-2274 -->
+Vom `plugin.magento.out_of_process_totals_collector.api.get_total_modifications.custom_fees`-Webhook zurückgegebene benutzerdefinierte Gebühren werden jetzt zu Besteuerungszwecken als Elemente mit dem Code `oope_custom_fee_<fee code>` an den `plugin.magento.out_of_process_tax_management.api.oop_tax_collection.collect_taxes`-Webhook gesendet. <!-- ACCS-2274 -->
 
 ### Ereignisse und Webhooks in Admin suchen
 
-Die Seiten **[!UICONTROL Events List]** ([!UICONTROL System] > [!UICONTROL Events] > [!UICONTROL Events List]) und **[!UICONTROL Webhooks List]** ([!UICONTROL System] > [!UICONTROL Webhooks] > [!UICONTROL Webhooks List]) im [!DNL Commerce Admin] haben ein überarbeitetes, durchsuchbares Layout. Sie können nach Modul-, Ereignis- oder Webhook-Namen suchen, ein Element auswählen, um sein Payload-Schema (Feldnamen und -typen) in einem Bereich neben der Liste anzuzeigen, und das Schema als JSON kopieren. <!-- CEXT-6999 -->
+Die Seiten **[!UICONTROL Events List]** ([!UICONTROL System] > [!UICONTROL Events] > [!UICONTROL Events List]) und **[!UICONTROL Webhooks List]** ([!UICONTROL System] > [!UICONTROL Webhooks] > [!UICONTROL Webhooks List]) in [!DNL Commerce Admin] haben ein neu gestaltetes, durchsuchbares Layout. Sie können nach Modul-, Ereignis- oder Webhook-Namen suchen, ein Element auswählen, um sein Payload-Schema (Feldnamen und -typen) in einem Bereich neben der Liste anzuzeigen, und das Schema als JSON kopieren. <!-- CEXT-6999 -->
 
-### Anwenden von Unternehmenseinstellungen bei der Registrierung der Storefront
+### Anwenden der Adressbucheinstellungen des Unternehmens bei der Registrierung der Storefront
 
-Die `createCompany` GraphQL-Mutation akzeptiert jetzt eine optionale `config`-Eingabe, die beim Erstellen des Unternehmens die Einstellungen für das Unternehmensadressbuch (`address_book_enabled` und `custom_shipping_address_enabled`) anwendet. <!-- USF-4527 -->
+Die [`createCompany`-GraphQL-Mutation](https://developer.adobe.com/commerce/webapi/graphql/schema/b2b/company/mutations/create#create-a-company-with-address-book-settings) akzeptiert jetzt eine optionale `config`-Eingabe, die bei der Erstellung des Unternehmens die Einstellungen des Unternehmensadressbuchs (`address_book_enabled` und `custom_shipping_address_enabled`) anwendet. <!-- USF-4527 -->
 
-Standardmäßig ist diese Option deaktiviert. Um sie zu aktivieren, navigieren Sie zu [!UICONTROL Stores] > [!UICONTROL Settings] > [!UICONTROL Configuration] > [!UICONTROL Customers] > [!UICONTROL Company Configuration] > [!UICONTROL General] und setzen **[!UICONTROL Allow Company Configuration on Storefront Registration]** auf **Ja**. Dieses Feld wird nur angezeigt, wenn **[!UICONTROL Allow Company Registration from the Storefront]** auf &quot;**&quot;**.
+Standardmäßig ist diese Option deaktiviert. Um sie zu aktivieren, navigieren Sie zu [!UICONTROL Stores] > [!UICONTROL Settings] > [!UICONTROL Configuration] > [!UICONTROL Customers] > [!UICONTROL Company Configuration] > [!UICONTROL General] und setzen **[!UICONTROL Allow Company Configuration on Storefront Registration]** auf **Ja**. Dieses Feld wird nur angezeigt, wenn **[!UICONTROL Allow Company Registration from the Storefront]** auf **Ja** gesetzt ist.
 
 ### Verbesserungen und Fehlerbehebungen
 
 Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen sind in dieser Version enthalten:
 
-* Eine optionale Einstellung ist verfügbar, um wiederholte Aufrufe an den `collect_taxes`-Webhook zu reduzieren. Wenden Sie sich an Ihren Adobe Commerce Customer Success Manager, um sie zu aktivieren.
+* Eine optionale Einstellung ist verfügbar, um wiederholte Aufrufe an den Webhook `collect_taxes` zu reduzieren. Wenden Sie sich an Ihren Adobe Commerce Customer Success Manager, um sie zu aktivieren.
 
-* Die `collect_taxes` Webhook-Payload enthält jetzt `is_virtual` für jedes Element und eine `parent_code` für untergeordnete Elemente von Paketen mit dynamischem Preis. <!-- CEXT-7035, CEXT-7049 -->
+* Die Webhook-Payload `collect_taxes` enthält jetzt `is_virtual` für jedes Element und `parent_code` für untergeordnete Elemente von Paketen mit dynamischem Preis. <!-- CEXT-7035, CEXT-7049 -->
 
-* Es wurde ein Problem behoben, bei dem die `addProductsToCart` GraphQL-Mutation den ursprünglichen Preis für neue Elemente anstelle der vom Webhook zurückgegebenen Elementpreise zurückgeben konnte. <!-- CEXT-7019 -->
+* Es wurde ein Problem behoben, bei dem die `addProductsToCart`-GraphQL-Mutation den ursprünglichen Preis für neue Elemente anstelle der vom Webhook zurückgegebenen Elementpreise zurückgeben konnte. <!-- CEXT-7019 -->
 
-* Es wurde ein Problem behoben, bei dem der `plugin.magento.out_of_process_shipping_methods.api.shipping_rate_repository.get_rates`-Webhook keine Tarife entfernte, die von nicht verarbeiteten Versandunternehmen bereitgestellt wurden. <!-- ACCS-2251 -->
+* Es wurde ein Problem behoben, bei dem der Webhook `plugin.magento.out_of_process_shipping_methods.api.shipping_rate_repository.get_rates` keine Tarife entfernte, die von nicht verarbeiteten Versanddienstleistern bereitgestellt wurden. <!-- ACCS-2251 -->
 
-* Es wurde ein Problem behoben, bei dem Änderungen am `observer.rma_save_before` Webhook, die vorgenommen wurden, nicht über REST gespeichert wurden, wenn benutzerdefinierte Attribute verwendet wurden. <!-- CCSAAS-5728 -->
+* Es wurde ein Problem behoben, bei dem Änderungen am Webhook `observer.rma_save_before`, die vorgenommen wurden, nicht über REST gespeichert wurden, wenn benutzerdefinierte Attribute verwendet wurden. <!-- CCSAAS-5728 -->
 
 * Es wurde ein Problem behoben, bei dem der Administrator nach dem Erstellen eines verhandelbaren Angebots einen 404-Fehler zurückgab. <!-- CCSAAS-5864 -->
 
@@ -177,18 +177,18 @@ Die folgenden Elemente wurden am 18. November 2026 in Produktionsumgebungen ver�
 
 ### Produktbewertungen
 
-[Produktbewertungen](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/merchandising/product-reviews/product-reviews) sind jetzt für [!DNL Adobe Commerce as a Cloud Service] verfügbar. <!-- ACCS-2277, ACCS-432 -->
+[Produktbewertungen](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/merchandising/product-reviews/product-reviews) sind jetzt verfügbar für [!DNL Adobe Commerce as a Cloud Service]. <!-- ACCS-2277, ACCS-432 -->
 
-Produktbewertungen sind standardmäßig deaktiviert. Um Reviews zu aktivieren, navigieren Sie zu [!UICONTROL Stores] > [!UICONTROL Configuration] > [!UICONTROL Catalog] > [!UICONTROL Catalog] > [!UICONTROL Product Reviews], deaktivieren Sie das [!UICONTROL Use System Value] Kontrollkästchen und setzen [!UICONTROL Enabled] auf **Ja**.
+Produktbewertungen sind standardmäßig deaktiviert. Um Reviews zu aktivieren, navigieren Sie zu [!UICONTROL Stores] > [!UICONTROL Configuration] > [!UICONTROL Catalog] > [!UICONTROL Catalog] > [!UICONTROL Product Reviews], deaktivieren Sie das Kontrollkästchen [!UICONTROL Use System Value] und setzen Sie [!UICONTROL Enabled] auf **Ja**.
 
-Verwenden Sie die [`reviews`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/reviews) GraphQL-Abfrage zum Abrufen von Überprüfungen und die [`createProductReview`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/mutations/create-review) Mutation zum Erstellen von Überprüfungen.
+Verwenden Sie die Abfrage von [`reviews`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/reviews) GraphQL zum Abrufen von Überprüfungen und der Mutation [`createProductReview`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/mutations/create-review), um Überprüfungen zu erstellen.
 
 ### Benutzerdefinierte Attribute
 
 Diese Version führt mehrere neue REST- und GraphQL-Funktionen für die Verarbeitung von benutzerdefinierten Attributen ein:
 
 * **Gutschriften**
-  * Der `GET /V1/creditmemos` REST-Endpunkt kann jetzt Gutschriften nach benutzerdefinierten Attributwerten filtern. Verwenden Sie den `custom_attributes.<code>` Feldnamen in den Suchkriterien, z. B. `searchCriteria[filter_groups][0][filters][0][field]=custom_attributes.is_appeasement`. <!-- ACCS-2158, ACCS-1915, ACCS-2159, ACCS-2221 -->
+  * Der REST-Endpunkt `GET /V1/creditmemos` kann jetzt Gutschriften nach benutzerdefinierten Attributwerten filtern. Verwenden Sie den Feldnamen `custom_attributes.<code>` in den Suchkriterien, z. B. `searchCriteria[filter_groups][0][filters][0][field]=custom_attributes.is_appeasement`. <!-- ACCS-2158, ACCS-1915, ACCS-2159, ACCS-2221 -->
 
   >[!IMPORTANT]
   >
@@ -196,17 +196,17 @@ Diese Version führt mehrere neue REST- und GraphQL-Funktionen für die Verarbei
 
 * **Bestellungen**
   * Der neue `POST /V1/orders/:orderId/customAttributes` REST-Endpunkt fügt benutzerdefinierte Attribute für eine vorhandene Bestellung hinzu oder aktualisiert sie. <!-- ACCS-2137 -->
-* **Rückgabe**
+* **Gibt** zurück
   * Warenrücksendeberechtigungen (Return Merchandise Authorization, RMAs) unterstützen jetzt neben den zurückgegebenen Artikeln auch benutzerdefinierte Attribute für die Rückgabe selbst. <!-- CEXT-6925 -->
     * Die `/V1/returns` REST-Endpunkte speichern und geben `custom_attributes` bei der Rückgabe zurück.
-    * Der GraphQL-`Return` enthält ein `custom_attributes`.
-  * Wenn eine Rücksendung ein `return_address` benutzerdefiniertes Attribut aufweist, verwendet Commerce diese Adresse anstelle der konfigurierten Rücksendeadresse. Sie können dieses Attribut über die `/V1/returns` REST-Endpunkte oder den `observer.rma_save_before`-Webhook festlegen. <!-- ACCS-2184 -->
+    * Der Typ GraphQL `Return` enthält ein Feld `custom_attributes`.
+  * Wenn eine Rücksendung ein benutzerdefiniertes Attribut `return_address` aufweist, verwendet Commerce diese Adresse anstelle der konfigurierten Rücksendeadresse. Sie können dieses Attribut über die `/V1/returns` REST-Endpunkte oder den `observer.rma_save_before`-Webhook festlegen. <!-- ACCS-2184 -->
 
 ### Verbesserungen und Fehlerbehebungen
 
 Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen sind in dieser Version enthalten:
 
-* Es wurde ein Problem behoben, bei dem beim Speichern [!DNL AEM Assets] Integrationseinstellungen über den `PUT /V1/system/config` REST-Endpunkt keine Produktbilder synchronisiert wurden. <!-- ACCS-2282 -->
+* Es wurde ein Problem behoben, bei dem beim Speichern der [!DNL AEM Assets] Integrationseinstellungen über den `PUT /V1/system/config` REST-Endpunkt die Produktbilder nicht synchronisiert wurden. <!-- ACCS-2282 -->
 
 * Es wurde ein Problem behoben, bei dem der Geschenk-SKU-Selektor in einer Preisregel für ein freies Geschenk-Warenkorb nicht geöffnet wurde, wenn mehrere Inventarquellen aktiviert waren. <!-- ACCS-2208 -->
 
@@ -214,17 +214,17 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Es wurde ein Problem behoben, bei dem Kundinnen und Kunden eine zusätzliche E-Mail mit der Mitteilung „Sie wurden mit einem Unternehmen verknüpft“ erhielten. <!-- ACCS-2292, ACCS-856 -->
 
-* Verhandlbare Angebote und Angebotsvorlagen enthalten jetzt ein `created_by` GraphQL-Feld, das den Namen des Verkäufers und den Namen des Käufers enthält. <!-- USF-4511 -->
+* Verhandlbare Angebote und Angebotsvorlagen enthalten jetzt ein GraphQL-Feld `created_by`, das den Namen des Verkäufers und den Namen des Käufers enthält. <!-- USF-4511 -->
 
-* Es wurde ein Problem behoben, bei dem der `POST /V1/customers` REST-Endpunkt einen 400-Fehler zurückgab. <!-- CCSAAS-5786 -->
+* Es wurde ein Problem behoben, bei dem der REST-Endpunkt `POST /V1/customers` einen 400-Fehler zurückgab. <!-- CCSAAS-5786 -->
 
 * Beim Speichern eines Kunden werden unveränderte Adressen nicht mehr erneut gespeichert. <!-- CCSAAS-5599 -->
 
-* Es wurde ein Problem behoben, bei dem gleichzeitige Bestellungen für dasselbe Produkt mit ausgeschaltetem [!UICONTROL Manage Stock] fehlschlugen. <!-- CCSAAS-5778, ACP2E-5457 -->
+* Es wurde ein Problem behoben, bei dem gleichzeitige Bestellungen für dasselbe Produkt mit ausgeschalteter [!UICONTROL Manage Stock] fehlschlugen. <!-- CCSAAS-5778, ACP2E-5457 -->
 
-* Es wurde ein Problem behoben, bei dem der `POST /V1/invoice/:invoiceId/refund` REST-Endpunkt einen Fehler zurückgab, wenn die verbleibende fakturierte Menge vollständig zurückerstattet wurde. <!-- CCSAAS-5794, AC-16056 -->
+* Es wurde ein Problem behoben, bei dem der REST-Endpunkt `POST /V1/invoice/:invoiceId/refund` einen Fehler zurückgab, wenn die verbleibende fakturierte Menge vollständig zurückerstattet wurde. <!-- CCSAAS-5794, AC-16056 -->
 
-* Die Leistung des `GET /V1/products` REST-Endpunkts wurde verbessert. <!-- CCSAAS-4664 -->
+* Die Leistung des REST-Endpunkts `GET /V1/products` wurde verbessert. <!-- CCSAAS-4664 -->
 
 * Produkt-CSV-Importe unterstützen jetzt Bild-URLs, die nicht mit einer Dateinamenerweiterung enden. <!-- CCSAAS-5605 -->
 
@@ -244,18 +244,18 @@ Die folgenden Elemente wurden am 10. November 2026 in Produktionsumgebungen ver�
 
 ### Anwenden benutzerdefinierter Attribute beim Hinzufügen von Produkten zum Warenkorb
 
-Sie können jetzt benutzerdefinierte Attribute auf Warenkorbelemente mit der [`addProductsToCart` Mutation anwenden](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/add-products) indem Sie im `CartItemInput.custom_attributes` Feld ein Array von Schlüssel/Wert-Paaren angeben. <!-- ACCS-1980 -->
+Sie können jetzt benutzerdefinierte Attribute auf Warenkorbelemente mit der [`addProductsToCart`-Mutation](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/add-products) anwenden, indem Sie im Feld `CartItemInput.custom_attributes` ein Array von Schlüssel/Wert-Paaren angeben. <!-- ACCS-1980 -->
 
 ### Zurückgegebene Artikelattribute ändern
 
 Der neue `observer.rma_save_before` [Webhook](https://developer.adobe.com/commerce/extensibility/webhooks/) ermöglicht es Ihnen, eine Rückgabe und ihre Elemente zu lesen, bevor die Rückgabe gespeichert wird, und dann Attributwerte zu ändern. <!-- ACCS-2062 -->
 
-* Die Payload enthält Rückgabeelemente, wenn durch das Speichern Elemente erstellt oder bearbeitet werden, z. B. wenn in der [!DNL Commerce Admin] eine Rückgabe erstellt wird, durch REST oder durch die `requestReturn` GraphQL-Mutation.
+* Die Payload enthält Rückgabeelemente, wenn beim Speichern Elemente erstellt oder bearbeitet werden, z. B. wenn in der [!DNL Commerce Admin] eine Rückgabe erstellt wird, durch REST oder durch die `requestReturn` GraphQL-Mutation.
 * Der Webhook wird im Rahmen der Speicherung der Rückgabe ausgeführt. Wenn ein erforderlicher Webhook fehlschlägt, wird die Rückgabe nicht gespeichert.
 
 ### Artikel aus Lieferungen ausschließen
 
-Mit dem neuen `plugin.magento.out_of_process_shipping_methods.api.shipment_item_filter.filter` [Webhook](https://developer.adobe.com/commerce/extensibility/webhooks/) können Sie Bestellartikel von neuen Sendungen ausschließen, z. B. von Artikeln, die ein Drittanbieter erfüllt. <!-- ACCS-2088 -->
+Mit dem neuen `plugin.magento.out_of_process_shipping_methods.api.shipment_item_filter.filter` [Webhook](https://developer.adobe.com/commerce/extensibility/webhooks/) können Sie Bestellelemente von neuen Sendungen ausschließen, z. B. von Artikeln, die ein Drittanbieter erfüllt. <!-- ACCS-2088 -->
 
 ### Lieferadressen einschließen
 
@@ -264,19 +264,19 @@ Für neue nicht virtuelle Bestellungen, die über die `POST /V1/orders`- und `PU
 So erstellen Sie eine Bestellung ohne Versandadresse:
 
 * Legen Sie `is_virtual` auf `1` fest, wenn die Bestellung nur digitale Produkte enthält.
-* Platzieren Sie die Bestellung aus einem Warenkorb mithilfe des `PUT /V1/carts/:cartId/order`-Endpunkts.
+* Bestellung aus einem Warenkorb mithilfe des Endpunkts `PUT /V1/carts/:cartId/order` aufgeben.
 
 ### [!DNL AEM Assets] Kategoriebilder abrufen
 
-Die `CategoryInterface`- und `CategoryTree` GraphQL-Typen enthalten jetzt ein [`asset_role_image`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/interfaces/category#aem-assets-category-images) Feld, das das Kategoriebild zurückgibt, das von [!DNL AEM Assets] zugewiesen wurde. <!-- ACCS-2180 -->
+Die GraphQL-Typen `CategoryInterface` und `CategoryTree` enthalten jetzt ein Feld [`asset_role_image`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/interfaces/category#aem-assets-category-images), das das Kategoriebild zurückgibt, das von [!DNL AEM Assets] zugewiesen wurde. <!-- ACCS-2180 -->
 
 ### Debitorenspeicher-Habensalden abrufen
 
-Der neue [`GET /V1/customers/:customerId/balance`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/store-credit#retrieve-a-customers-store-credit-balance) REST-Endpunkt gibt den Speicherguthaben eines Kunden zurück. Dieser Endpunkt erfordert die Berechtigung [!UICONTROL Manage Store Credit Balances] . <!-- CCSAAS-5274 -->
+Der neue REST-Endpunkt [`GET /V1/customers/:customerId/balance`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/store-credit#retrieve-a-customers-store-credit-balance) gibt den Speicherguthaben eines Kunden zurück. Dieser Endpunkt erfordert die Berechtigung [!UICONTROL Manage Store Credit Balances]. <!-- CCSAAS-5274 -->
 
 ### Abrufen der Zeilensummen der Rechnungselemente
 
-Der [`InvoiceItemInterface`](https://developer.adobe.com/commerce/webapi/graphql/schema/orders/interfaces/invoice-item#invoice-item-row-totals) GraphQL-Typ enthält jetzt ein `row_total`, das die gespeicherte Zeilenzwischensumme für einen Rechnungsartikel zurückgibt. <!-- USF-4460 -->
+Der GraphQL-Typ [`InvoiceItemInterface`](https://developer.adobe.com/commerce/webapi/graphql/schema/orders/interfaces/invoice-item#invoice-item-row-totals) enthält jetzt ein Feld `row_total`, das die gespeicherte Zeilenzwischensumme für einen Rechnungsartikel zurückgibt. <!-- USF-4460 -->
 
 ### Verbesserungen und Fehlerbehebungen
 
@@ -284,23 +284,23 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Es wurde ein Problem behoben, bei dem [!DNL AEM Assets] Produktbilder ohne Bildrollen in GraphQL-Produktabfragen zurückgegeben wurden. Um Bildrollen für Produkte wiederherzustellen, die vor dieser Fehlerbehebung exportiert wurden, [synchronisieren Sie den Produktdaten-Feed erneut](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status#manage-failed-exports). <!-- ACCS-2180 -->
 
-* Es wurde ein Problem behoben, bei dem konfigurierbare Produktoptionen wie Farbe oder Größe in den `selected_options` in GraphQL-Bestellantworten fehlten, wenn das Bestellelement auch benutzerdefinierte Optionen hatte. <!-- CCSAAS-5722 -->
+* Es wurde ein Problem behoben, bei dem konfigurierbare Produktoptionen wie Farbe oder Größe in `selected_options` in GraphQL-Bestellantworten fehlten, wenn das Bestellelement auch benutzerdefinierte Optionen hatte. <!-- CCSAAS-5722 -->
 
 * Es wurde ein Problem behoben, bei dem Regeln für das Firmenadressbuch auf Firmenbenutzer auf Websites angewendet wurden, auf denen Unternehmen deaktiviert sind. <!-- ACCS-2138 -->
 
-* Es wurde ein Problem behoben, bei dem der `POST /V1/orders/:orderId/edit/start` REST-Endpunkt einen 404-Fehler zurückgab, wenn Sie eine Bestellung mit einer geänderten Versandadresse bearbeitet haben. <!-- ACCS-2220 -->
+* Es wurde ein Problem behoben, bei dem der REST-Endpunkt `POST /V1/orders/:orderId/edit/start` beim Bearbeiten einer Bestellung mit einer geänderten Versandadresse einen 404-Fehler zurückgab. <!-- ACCS-2220 -->
 
-* Es wurde ein Problem behoben, bei dem die `requestReturn` GraphQL-Mutation fehlschlug, wenn ein optionales benutzerdefiniertes Rückgabeelement mit einem leeren Wert gesendet wurde. <!-- CCSAAS-5628 -->
+* Es wurde ein Problem behoben, bei dem die `requestReturn`-GraphQL-Mutation fehlschlug, wenn ein optionales benutzerdefiniertes Rückgabeelement mit einem leeren Wert gesendet wurde. <!-- CCSAAS-5628 -->
 
-* Fehlerkorrektur - Die Lagerverarbeitung wird jetzt nicht mehr angehalten, wenn Produkte nach einer [!UICONTROL Update attributes] Massenaktion gelöscht werden. <!-- CCSAAS-5713 -->
+* Es wurde ein Problem behoben, bei dem die Inventarverarbeitung gestoppt werden konnte, wenn Produkte nach einer Massenaktion von [!UICONTROL Update attributes] gelöscht wurden. <!-- CCSAAS-5713 -->
 
 * Fehlerkorrektur - E-Mails zu Warenkorbabbrüchen können jetzt zusätzliche Erinnerungs-E-Mails senden. <!-- CCSAAS-5707 -->
 
 * Es wurde ein Problem behoben, bei dem keine E-Mails zu Preisen und Lagervorräten gesendet wurden. <!-- ACCS-2268 -->
 
-* Es wurde ein Problem behoben, bei dem der `plugin.magento.out_of_process_tax_management.api.oop_tax_collection.collect_taxes` Webhook `custom_attributes` auslassen konnte. <!-- CEXT-6870, CEXT-6959 -->
+* Es wurde ein Problem behoben, bei dem der Webhook `plugin.magento.out_of_process_tax_management.api.oop_tax_collection.collect_taxes` `custom_attributes` auslassen konnte. <!-- CEXT-6870, CEXT-6959 -->
 
-* Es wurde ein Problem behoben, bei dem die `addProductsToCart` GraphQL-Mutation einen Fehler zurückgeben konnte, wenn der Nicht-Prozess-Gesamtkollektor verwendet wurde. <!-- ACCS-2263, CEXT-6986 -->
+* Es wurde ein Problem behoben, bei dem die `addProductsToCart`-GraphQL-Mutation bei Verwendung des Nicht-Prozess-Gesamtkollektors einen Fehler zurückgeben konnte. <!-- ACCS-2263, CEXT-6986 -->
 
 * Es wurde ein Problem behoben, bei dem Abfragen und Mutationen des GraphQL-Warenkorbs einen Fehler zurückgeben konnten, nachdem ein konfigurierbares Produkt aus einem Warenkorb gelöscht wurde.<!-- CCSAAS-5721 -->
 
@@ -326,18 +326,18 @@ Der `observer.email_order_comment_set_template_vars_before` [Webhook](https://de
 
 ### Gutschriftsrückerstattung speichern
 
-Der [`POST /V1/creditmemo/refund` REST](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/store-credit)Endpunkt akzeptiert jetzt ein optionales `extension_attributes.refund_to_store_credit_amount`, das eine Gutschrift ganz oder teilweise an den Speicherkredit des Kunden zurückerstattet.<!-- ACCS-2068 -->
+Der [`POST /V1/creditmemo/refund`-REST-Endpunkt](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/store-credit) akzeptiert jetzt ein optionales Feld `extension_attributes.refund_to_store_credit_amount`, mit dem eine Gutschrift ganz oder teilweise an das Guthaben des Kunden im Geschäft zurückerstattet wird.<!-- ACCS-2068 -->
 
-Zwei [neue Administratorrollenberechtigungen](https://experienceleague.adobe.com/de/docs/commerce-admin/customers/customer-accounts/store-credit/store-credit-using#store-credit-role-resources) steuern den Zugriff zum Speichern von Guthaben: <!-- ACCS-1961 -->
+Zwei [neue Administratorrollenberechtigungen](https://experienceleague.adobe.com/de/docs/commerce-admin/customers/customer-accounts/store-credit/store-credit-using#store-credit-role-resources) kontrollieren den Zugriff auf Speicherguthaben: <!-- ACCS-1961 -->
 
 * [!UICONTROL Customers] > [!UICONTROL All Customers] > [!UICONTROL Manage Store Credit Balances]
 * [!UICONTROL Sales] > [!UICONTROL Operations] > [!UICONTROL Orders] > [!UICONTROL Actions] > [!UICONTROL Create] > [!UICONTROL Can Spend Store Credit]
 
 ### Transaktions-E-Mails senden
 
-Sie können jetzt die folgenden Ereignisse in [!DNL Adobe I/O Events] abonnieren und [!DNL App Builder] verwenden, um Transaktions-E-Mails von einer Drittanbieter-E-Mail-Plattform zu senden: <!-- ACCS-1929 -->
+Sie können jetzt die folgenden Ereignisse in [!DNL Adobe I/O Events] abonnieren und [!DNL App Builder] verwenden, um Transaktions-E-Mails von einer E-Mail-Plattform eines Drittanbieters zu senden: <!-- ACCS-1929 -->
 
-* `observer.company_customer_assign_email_send_after` : Ein Kunde erhält die E-Mail mit der Unternehmenszuweisung. Die Payload enthält Unternehmens- und Kundendetails.
+* `observer.company_customer_assign_email_send_after` - Eine Kundin oder ein Kunde erhält die E-Mail für die Unternehmenszuweisung. Die Payload enthält Unternehmens- und Kundendetails.
 * `plugin.inventory_in_store_pickup_sales_api.api.notify_orders_are_ready_for_pickup.execute` - Bestellungen werden als bereit für die Abholung im Geschäft markiert.
 * `plugin.purchase_order.api.purchase_order_management.reject_purchase_order` - Eine Bestellung wird abgelehnt.
 
@@ -349,7 +349,7 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Es wurde ein Problem behoben, bei dem es länger dauern konnte, bis neue Bestellungen, Rechnungen und Lieferungen in den [!DNL Commerce Admin] Verkaufsrastern angezeigt wurden. <!-- ACCS-2122 -->
 
-* Fehlerkorrektur - Beim Speichern eines Produkts konnte die verkaufsfähige Menge der zugehörigen Produkte nicht mehr auf 0 gesetzt werden. <!-- ACCS-2139 -->
+* Fehlerkorrektur - Beim Speichern eines Produkts konnte die verkaufsfähige Menge der zugehörigen Produkte nicht mehr auf 0 festgelegt werden. <!-- ACCS-2139 -->
 
 * Es wurde ein Problem behoben, bei dem Produkte ohne Kategoriezuweisung über GraphQL ohne entsprechende Kategorieberechtigungen zum Warenkorb hinzugefügt werden konnten. <!-- CCSAAS-5560 -->
 
@@ -357,7 +357,7 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Es wurde ein Problem behoben, bei dem die `/V1/products/external-media` REST-Endpunkte fehlschlugen. <!-- ACCS-1776 -->
 
-* Es wurde ein Problem behoben, bei dem der `PUT /V1/companyCredits/:id` REST-Endpunkt einen 400-Fehler zurückgab, wenn das `credit_comment` nicht leer war. Der Kommentar wird jetzt gespeichert. <!-- ACCS-2141 -->
+* Es wurde ein Problem behoben, bei dem der REST-Endpunkt `PUT /V1/companyCredits/:id` einen 400-Fehler zurückgab, wenn das Feld `credit_comment` nicht leer war. Der Kommentar wird jetzt gespeichert. <!-- ACCS-2141 -->
 
 * PHP-Veraltungen, -Hinweise und -Warnungen führen nicht mehr dazu, dass -Anfragen fehlschlagen. Diese Nachrichten werden protokolliert und die Anfrage wird abgeschlossen. <!-- CCSAAS-5602 -->
 
@@ -379,12 +379,12 @@ Die folgenden Elemente wurden am 20. Oktober 2026 in Produktionsumgebungen verö
 
 ### Benutzerdefinierte Länderregionen verwalten
 
-Mit den neuen [REST-API](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-regions)Endpunkten können Integrationen benutzerdefinierte Regionen wie Bundesstaaten oder Provinzen für Länder verwalten, die nicht von den Daten der Standardregion abgedeckt werden.
+Mit den neuen [REST-API-Endpunkten](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-regions) können Integrationen benutzerdefinierte Regionen wie Bundesstaaten oder Provinzen für Länder verwalten, die nicht von den Standardregionsdaten abgedeckt werden.
 
-Standardbereiche (System) können nicht geändert oder entfernt werden. Für diese Endpunkte ist die Berechtigung [!UICONTROL Manage Country Regions] erforderlich. <!-- ACCS-1937 -->
+Standardbereiche (System) können nicht geändert oder entfernt werden. Diese Endpunkte erfordern die Berechtigung [!UICONTROL Manage Country Regions]. <!-- ACCS-1937 -->
 
-* `GET /V1/directory/countries/:countryId/regions` : Listet die Regionen auf und sucht nach einem Land.
-* `POST /V1/directory/countries/:countryId/regions`: Erstellen von bis zu 500 benutzerdefinierten Regionen in einer Anfrage. Wenn die Validierung einer Region fehlschlägt, werden keine Regionen erstellt.
+* `GET /V1/directory/countries/:countryId/regions` - Listet die Regionen auf und sucht nach einem Land.
+* `POST /V1/directory/countries/:countryId/regions` - Erstellen von bis zu 500 benutzerdefinierten Regionen in einer einzigen Anfrage. Wenn die Validierung einer Region fehlschlägt, werden keine Regionen erstellt.
 * `PUT /V1/directory/countries/:countryId/regions/:regionId` - Benutzerdefinierte Region aktualisieren.
 * `DELETE /V1/directory/countries/:countryId/regions/:regionId` - Benutzerdefinierte Region löschen.
 
@@ -397,36 +397,36 @@ Integrationen können jetzt die folgenden Ereignisse über [!DNL Adobe I/O Event
 
 ### Hochgeladene und importierte Dateien validieren
 
-Sie können jetzt eine optionale SHA-256-Prüfsumme bereitstellen, wenn Sie eine vordefinierte Upload-URL anfordern. Senden Sie denselben Wert in der `x-amz-checksum-sha256`-Kopfzeile, wenn Sie die Datei hochladen. <!-- ACCS-1464 -->
+Sie können jetzt eine optionale SHA-256-Prüfsumme bereitstellen, wenn Sie eine vordefinierte Upload-URL anfordern. Senden Sie beim Hochladen der Datei denselben Wert in der Kopfzeile `x-amz-checksum-sha256`. <!-- ACCS-1464 -->
 
-* GraphQL - Geben Sie das `checksum_sha256` als Eingabe für die [`initiateUpload` Mutation an](https://developer.adobe.com/commerce/webapi/graphql/schema/uploads/mutations/initiate-upload#checksum-validation).
-* REST - Verwenden Sie den neuen [`POST /V1/media/initiate-upload-with-checksum`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads#initiate-the-upload-with-a-checksum)-Endpunkt mit dem Feld `checksumSha256` .
+* GraphQL - Geben Sie das Feld `checksum_sha256` als Eingabe für die [`initiateUpload`-Mutation an](https://developer.adobe.com/commerce/webapi/graphql/schema/uploads/mutations/initiate-upload#checksum-validation).
+* REST - Verwenden Sie den neuen Endpunkt [`POST /V1/media/initiate-upload-with-checksum`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads#initiate-the-upload-with-a-checksum) mit dem Feld `checksumSha256`.
 
 ### Anzeigen der Bestellsummen in einer Kette zur Bearbeitung von Bestellungen
 
-Der `Customer` GraphQL-Typ enthält jetzt ein `chain_totals(filter: CustomerChainTotalsFilterInput)`, das aggregierte Summen für jede Bestellung in einer Reihenfolge-Bearbeitungskette zurückgibt. Mit `original_number` nach einer beliebigen Bestellnummer in der Kette filtern. Es wird nur die `eq` Bedingung unterstützt. Dieses Feld verwendet dasselbe Feature Flag wie der Filter für die `original_number`, das standardmäßig deaktiviert ist. <!-- ACCS-1443 -->
+Der GraphQL-Typ `Customer` enthält jetzt ein Feld `chain_totals(filter: CustomerChainTotalsFilterInput)`, das aggregierte Summen für jede Bestellung in einer Reihenfolge-Bearbeitungskette zurückgibt. Mit `original_number` nach einer beliebigen Bestellnummer in der Kette filtern. Es wird nur die Bedingung `eq` unterstützt. Dieses Feld verwendet dasselbe Feature Flag wie der Bestellungsfilter `original_number`, das standardmäßig deaktiviert ist. <!-- ACCS-1443 -->
 
-Die [!DNL Commerce Admin] kann auch konsolidierte Summen über eine Auftragsbearbeitungskette hinweg im [!UICONTROL Order Chains] Raster ([!UICONTROL Sales] > [!UICONTROL Operations] > [!UICONTROL Order Chains]) und in einer [!UICONTROL Order Chain Totals] Zusammenfassung in der Auftragsketten-Detailansicht anzeigen.
+[!DNL Commerce Admin] kann auch konsolidierte Summen über eine Auftragsbearbeitungskette hinweg im Raster [!UICONTROL Order Chains] ([!UICONTROL Sales] > [!UICONTROL Operations] > [!UICONTROL Order Chains]) und in einer [!UICONTROL Order Chain Totals]-Zusammenfassung in der Auftragsketten-Detailansicht anzeigen.
 
 Wenden Sie sich zur Aktivierung dieser Felder an Ihren Adobe Commerce Customer Success Manager oder erstellen Sie ein Support-Ticket.
 
 ### Verfügbarkeit auf Lagerebene überprüfen
 
-Die neue [`stockAvailability(skus: [String!]!)`](https://developer.adobe.com/commerce/webapi/graphql/schema/inventory-sources/queries/stock-availability) GraphQL-Abfrage gibt die Verfügbarkeit auf Lagerebene für bis zu 100 SKUs zurück. <!-- ACCS-2079 -->
+Die neue GraphQL-Abfrage [`stockAvailability(skus: [String!]!)`](https://developer.adobe.com/commerce/webapi/graphql/schema/inventory-sources/queries/stock-availability) gibt die Verfügbarkeit auf Lagerebene für bis zu 100 SKUs zurück. <!-- ACCS-2079 -->
 
 >[!IMPORTANT]
 >
->Diese Version enthält Änderungen an der [`sourceAvailability`](https://developer.adobe.com/commerce/webapi/graphql/schema/inventory-sources/queries/source-availability) GraphQL-Abfrage.
+>Diese Version enthält Änderungen an der GraphQL-Abfrage [`sourceAvailability`](https://developer.adobe.com/commerce/webapi/graphql/schema/inventory-sources/queries/source-availability).
 >
->* Die Felder `is_saleable` und `backorder_message` werden aus `sourceAvailability` entfernt. Fordern Sie sie stattdessen über die `stockAvailability` an.
+>* Die Felder `is_saleable` und `backorder_message` werden aus `sourceAvailability` entfernt. Fordern Sie sie stattdessen über die Abfrage `stockAvailability` an.
 
 ### Bestand und Menge an Produkt-Feeds
 
-Produkt-Feeds exportieren jetzt Lagerbestand- und Warenkorbmengeneinstellungen über das benutzerdefinierte Produktattribut `ac_inventory` und die Steuerklasse und das Attribut, die über die benutzerdefinierten Produktattribute `ac_tax_class` und `ac_attribute_set` festgelegt wurden. <!-- ACCS-1981, MDEE-1129 -->
+Produkt-Feeds exportieren jetzt Lagerbestand- und Warenkorbmengeneinstellungen über das benutzerdefinierte Produktattribut `ac_inventory` sowie die Steuerklasse und das Attribut, die über die benutzerdefinierten Produktattribute `ac_tax_class` und `ac_attribute_set` festgelegt wurden. <!-- ACCS-1981, MDEE-1129 -->
 
 <!-- needs link pending COMDOX-1862 -->
 
-Da sich diese externen Endpunkte geändert haben, müssen Sie [den Daten-Feed manuell neu synchronisieren](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status#manage-failed-exports).
+Da sich diese externen Endpunkte geändert haben, müssen Sie den Daten-Feed [manuell neu synchronisieren](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status#manage-failed-exports).
 
 
 ### Verbesserungen und Fehlerbehebungen
@@ -439,37 +439,37 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Fehlerkorrektur - E-Mails zur Freigabe der Geschenkregistrierung können jetzt gesendet werden. <!-- CCSAAS-5312 -->
 
-* Es wurde ein Problem behoben, bei dem die `placeOrder` GraphQL-Mutation beim Anfordern von Versandsteuertiteln einen Fehler zurückgeben konnte. <!-- CCSAAS-5569 -->
+* Es wurde ein Problem behoben, bei dem die Mutation `placeOrder` GraphQL einen Fehler zurückgeben konnte, wenn Versandsteuertitel angefordert wurden. <!-- CCSAAS-5569 -->
 
 * Es wurde ein Problem behoben, bei dem die Synchronisierung von Produkt-Feeds beendet werden konnte, wenn Attributoptionen Beschriftungen für gelöschte Stores oder keine Beschriftungen hatten. <!-- ACCS-2097 -->
 
-* Fehlerkorrektur - Die Bestellung aus einem über `PUT /V1/carts/:cartId/order` erstellten Warenkorb schlägt jetzt nach der Zahlungsautorisierung nicht mehr fehl. <!-- ACCS-2091, PAY-6857 -->
+* Es wurde ein Problem behoben, bei dem die Platzierung einer Bestellung aus einem Warenkorb, der über `PUT /V1/carts/:cartId/order` erstellt wurde, nach der Zahlungsautorisierung fehlschlagen konnte. <!-- ACCS-2091, PAY-6857 -->
 
-* Es wurde ein Problem behoben, bei dem das Erstellen einer Bestellung aus dem Warenkorb eines Kunden in der [!DNL Commerce Admin] die Zahlungsautorisierungssumme ändern und die Adressen aus dem Warenkorb der Kunden entfernen konnte. <!-- ACCS-2100 -->
+* Es wurde ein Problem behoben, bei dem das Erstellen einer Bestellung aus dem Warenkorb eines Kunden in der [!DNL Commerce Admin] die Zahlungsautorisierungssumme ändern und die Adressen aus dem Warenkorb der Storefront des Kunden entfernen konnte. <!-- ACCS-2100 -->
 
 * Wird ein Versandrabatt über die REST-API angewendet oder entfernt, während eine Bestellung über denselben Warenkorb aufgegeben wird, wird jetzt ein wiederholbarer Fehler zurückgegeben. <!-- ACCS-2077 -->
 
-* Produktspeicherereignisse (`observer.catalog_product_save_commit_after` und `observer.catalog_product_save_after`) umfassen jetzt aktuelle verwandte, Upsell- und Crosssell-Produkte, wenn Produktlinks hinzugefügt, aktualisiert oder entfernt werden. <!-- ACCS-2049 -->
+* Produktspeicherereignisse (`observer.catalog_product_save_commit_after` und `observer.catalog_product_save_after`) enthalten jetzt aktuelle verwandte, Upsell- und Crosssell-Produkte, wenn Produktlinks hinzugefügt, aktualisiert oder entfernt werden. <!-- ACCS-2049 -->
 
 * Die `/V1/returns` REST-Endpunkte speichern jetzt benutzerdefinierte Attribute und geben sie zurück. <!-- CCSAAS-5588 -->
 
-* Fehlerkorrektur - In der `CartAddressInput` GraphQL-Eingabe ist jetzt das `telephone` erforderlich, sodass Versandmethoden beim Checkout nicht angezeigt werden können. <!-- ACCS-1944 -->
+* Es wurde ein Problem behoben, bei dem das Feld `telephone` in der GraphQL-Eingabe `CartAddressInput` erforderlich war, was verhindern konnte, dass Versandmethoden an der Kasse angezeigt wurden. <!-- ACCS-1944 -->
 
 * Es wurde ein Problem behoben, bei dem Sonderpreise mit einem Datumsbereich unter Verwendung der standardmäßigen Zeitzone anstelle der Website-Zeitzone exportiert wurden. <!-- ACCS-2101 -->
 
 * Fehlerkorrektur - Bei Bestellungen über GraphQL interagieren Versandkosten und Steuern jetzt korrekt. <!-- ACCS-1995 -->
 
-* Es wurde ein Problem behoben, bei dem das Aktivieren von [!UICONTROL Company] und [!UICONTROL Shared Catalog] im Website-Umfang fehlschlug. <!-- ACCS-1999 -->
+* Es wurde ein Problem behoben, bei dem das Aktivieren von [!UICONTROL Company] und [!UICONTROL Shared Catalog] im Website-Umfang fehlgeschlagen ist. <!-- ACCS-1999 -->
 
 * Es wurde ein Problem behoben, bei dem einige konfigurierbare Produkte die Synchronisierung mit dem Katalog beendeten, wenn ein untergeordnetes Produkt einen leeren Wert für ein konfigurierbares Attribut hatte. <!-- ACCS-2107 -->
 
 * Es wurde ein Problem behoben, bei dem [!UICONTROL New Return] E-Mails ohne die zurückgegebenen Elemente gesendet werden konnten, die aufgelistet waren, wenn die Bedingung, Auflösung oder der Grund eines Elements nicht festgelegt war. <!-- CCSAAS-5585 -->
 
-* Es wurde ein Problem behoben, bei dem die Seite [!UICONTROL Catalog] > [!UICONTROL Categories] im [!DNL Commerce Admin] für Stores mit Kategorieattributen ohne Eingabetyp nicht geladen wurde. <!-- CCSAAS-5582 -->
+* Es wurde ein Problem behoben, bei dem die Seite [!UICONTROL Catalog] > [!UICONTROL Categories] in [!DNL Commerce Admin] nicht für Stores mit Kategorieattributen geladen werden konnte, die keinen Eingabetyp haben. <!-- CCSAAS-5582 -->
 
-* Es wurde ein Problem behoben, bei dem der [!UICONTROL Global]-Bereich nicht in [!UICONTROL Content] > [!UICONTROL Design] > [!UICONTROL Configuration] geöffnet werden konnte. <!-- CCSAAS-5583 -->
+* Es wurde ein Problem behoben, bei dem der Bereich [!UICONTROL Global] nicht in [!UICONTROL Content] > [!UICONTROL Design] > [!UICONTROL Configuration] geöffnet werden konnte. <!-- CCSAAS-5583 -->
 
-* Es wurde ein Problem behoben, bei dem Admin-Benutzer ohne Berechtigung zum Bearbeiten des Produktpreises oder des Status die [!UICONTROL Add Product] nicht öffnen konnten. <!-- CCSAAS-5584 -->
+* Es wurde ein Problem behoben, bei dem Admin-Benutzer ohne Berechtigung zum Bearbeiten des Produktpreises oder des Status die Seite [!UICONTROL Add Product] nicht öffnen konnten. <!-- CCSAAS-5584 -->
 
 * Es wurde ein Problem behoben, bei dem das Steuersatzformular nicht im Multi-Store-Modus geöffnet werden konnte. <!-- ACCS-2102 -->
 
@@ -489,36 +489,36 @@ Die folgenden Elemente wurden am 7. Oktober 2026 in Produktionsumgebungen veröf
 
 ### Firmendetails im Webhook zu Versandraten abrufen
 
-Die Payload des `plugin.out_of_process_shipping_methods.api.shipping_rate_repository.get_rates`-Webhooks enthält jetzt die benutzerdefinierten Attribute für den `company_id` und das Unternehmen des Warenkorbs, sodass [!DNL App Builder] Versandintegrationen die Eignung bestimmen können, z. B. kostenloser Versand, ohne [!DNL Commerce] aufzurufen. Ordnen Sie die `rateRequest.company` Felder in der [!UICONTROL Hook Fields]-Konfiguration des Webhooks zu. <!-- CCSAAS-5485 -->
+Die Payload des Webhooks `plugin.out_of_process_shipping_methods.api.shipping_rate_repository.get_rates` enthält jetzt die benutzerdefinierten Attribute `company_id` und des Unternehmens, sodass [!DNL App Builder] Versandintegrationen die Berechtigung ermitteln können, z. B. den kostenlosen Versand, ohne [!DNL Commerce] aufzurufen. Ordnen Sie die `rateRequest.company` Felder in der [!UICONTROL Hook Fields]-Konfiguration des Webhooks zu. <!-- CCSAAS-5485 -->
 
 ### Verwalten von Katalogpreisregeln in REST
 
-Mit den neuen [REST-API](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/catalog-price-rules)Endpunkten können Integrationen (Katalogpreisregeln[&#x200B; programmgesteuert verwalten &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/catalog-rules/price-rules-catalog) suchen. <!-- ACCS-1621 -->
+Mit den neuen [REST-API-Endpunkten](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/catalog-price-rules) können Integrationen [Katalogpreisregeln](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/catalog-rules/price-rules-catalog) programmgesteuert verwalten und durchsuchen. <!-- ACCS-1621 -->
 
 Die folgenden Endpunkte sind durch die Berechtigung `Magento_CatalogRule::promo_catalog` geschützt, die auch den Bildschirm „Preisregel für den Admin-Katalog“ schützt. Zugriff auf Admin- oder Integrationsebene ist erforderlich, um diesen Endpunkt zu verwenden.
 
 * `GET /V1/catalogPriceRules/metadata` - Entdecken Sie die zulässigen Rabattaktionen und die Bedingungsattribute mit ihren Operatoren und Wertquellen.
-* `GET /V1/catalogPriceRules/search` : Listen- und Suchregeln mit den standardmäßigen searchCriteria (Filter, Sortierung, Paging).
+* `GET /V1/catalogPriceRules/search` - Listen- und Suchregeln mit den standardmäßigen Suchkriterien (Filter, Sortieren, Paging).
 * `GET /V1/catalogPriceRules/:ruleId` - Erhalten Sie eine Regel, einschließlich der vollständigen Bedingungsstruktur.
 * `POST /V1/catalogPriceRules` - Regel erstellen.
 * `PUT /V1/catalogPriceRules/:ruleId` - Aktualisieren einer Regel. Senden Sie nur die Felder, die Sie ändern möchten.
-* `DELETE /V1/catalogPriceRules/:ruleId` - Eine Regel löschen.
+* `DELETE /V1/catalogPriceRules/:ruleId` - Regel löschen.
 
 ### Schutz vordefinierter Uploads mit reCAPTCHA
 
-Sie können jetzt [!DNL Google reCAPTCHA] Validierung für die [`initiateUpload` GraphQL-Mutation &#x200B;](https://developer.adobe.com/commerce/webapi/graphql/schema/uploads/mutations/initiate-upload), um Uploads vordefinierter Dateien zu schützen. Um diese Einstellung im [!DNL Admin] zu aktivieren, navigieren Sie zu [!UICONTROL **Für vorab erstellten Upload aktivieren**] in [!UICONTROL **Stores**] > [!UICONTROL **Configuration**] > [!UICONTROL **Security**] > [!UICONTROL **Google reCAPTCHA Storefront**]. <!-- CCSAAS-5490 -->
+Sie können jetzt eine [!DNL Google reCAPTCHA]-Validierung der [`initiateUpload` GraphQL-Mutation](https://developer.adobe.com/commerce/webapi/graphql/schema/uploads/mutations/initiate-upload) verlangen, um Uploads vordefinierter Dateien zu schützen. Um diese Einstellung in der [!DNL Admin] zu aktivieren, navigieren Sie zu [!UICONTROL **Für vorab erstellten Upload aktivieren**] in [!UICONTROL **Stores**] > [!UICONTROL **Konfiguration**] > [!UICONTROL **Sicherheit**] > [!UICONTROL **Google reCAPTCHA-Storefront**]. <!-- CCSAAS-5490 -->
 
 ### Erstellen benutzerdefinierter Attribute für Rückgaben mit REST
 
-Die `/V1/returns` REST-API-Endpunkte akzeptieren benutzerdefinierte Attribute für Rücksendungen (RMA), sodass Backend-Integrationen wie Order Management-Systeme Rückgabefelder synchronisieren können, ohne die GraphQL-API der Storefront zu verwenden.
+Die `/V1/returns` REST-API-Endpunkte akzeptieren benutzerdefinierte Rückgabeattribute (RMA)-Elemente, sodass Backend-Integrationen wie Order Management-Systeme Rückgabefelder synchronisieren können, ohne die GraphQL-API der Storefront zu verwenden.
 
-Legen Sie Datei- und Bildattributwerte mit einem Schlüssel aus dem `/V1/media/initiate-upload`- und `finish-upload` fest. <!-- CCSAAS-5502 -->
+Legen Sie Datei- und Bildattributwerte mit einem Schlüssel aus dem Fluss `/V1/media/initiate-upload` und `finish-upload` fest. <!-- CCSAAS-5502 -->
 
 ### Registrierung für Gastunternehmen einschränken
 
 Mit einer neuen Konfigurationsoption können Sie verhindern, dass nicht authentifizierte Gastkunden ein Unternehmen über die `createCompany` GraphQL-Mutation im Storefront registrieren.
 
-Diese Option ist in der [!DNL Commerce Admin] nicht verfügbar. Um sie zu aktivieren, setzen Sie das `btob/company/restrict_guest_company_registration`-Konfigurations-Flag auf `1` mit dem [`PUT /V1/system/config`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/system-config) REST-API-Endpunkt:
+Diese Option ist in [!DNL Commerce Admin] nicht verfügbar. Um sie zu aktivieren, setzen Sie das Konfigurations-Flag `btob/company/restrict_guest_company_registration` mit dem REST-API-Endpunkt [`PUT /V1/system/config`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/system-config) auf `1`:
 
 ```json
 {
@@ -528,27 +528,27 @@ Diese Option ist in der [!DNL Commerce Admin] nicht verfügbar. Um sie zu aktivi
 }
 ```
 
-Wenn diese Option aktiviert ist, blockiert [!DNL Commerce] Gastaufrufer sowohl aus der `createCompany` als auch aus der `isCompanyEmailAvailable`. <!-- ACCS-1823 -->
+Wenn diese Option aktiviert ist, blockiert [!DNL Commerce] Gastaufrufer sowohl aus der `createCompany`-Mutation als auch aus der `isCompanyEmailAvailable`-Abfrage. <!-- ACCS-1823 -->
 
 ### Prüfen einer Bestellung über GraphQL
 
-Das `CustomerOrdersFilterInput` GraphQL-Eingabeobjekt unterstützt jetzt ein `original_number`, mit dem Sie nach einer beliebigen Bestellnummer in einer Kette zur Bearbeitung von Bestellungen filtern können. Die Antwort gibt die ursprüngliche Reihenfolge und alle aus nachfolgenden Bearbeitungen erstellten Bestellungen als einzelne Kette zurück, die mit dem `order_original_id` in REST übereinstimmt. <!-- ACCS-1442 -->
+Das GraphQL-Eingabeobjekt `CustomerOrdersFilterInput` unterstützt jetzt ein Feld `original_number`, mit dem Sie nach einer beliebigen Bestellnummer in einer Kette zur Bearbeitung von Bestellungen filtern können. Die Antwort gibt die ursprüngliche Reihenfolge und alle Bestellungen zurück, die aus nachfolgenden Bearbeitungen als einzelne Kette erstellt wurden, wobei der `order_original_id`-Filter in REST übereinstimmt. <!-- ACCS-1442 -->
 
 Wenden Sie sich zur Aktivierung dieser Funktion an Ihren Adobe Commerce Customer Success Manager oder erstellen Sie ein Support-Ticket.
 
 ### Planen von Katalogpreisregeln nach Datum und Uhrzeit
 
-Sie können jetzt die Tageszeit für eine [Katalogpreisregel) festlegen, &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/catalog-rules/price-rules-catalog) im [!DNL Commerce Admin] beginnt oder endet. <!-- ACCS-1762 -->
+Sie können jetzt die Tageszeit für eine [Katalogpreisregel](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/catalog-rules/price-rules-catalog) festlegen, die in der [!DNL Commerce Admin] beginnen oder enden soll. <!-- ACCS-1762 -->
 
 ### Anwenden benutzerdefinierter Versandrabatte über die Admin-REST-API
 
-Sie können jetzt über die Admin-REST[API einen beliebigen &#x200B;](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/shipping-discounts)Versandrabatt) auf einen Warenkorb anwenden, für Fälle, die nicht zu einer Warenkorb-Preisregel passen.
+Sie können jetzt über die Admin-REST-API einen beliebigen [Versandrabatt](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/shipping-discounts) auf einen Warenkorb anwenden, für Fälle, die nicht zu einer Warenkorb-Preisregel passen.
 
-Verwenden Sie `POST /V1/carts/:cartId/shipping-discount`, um den Rabatt festzulegen. Zugriff auf Admin- oder Integrationsebene ist erforderlich, um diesen Endpunkt zu verwenden. <!-- ACCS-1156 -->
+Rabatt mithilfe von `POST /V1/carts/:cartId/shipping-discount` festlegen. Zugriff auf Admin- oder Integrationsebene ist erforderlich, um diesen Endpunkt zu verwenden. <!-- ACCS-1156 -->
 
 ### Hinzufügen von Artikeln zum Warenkorb zu einem benutzerdefinierten Preis
 
-Sie können jetzt einen [benutzerdefinierten Preis für einen &#x200B;](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/cart-custom-price) festlegen, indem Sie das `custom_price`-Erweiterungsattribut zu den REST-Endpunkten (`POST /V1/carts/:cartId/items` und `PUT /V1/carts/:cartId/items/:itemId`) für das standardmäßige Hinzufügen oder Aktualisieren des Warenkorbs hinzufügen. Sie müssen ein Admin- oder Integrations-Token angeben, um einen benutzerdefinierten Preis festzulegen. Anfragen mit einem negativen Preis oder einem nicht unterstützten Produkttyp, z. B. einem Produktpaket mit dynamischer Preisgestaltung, werden abgelehnt. <!-- ACCS-1155 -->
+Sie können jetzt einen [benutzerdefinierten Preis für einen Warenkorbartikel](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/cart-custom-price) festlegen, indem Sie das `custom_price`-Erweiterungsattribut zu den REST-Endpunkten für das standardmäßige Hinzufügen oder Aktualisieren des Warenkorbartikels (`POST /V1/carts/:cartId/items` und `PUT /V1/carts/:cartId/items/:itemId`) hinzufügen. Sie müssen ein Admin- oder Integrations-Token angeben, um einen benutzerdefinierten Preis festzulegen. Anfragen mit einem negativen Preis oder einem nicht unterstützten Produkttyp, z. B. einem Produktpaket mit dynamischer Preisgestaltung, werden abgelehnt. <!-- ACCS-1155 -->
 
 ```json
 {
@@ -561,7 +561,7 @@ Sie können jetzt einen [benutzerdefinierten Preis für einen &#x200B;](https://
 }
 ```
 
-Die Endpunkte `GET /V1/carts/:cartId` und `GET /V1/carts/:cartId/items` geben auch den `custom_price` zurück.
+Die Endpunkte `GET /V1/carts/:cartId` und `GET /V1/carts/:cartId/items` geben auch den Wert `custom_price` zurück.
 
 ### Vom Administrator erstellte Warenkörbe von Warenkörben in der Storefront isolieren
 
@@ -571,44 +571,44 @@ Wenden Sie sich zur Aktivierung an Ihren Adobe Commerce Customer Success Manager
 
 ### Senden von Transaktions-E-Mails über Plattformen von Drittanbietern
 
-Mit neuen Ereignissen können Sie Transaktions-E-Mails von einer E-Mail-Plattform eines Drittanbieters, wie z. B. [!DNL Salesforce Marketing Cloud], über [!DNL App Builder] senden. Abonnieren Sie die folgenden Ereignisse über [!DNL Adobe I/O Events]: <!-- ACCS-1929 -->
+Mit neuen Ereignissen können Sie über [!DNL App Builder] Transaktions-E-Mails von einer E-Mail-Plattform eines Drittanbieters wie [!DNL Salesforce Marketing Cloud] senden. Folgende Ereignisse über [!DNL Adobe I/O Events] abonnieren: <!-- ACCS-1929 -->
 
-* `observer.customer_balance_save_after` - Ein Ladenguthaben wird gespeichert. Fügen Sie eine Abonnementregel hinzu, bei der `notify_by_email` gleich `1` ist, um ein Ereignis pro E-Mail für die Gutschrift eines Stores zu erhalten.
+* `observer.customer_balance_save_after` - Ein Kontostand wird gespeichert. Fügen Sie eine Abonnementregel hinzu, bei der `notify_by_email` gleich `1` ist, um ein Ereignis pro E-Mail für die Gutschrift eines Stores zu erhalten.
 * `observer.giftcard_item_email_send_after` - Für einen Bestellartikel wird eine E-Mail mit einer Geschenkkarte gesendet. Die Payload enthält alle Geschenkkartencodes für den Artikel.
-* `plugin.customer.api.account_management.activate` : Ein Kunde bestätigt sein Konto.
+* `plugin.customer.api.account_management.activate` - Ein Kunde bestätigt sein Konto.
 * `plugin.negotiable_quote.api.negotiable_quote_management.decline` - Ein verhandelbares Angebot wird abgelehnt.
 
 ### Bulk-API-Beschränkungen
 
-Die [Bulk-API](https://developer.adobe.com/commerce/webapi/rest/use-rest/bulk-endpoints) erzwingt jetzt eine maximale Anzahl von Entitäten pro Anfrage. Anfragen, die das Limit überschreiten, geben einen Fehler zurück. Das Feld Nicht konfigurierbare [!UICONTROL Maximum Entities Per Bulk Request] in der [Konfigurationsreferenz](https://experienceleague.adobe.com/de/docs/commerce-admin/config/general/bulk-api) zeigt das Limit an. Weitere Informationen finden Sie unter [API-](https://developer.adobe.com/commerce/webapi/get-started/api-security#input-limit-for-rest-endpoints)<!-- ACCS-703 -->
+Die [Bulk-API](https://developer.adobe.com/commerce/webapi/rest/use-rest/bulk-endpoints) erzwingt jetzt eine maximale Anzahl von Entitäten pro Anfrage. Anfragen, die das Limit überschreiten, geben einen Fehler zurück. Das nicht konfigurierbare Feld [!UICONTROL Maximum Entities Per Bulk Request] in der [Konfigurationsreferenz](https://experienceleague.adobe.com/de/docs/commerce-admin/config/general/bulk-api) zeigt das Limit an. Weitere Informationen finden Sie unter [API-Sicherheit](https://developer.adobe.com/commerce/webapi/get-started/api-security#input-limit-for-rest-endpoints). <!-- ACCS-703 -->
 
 ### Verbesserungen und Fehlerbehebungen
 
 Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen sind in dieser Version enthalten:
 
-* Der [!DNL Commerce Admin] zeigt jetzt eine Warnung an, wenn Sie einen Webhook erstellen oder bearbeiten, der die auf `on` gesetzte Adobe I/O Runtime-`X-OW-EXTRA-LOGGING`-Kopfzeile enthält. Die Kopfzeile ist für das Debugging vorgesehen und wird in der Produktion nicht empfohlen. <!-- CCSAAS-5486 -->
+* Die [!DNL Commerce Admin] zeigt jetzt eine Warnung an, wenn Sie einen Webhook erstellen oder bearbeiten, der die Adobe I/O Runtime `X-OW-EXTRA-LOGGING`-Kopfzeile enthält, die auf `on` gesetzt ist. Die Kopfzeile ist für das Debugging vorgesehen und wird in der Produktion nicht empfohlen. <!-- CCSAAS-5486 -->
 
 * Dateien, die über vordefinierte S3-Upload-URLs hochgeladen wurden, werden jetzt zusätzlich auf Malware überprüft. <!-- ACCS-1463 -->
 
 * Es wurde ein Problem behoben, bei dem die verkaufbare Menge für Produkte nicht gemeldet wurde, was fälschlicherweise die Lagerprüfungen „Zum Warenkorb hinzufügen“, „REST“ und &quot;GraphQL&quot; blockierte. <!-- ACCS-1908 -->
 
-* Es wurde ein Problem behoben, bei dem im [!DNL Commerce Admin] Kundenraster doppelte Zeilen für B2B-Kunden angezeigt wurden, die zu einem Unternehmen gehörten. <!-- ACCS-1143 -->
+* Es wurde ein Problem behoben, bei dem im Kundenraster [!DNL Commerce Admin] doppelte Zeilen für B2B-Kunden angezeigt wurden, die zu einem Unternehmen gehörten. <!-- ACCS-1143 -->
 
-* Es wurde ein Problem behoben, bei dem beim Speichern der [!DNL AEM Assets]-Integrationskonfiguration der -Mandant nicht registriert wurde. <!-- ACAP-1317 -->
+* Es wurde ein Problem behoben, bei dem beim Speichern der Integrationskonfiguration [!DNL AEM Assets] der Mandant nicht registriert wurde. <!-- ACAP-1317 -->
 
 * Es wurde ein Problem behoben, bei dem ein Sonderpreis das Ablaufdatum überdauern konnte. <!-- CCSAAS-5499 -->
 
-* Es wurde ein Problem behoben, bei dem das [!UICONTROL Return Items] für eine ausstehende Rückgabe nicht geladen werden konnte. <!-- CCSAAS-5514 -->
+* Es wurde ein Problem behoben, bei dem das Raster [!UICONTROL Return Items] für eine ausstehende Rückgabe nicht geladen werden konnte. <!-- CCSAAS-5514 -->
 
 * Es wurde ein Problem behoben, bei dem die Anforderung von Warenkorbpreisen oder -summen einen Fehler zurückgeben konnte, wenn der Warenkorb einen nicht vorrätigen Artikel enthielt. <!-- CEXT-6776 -->
 
 * Es wurde ein Problem behoben, bei dem der Inventarbenutzer die Nachrichtenwarteschlange überfordern konnte, wenn er versuchte, eine fehlende SKU zu finden. <!-- ACCS-1976 -->
 
-* Die `customerDownloadableProducts` GraphQL-Abfrage gibt jetzt Dateimetadaten für herunterladbare Produkte zurück, die mit einer externen URL konfiguriert sind, sodass Storefronts den Dateityp bestimmen können und feststellen können, ob das Asset geöffnet oder heruntergeladen werden soll. <!-- ACCS-1735 -->
+* Die GraphQL-Abfrage `customerDownloadableProducts` gibt jetzt Dateimetadaten für herunterladbare Produkte zurück, die mit einer externen URL konfiguriert sind, sodass Storefronts den Dateityp bestimmen können und feststellen können, ob das Asset geöffnet oder heruntergeladen werden soll. <!-- ACCS-1735 -->
 
-* Die `sourceAvailability` GraphQL-Abfrage wendet jetzt Berechtigungen für freigegebene B2B-Kataloge und -Kategorien an, sodass Kundinnen und Kunden nur für Produkte pro Quelle erhalten, die sie sehen dürfen. <!-- ACCS-1888 -->
+* Die GraphQL-Abfrage `sourceAvailability` wendet jetzt Berechtigungen für freigegebene B2B-Kataloge und -Kategorien an, sodass Käufer nur für Produkte pro Quelle erhalten, die sie sehen dürfen. <!-- ACCS-1888 -->
 
-* Es wurde ein Problem behoben, bei dem Kundinnen und Kunden kein Kennwort über den Begrüßungs-E-Mail-Link festlegen konnten und neu erstellte Kundinnen und Kunden nicht im [!DNL Commerce Admin] Kundenraster angezeigt wurden. <!-- ACCS-1979 -->
+* Es wurde ein Problem behoben, bei dem Kundinnen und Kunden kein Kennwort über den Begrüßungs-E-Mail-Link festlegen konnten und neu erstellte Kundinnen und Kunden nicht im Kundenraster [!DNL Commerce Admin] angezeigt wurden. <!-- ACCS-1979 -->
 
 * Es wurde ein Problem behoben, bei dem über die Auftrags-Bearbeitungs-REST-API bearbeitete Bestellungen Artikel mit dem falschen Preis speichern konnten. <!-- ACCS-1982 -->
 
@@ -618,7 +618,7 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Fehlerkorrektur - Bei einer Bestellung über GraphQL tritt jetzt kein Fehler mehr auf, wenn ein Versandsteuerartikel keinen Titel hat. <!-- CCSAAS-5552 -->
 
-* Es wurde ein Problem behoben, bei dem der `GET /V1/customers/:customerId/companyRoles` REST-Endpunkt leere Berechtigungen für einen Unternehmensadministrator zurückgab. <!-- ACCS-1998 -->
+* Es wurde ein Problem behoben, bei dem der REST-Endpunkt `GET /V1/customers/:customerId/companyRoles` leere Berechtigungen für einen Unternehmensadministrator zurückgab. <!-- ACCS-1998 -->
 
 {{accs-release}}
 
@@ -636,35 +636,35 @@ Die folgenden Elemente wurden am 22. September 2026 zu Produktionsumgebungen hin
 
 ### Anhängen von Dateien und Bildern an Rückgabeanforderungen
 
-Kunden können jetzt Dateien und Bilder hochladen, wenn sie eine Rückgabeanfrage über die Mutation Storefront [`requestReturn`](https://developer.adobe.com/commerce/webapi/graphql/schema/orders/mutations/request-return/#request-a-return-with-an-image-attachment) GraphQL senden. Verwenden Sie die [`initiateUpload` Mutation](https://developer.adobe.com/commerce/webapi/graphql/schema/uploads/mutations/initiate-upload#recaptcha-validation), um die Datei hochzuladen, und weisen Sie dann den zurückgegebenen Schlüssel einem benutzerdefinierten Rückgabeelement-Attribut zu. <!-- CCSAAS-5410 -->
+Kunden können jetzt Dateien und Bilder hochladen, wenn sie eine Rückgabeanfrage über die GraphQL-Mutation [`requestReturn`](https://developer.adobe.com/commerce/webapi/graphql/schema/orders/mutations/request-return/#request-a-return-with-an-image-attachment) der Storefront senden. Verwenden Sie die [`initiateUpload`-Mutation](https://developer.adobe.com/commerce/webapi/graphql/schema/uploads/mutations/initiate-upload#recaptcha-validation), um die Datei hochzuladen, und weisen Sie dann den zurückgegebenen Schlüssel einem benutzerdefinierten Rückgabeelement-Attribut zu. <!-- CCSAAS-5410 -->
 
 ### Darstellung der Lagerbestandsquelle steuern
 
-Jede Inventarquelle enthält jetzt einen Umschalter [!UICONTROL **In Storefront sichtbar**] auf der [Quellbearbeitungsseite](https://experienceleague.adobe.com/de/docs/commerce-admin/inventory/sources/sources-add) in der [!DNL Commerce Admin] ([!UICONTROL **Stores**] > [!UICONTROL **Inventar**] > [!UICONTROL **Sources**]). Die [`sourceAvailability`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/source-availability) GraphQL-Abfrage gibt nur Stock-Informationen für Quellen zurück, die Sie als sichtbar kennzeichnen. Quellen sind standardmäßig ausgeblendet. <!-- ACCS-1645 -->
+Jede Inventarquelle enthält jetzt auf der [Seite zur Quellbearbeitung](https://experienceleague.adobe.com/de/docs/commerce-admin/inventory/sources/sources-add) in den [!DNL Commerce Admin] einen Umschalter [!UICONTROL **Sichtbar auf Storefront**] ([!UICONTROL **Stores**] > [!UICONTROL **Inventar**] > [!UICONTROL **Quellen**]). Die GraphQL-Abfrage [`sourceAvailability`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/source-availability) gibt nur Stock-Informationen für Quellen zurück, die Sie als sichtbar kennzeichnen. Quellen sind standardmäßig ausgeblendet. <!-- ACCS-1645 -->
 
 ### Anleitung für Sendungen aus mehreren Quellen
 
-Wenn ein Auftrag Artikel enthält, die für verschiedene Lagerquellen nominiert sind, werden Sie jetzt automatisch von der Seite [!DNL Commerce Admin] [!UICONTROL **Source-Auswahl**] durch die Auswahl der entsprechenden Herkunft für jeden Artikel geleitet. <!-- ACCS-1832 -->
+Wenn eine Bestellung Artikel enthält, die für verschiedene Inventarquellen nominiert sind, werden Sie jetzt automatisch von der Seite [!DNL Commerce Admin] [!UICONTROL **Source-Auswahl**] durch die Auswahl der entsprechenden Quelle für jeden Artikel geleitet. <!-- ACCS-1832 -->
 
 ### Verfügbarkeitsdetails der Abfragenquelle für die Storefront
 
-Die [`sourceAvailability`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/source-availability) GraphQL-Abfrage gibt jetzt zusätzliche Informationen für Storefronts zurück:
+Die GraphQL-Abfrage [`sourceAvailability`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/source-availability) gibt jetzt zusätzliche Informationen für Storefronts zurück:
 
-* Jede Quelle enthält ihre `name` und ein `is_pickup_location_active` Flag, sodass Storefronts Quellnamen anzeigen und aktive Abholorte im Laden identifizieren können. <!-- ACCS-1614 -->
+* Jede Quelle enthält ihre `name`- und eine `is_pickup_location_active`-Markierung, sodass Storefronts Quellnamen anzeigen und aktive Abholorte im Laden identifizieren können. <!-- ACCS-1614 -->
 
-* Der `SourceAvailability` umfasst jetzt `is_saleable`- und `backorder_message`, sodass Storefronts [!UICONTROL Add to Cart] auf echter Verkaufsfähigkeit anstatt auf physischem Bestand prüfen können. <!-- ACCS-1858 -->
+* Der Typ `SourceAvailability` enthält jetzt die Felder `is_saleable` und `backorder_message`, sodass Storefronts [!UICONTROL Add to Cart] auf die tatsächliche Verkaufsfähigkeit anstatt auf den physischen Bestand auswerten können. <!-- ACCS-1858 -->
 
 ### Abrufen von Kundenberechtigungen
 
-Ein neuer [!DNL Commerce]-REST-Endpunkt (`GET /V1/customers/:customerId/companyRoles`) gibt alle Unternehmensrollen und -berechtigungen zurück, die einem Kunden zugewiesen wurden. Der GraphQL-`CompanyBasicInfo` umfasst jetzt auch `role_id`-, `role_name`- und Berechtigungsdaten, sodass Integrationen die Unternehmensrollenzuweisungen eines Benutzers für alle zugehörigen Konten in einer einzigen Anfrage abrufen können. <!-- ACCS-1617 -->
+Ein neuer [!DNL Commerce] REST-Endpunkt (`GET /V1/customers/:customerId/companyRoles`) gibt alle Unternehmensrollen und -berechtigungen zurück, die einem Kunden zugewiesen sind. Der GraphQL-`CompanyBasicInfo`-Typ enthält jetzt auch `role_id`-, `role_name`- und Berechtigungsdaten, sodass Integrationen die Unternehmensrollenzuweisungen einer Benutzerin oder eines Benutzers für alle zugehörigen Konten in einer einzigen Anfrage abrufen können. <!-- ACCS-1617 -->
 
 ### Webhook zum Speichern einer Rechnung abonnieren
 
-Mit dem `observer.sales_order_invoice_save_after` Webhook können Sie Logik nach dem Speichern einer Rechnung ausführen. <!-- CEXT-6706 -->
+Mit dem Webhook `observer.sales_order_invoice_save_after` können Sie nach dem Speichern einer Rechnung eine Logik ausführen. <!-- CEXT-6706 -->
 
 ### Informationen zu nominierten Quellen anzeigen
 
-Wenn ein Auftrag Artikel mit einer bestimmten Lagerquelle enthält, kennzeichnet der [!DNL Commerce Admin] diese Artikel jetzt auf der Seite „Auftragsansicht“ und im Bildschirm „Auswahl der Lieferquelle“, sodass Händler Bestellungen aus der richtigen Quelle ausführen können. <!-- ACCS-941 -->
+Wenn ein Auftrag Artikel mit einer nominierten Lagerquelle enthält, kennzeichnet [!DNL Commerce Admin] diese Artikel jetzt auf der Auftragsansichtsseite und im Bildschirm zur Auswahl der Lieferquelle, sodass Händler Bestellungen aus der richtigen Quelle ausführen können. <!-- ACCS-941 -->
 
 ### Verbesserungen und Fehlerbehebungen
 
@@ -682,13 +682,13 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Es wurde ein Problem behoben, bei dem eine Warenkorb-Preisregel nicht vorhandene Start- oder Enddaten akzeptierte. <!-- ACCS-1902 -->
 
-* Fehlerkorrektur - Die [!UICONTROL Catalog]-Konfiguration kann jetzt gespeichert werden. <!-- CCSAAS-5436 -->
+* Ein Problem wurde behoben, das dazu führte, dass die Konfiguration [!UICONTROL Catalog] nicht gespeichert wurde. <!-- CCSAAS-5436 -->
 
-* Fehlerkorrektur - Bei gleichzeitigen Anfragen an die Import-API tritt jetzt kein Fehler mehr auf (`POST /V1/import/json`). <!-- ACCS-1053 -->
+* Fehlerkorrektur - Bei gleichzeitigen Anfragen an die Import-API (`POST /V1/import/json`) tritt jetzt kein Fehler mehr auf. <!-- ACCS-1053 -->
 
 * Es wurde ein Problem behoben, bei dem die Verkaufsmenge die Verfügbarkeit von Produkten mit einer nominierten Lagerquelle überbewerten konnte. <!-- ACCS-1103 -->
 
-* Es wurde ein Problem behoben, bei dem die Order Comment API (`POST /V1/orders/{id}/comments`) die Groß-/Kleinschreibung nicht berücksichtigte. <!-- ACCS-1752 -->
+* Es wurde ein Problem behoben, bei dem die Order Comment-API (`POST /V1/orders/{id}/comments`) die Groß-/Kleinschreibung nicht berücksichtigte. <!-- ACCS-1752 -->
 
 {{accs-release}}
 
@@ -708,52 +708,52 @@ Die folgenden Artikel wurden am 8. September 2026 in der Produktionsumgebung ver
 
 [!DNL Adobe Commerce as a Cloud Service] enthält jetzt alle Änderungen ab [!DNL Adobe Commerce] Version 2.4.9.
 
-Weitere Informationen finden Sie in den Versionshinweisen zu [Adobe Commerce &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-operations/release/notes/adobe-commerce/2-4-9).4.9.
+Weitere Informationen finden Sie in den Versionshinweisen zu [Adobe Commerce 2.4.9](https://experienceleague.adobe.com/de/docs/commerce-operations/release/notes/adobe-commerce/2-4-9).
 
 ### Synchronisieren von Sandbox- und Produktionskonfigurationen über die REST-API
 
-Neue [`GET`- und `PUT /V1/system/config`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/system-config)-REST-API-Endpunkte ermöglichen es Integrationen, Commerce-Systemkonfigurationswerte zu lesen und zu aktualisieren, einschließlich:
+Mit den neuen [`GET`- und `PUT /V1/system/config`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/system-config) REST-API-Endpunkten können Integrationen Commerce-Systemkonfigurationswerte lesen und aktualisieren, darunter:
 
 * Informationen speichern
 * Versand- und Steuereinstellungen
 * Einstellungen für Zahlungsmethoden
 * B2B- und Unternehmenseinstellungen
 
-Diese Endpunkte ermöglichen es Admins, die Konfiguration in Umgebungen programmgesteuert zu synchronisieren, anstatt die [!DNL Commerce Admin] manuell neu zu konfigurieren. Wenn Sie `GET /V1/system/config` in Ihrer Sandbox-Umgebung ausführen und dann `PUT /V1/system/config` mit der zuvor abgerufenen Sandbox-Konfiguration ausführen, können Sie Konfigurationsänderungen von Sandbox mit der Produktion synchronisieren. <!-- ACCS-607, CCSAAS-5346 -->
+Diese Endpunkte ermöglichen es Admins, die Konfiguration in allen Umgebungen programmgesteuert zu synchronisieren, anstatt [!DNL Commerce Admin] manuell neu zu konfigurieren. Wenn Sie `GET /V1/system/config` in Ihrer Sandbox-Umgebung ausführen und dann `PUT /V1/system/config` mit der zuvor abgerufenen Sandbox-Konfiguration ausführen, können Sie Konfigurationsänderungen von Sandbox mit der Produktion synchronisieren. <!-- ACCS-607, CCSAAS-5346 -->
 
 ### Verfügbarkeit des Abfrageinventars über GraphQL
 
-Eine neue [`sourceAvailability`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/source-availability) GraphQL-Abfrage gibt die Lagerverfügbarkeit pro Quelle für eine oder mehrere SKUs zurück, sodass Storefronts wie Produkt- und Kategorieseiten genaue Lagerinformationen für jede Lagerquelle anzeigen können.
+Eine neue GraphQL-Abfrage [`sourceAvailability`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/source-availability) gibt die Lagerverfügbarkeit pro Quelle für eine oder mehrere SKUs zurück, sodass Storefronts wie Produkt- und Kategorieseiten genaue Lagerinformationen für jede Lagerquelle anzeigen können.
 
-[Verfügbarkeit **pro Source**](https://experienceleague.adobe.com/de/docs/commerce-admin/inventory/configuration/global-options). <!-- ACCS-933 -->
+[Verfügbarkeit für **pro Source aktivieren**](https://experienceleague.adobe.com/de/docs/commerce-admin/inventory/configuration/global-options). <!-- ACCS-933 -->
 
 ### Lesen persistenter Wunschlisten- und Kontofreigabeeinstellungen über GraphQL
 
-Die [`storeConfig`](https://developer.adobe.com/commerce/webapi/graphql/schema/store/queries/store-config/#query-a-stores-persistent-cart-and-account-sharing-configuration) GraphQL-Abfrage gibt jetzt `persistent_enabled`-, `persistent_shopping_cart`-, `persistent_options_wishlist`- und `share_customer_accounts_scope`-Konfigurationswerte zurück, sodass Storefronts ohne Kontaktaufnahme mit dem Support auf die persistenten Warenkorb- und Wunschlisteneinstellungen des Händlers zugreifen können. <!-- USF-4051 -->
+Die GraphQL-Abfrage [`storeConfig`](https://developer.adobe.com/commerce/webapi/graphql/schema/store/queries/store-config/#query-a-stores-persistent-cart-and-account-sharing-configuration) gibt jetzt die Konfigurationswerte `persistent_enabled`, `persistent_shopping_cart`, `persistent_options_wishlist` und `share_customer_accounts_scope` zurück, sodass Storefronts auf die Einstellungen für den beständigen Warenkorb und die Wunschliste von Händlern zugreifen können, ohne den Support zu kontaktieren. <!-- USF-4051 -->
 
 ### Kundenbestellungen nach Produkt, SKU oder Auftrags-ID suchen
 
-Die [`CustomerOrdersFilterInput`](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/queries/customer) GraphQL-Eingabe unterstützt jetzt ein optionales `search`, das mit der Bestellnummer, der Artikel-SKU oder dem Artikelnamen in Kombination mit anderen von Ihnen bereitgestellten Filtern übereinstimmt. <!-- USF-4290 -->
+Die GraphQL-Eingabe [`CustomerOrdersFilterInput`](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/queries/customer) unterstützt jetzt ein optionales Feld `search`, das mit der Bestellnummer, der Artikel-SKU oder dem Elementnamen in Kombination mit anderen von Ihnen bereitgestellten Filtern übereinstimmt. <!-- USF-4290 -->
 
 ### Aktualisieren und Löschen benutzerdefinierter E-Mail-Vorlagen über die API
 
-Mit den neuen `PUT`- und `DELETE`-Endpunkten [benutzerdefinierte E-Mail](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/)-Vorlagen können Integrationen benutzerdefinierte E-Mail-Vorlagen aktualisieren und löschen. <!-- CCSAAS-5091 -->
+Mit den neuen `PUT` und `DELETE` [benutzerdefinierten E-Mail](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/)-Vorlagen-Endpunkten können Integrationen benutzerdefinierte E-Mail-Vorlagen aktualisieren und löschen. <!-- CCSAAS-5091 -->
 
 ### Anzeigen von Produktoptionengruppen und -kennungen über die REST-API
 
-Der `GET /V1/products/:sku/options` REST-Aufruf gibt jetzt für jede Option `group`- und `option_uids`-Felder zurück, die mit den bereits über GraphQL verfügbaren Kennungen übereinstimmen. <!-- ACCS-1370 -->
+Der `GET /V1/products/:sku/options`-REST-Aufruf gibt jetzt für jede Option die Felder `group` und `option_uids` zurück, wobei die bereits über GraphQL verfügbaren Kennungen übereinstimmen. <!-- ACCS-1370 -->
 
 ### Neue freigegebene Katalogereignisse
 
 Die folgenden freigegebenen Katalogereignisse können jetzt mit [!DNL Adobe I/O Events] abonniert werden:<!-- ACCS-1532 -->
 
 * Kategoriezuweisung (`observer.shared_catalog_assign_categories`)
-* Zuweisung von Kategorien aufheben (`observer.shared_catalog_unassign_categories`)
+* Zuweisung von Kategorie aufheben (`observer.shared_catalog_unassign_categories`)
 * Unternehmenszuweisung (`plugin.magento.shared_catalog.api.company_management.assign_companies`)
-* Zuweisung von Unternehmen aufheben (`plugin.magento.shared_catalog.api.company_management.unassign_companies`)
+* Zuweisung von Firma aufheben (`plugin.magento.shared_catalog.api.company_management.unassign_companies`)
 * Zuweisung von Firma für alle aufheben (`plugin.magento.shared_catalog.api.company_management.unassign_all_companies`)
 * Freigegebener Katalog gespeichert (`plugin.magento.shared_catalog.api.shared_catalog_repository.save`)
-* Löschen eines freigegebenen Katalogs (`plugin.magento.shared_catalog.api.shared_catalog_repository.delete`)
+* Freigegebener Katalog gelöscht (`plugin.magento.shared_catalog.api.shared_catalog_repository.delete`)
 
 ### Verwenden von Unternehmensadressen für Bestellungen, Angebote und Rücksendungen
 
@@ -770,28 +770,28 @@ Die Adressbücher des Unternehmens sind jetzt in zusätzliche B2B-Workflows inte
 * Verhandelbare Angebote
 * Angebotsvorlagen
 
-Detaillierte Informationen, einschließlich GraphQL-Mutationen und REST-Endpunkten, finden Sie im [Änderungsprotokoll zur Storefront-Kompatibilität des B2B-Pakets](https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/changelog/#storefront-compatibility-b2b-package-v1-0-24-2026-07-20).
+Detaillierte Informationen, einschließlich GraphQL-Mutationen und REST-Endpunkten, finden Sie im Änderungsprotokoll zum [Storefront-Kompatibilitätspaket für B2B](https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/changelog/#storefront-compatibility-b2b-package-v1-0-24-2026-07-20).
 
 <!-- USF-3629, USF-4187, USF-4188, USF-4189, USF-4191, USF-4192, USF-4193, USF-4194, USF-4195 -->
 
-### Ausblenden von Bildern in Store-Ansichten in [!DNL AEM Assets]
+### Bilder aus Store-Ansichten in [!DNL AEM Assets] ausblenden
 
-[!DNL AEM Assets] Integration unterstützt jetzt einen `hiddenStoreViews`, sodass importierte Bilder in bestimmten Store-Ansichten als ausgeblendet angezeigt werden können. Auf diese Weise können Sie verschiedene Produktbilder für verschiedene regionale oder demografische Storefronts anzeigen. <!-- ACAP-1308 -->
+Die [!DNL AEM Assets]-Integration unterstützt jetzt einen `hiddenStoreViews`-Parameter, sodass importierte Bilder in bestimmten Store-Ansichten als ausgeblendet erfasst werden können. Auf diese Weise können Sie verschiedene Produktbilder für verschiedene regionale oder demografische Storefronts anzeigen. <!-- ACAP-1308 -->
 
 ### Onboarding von PayPal-Konten im Website-Umfang
 
-Händler können das Onboarding eines anderen PayPal-Kontos auf der Website jetzt direkt von der [!DNL Commerce Admin] aus selbst bearbeiten. Payment Services Home enthält jetzt eine Schaltfläche **Verbinden eines anderen PayPal-Kontos für eine Website**, die zur Admin-Konfigurationsseite für Zahlungsmethoden weiterleitet. Weitere [&#x200B; finden Sie unter „Verbinden eines anderen PayPal](https://experienceleague.adobe.com/de/docs/commerce/payment-services/configure/connect-website-account)Kontos für eine Website“. <!-- PAY-6961 -->
+Händler können jetzt das Onboarding eines anderen PayPal-Kontos auf der Website direkt über [!DNL Commerce Admin] selbst durchführen. Die Zahlungsdienste-Startseite enthält jetzt die Schaltfläche **Mit einem anderen PayPal-Konto für eine Website verbinden**, die zur Admin-Konfigurationsseite für Zahlungsmethoden weiterleitet. Weitere Informationen finden Sie unter [Verbindung mit einem anderen PayPal-Konto für eine Website herstellen](https://experienceleague.adobe.com/de/docs/commerce/payment-services/configure/connect-website-account). <!-- PAY-6961 -->
 
 ### Kostenlose Preisregeln für Geschenkwagen
 
-Die [**Kostenlose Geschenk** Warenkorb-Preisregel](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-free-gift) ist jetzt in der [!DNL Commerce Admin] für Storefronts verfügbar.
+Die Preisregel [**Geschenk kostenlos** für den Warenkorb](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-free-gift) ist jetzt in der [!DNL Commerce Admin] für Storefronts verfügbar.
 <!-- AC-17678 -->
 
 Mit dieser Regel können Sie ein kostenloses Geschenkprodukt zum Warenkorb hinzufügen, wenn die Regelbedingungen erfüllt sind. Wenn eine Regel eine Auswahl erfordert, können Käufer eine Geschenk-SKU mit der neuen [`selectFreeGiftForCart`](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift) GraphQL-Mutation auswählen, die konfigurierbare und gebündelte Geschenkprodukte unterstützt.
 
 ### Planen von Warenkorbpreisregeln nach Datum und Uhrzeit
 
-Sie können jetzt die Tageszeit festlegen, zu der eine [Warenkorb-Preisregel](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-create#rule-information) im [!DNL Commerce Admin] beginnen oder enden soll. Das Raster Warenkorbpreisregeln zeigt die geplanten Zeiten an und die REST-API berücksichtigt eine am `from_date` und `to_date` eingereichte Zeit, anstatt die Regel auf Mitternacht festzulegen. <!-- ACCS-970 -->
+Sie können jetzt die Tageszeit festlegen, zu der eine [Warenkorb-Preisregel](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-create#rule-information) in der [!DNL Commerce Admin] beginnen oder enden soll. Im Raster „Warenkorbpreisregeln“ werden die geplanten Zeiten angezeigt und die REST-API berücksichtigt eine am `from_date` und `to_date` eingereichte Zeit, anstatt die Regel auf Mitternacht festzulegen. <!-- ACCS-970 -->
 
 <!-- commenting this out until the B2B compatibility package version is live. -->
 
@@ -819,7 +819,7 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Es wurde ein Problem mit [!DNL PayPal] SDK-Parametern behoben, das sich auf das Checkout-Rendering auswirken konnte. <!-- PAY-6961 -->
 
-* Es wurde ein Problem behoben, bei dem nicht unterstützte [!DNL Payment Services]-Zahlungsmethoden an der Kasse angezeigt wurden. <!-- PAY-6976 -->
+* Es wurde ein Problem behoben, bei dem nicht unterstützte [!DNL Payment Services] Zahlungsmethoden an der Kasse angezeigt wurden. <!-- PAY-6976 -->
 
 * Es wurde ein Problem behoben, bei dem Ereignis-Payloads mit Feldern mit Array-Werten, wie freigegebene Katalogkategorie- und Unternehmenszuweisungsereignisse, leere Objekte anstelle der erwarteten Daten enthalten konnten. <!-- CEXT-6554 -->
 
@@ -829,7 +829,7 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Es wurde ein Problem behoben, bei dem die gleichzeitige Zuweisung oder das Aufheben der Zuweisung von Produkten in verschiedenen freigegebenen Katalogen gelegentlich fehlschlagen konnte. <!-- CCSAAS-5287 -->
 
-* Wenn Sie **In Suchoptionen verwenden** auf Nein setzen, bleibt das Attribut als Rasterspalte sichtbar, zählt jedoch nicht zum 16-Spalten-Limit. <!-- CCSAAS-5370 -->
+* Wenn Sie **In Suchoptionen verwenden** auf „Nein“ setzen, bleibt das Attribut als Rasterspalte sichtbar, zählt jedoch nicht zum 16-Spalten-Limit. <!-- CCSAAS-5370 -->
 
 * Es wurde ein Problem behoben, das sich auf die Admin-Navigation auswirken konnte. <!-- CCSAAS-5232 -->
 
@@ -849,7 +849,7 @@ Die folgenden Artikel wurden am 12. August 2026 in der Produktionsumgebung verö
 
 ### Abonnieren eines Ereignisses für Rechnungszahlungen
 
-Bei der Aufzeichnung einer Rechnungszahlung wird ein neues `observer.sales_order_invoice_pay`-Ereignis ausgegeben, sodass Integrationen das Ereignis abonnieren können, anstatt nach Änderungen des Rechnungsstatus zu fragen. <!-- CEXT-5983 -->
+Bei der Aufzeichnung einer Rechnungszahlung wird ein neues `observer.sales_order_invoice_pay`-Ereignis ausgegeben, sodass Integrationen das Ereignis abonnieren können, anstatt nach Änderungen des Rechnungsstatus abzurufen. <!-- CEXT-5983 -->
 
 ### Verbesserungen und Fehlerbehebungen
 
@@ -875,18 +875,18 @@ Ab dem 28. Juli 2026 sind die folgenden Elemente in Produktionsumgebungen verfü
 >
 >Diese Funktion ist standardmäßig deaktiviert. Wenden Sie sich zur Aktivierung an Ihren Adobe Commerce Customer Success Manager oder erstellen Sie ein Support-Ticket.
 
-Neue [REST-API](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/order-management/)Endpunkte replizieren die [!DNL Commerce Admin]-Funktion [!UICONTROL **Bestellung bearbeiten**] mit der Integrationen eine Bestellung programmgesteuert bearbeiten können:
+Neue [REST-API-Endpunkte](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/order-management/) replizieren die Funktion [!DNL Commerce Admin] [!UICONTROL **Bestellung bearbeiten**], sodass Integrationen eine Bestellung programmgesteuert bearbeiten können:
 
 | Methode | Endpunkt | Beschreibung |
 | --- | --- | --- |
 | `POST` | `/V1/orders/{orderId}/edit/start` | Kopieren Sie die Bestellung in einen neuen bearbeitbaren Warenkorb und geben Sie die Warenkorb-ID zurück. |
 | `POST` | `/V1/orders/{orderId}/edit/submit` | Senden Sie den geänderten Warenkorb als neue Bestellung und stornieren Sie die ursprüngliche Bestellung. |
 
-Ändern Sie nach dem Aufruf von `edit/start` den zurückgegebenen Warenkorb mit den standardmäßigen Warenkorb-REST-Endpunkten und rufen Sie dann `edit/submit` auf. Die neue Bestellung übernimmt die Zahlungsmethode der ursprünglichen Bestellung, es sei denn, Sie überschreiben sie über den Warenkorb, und sie wird als verknüpfter Ersatz für das stornierte Original erstellt. Für beide Endpunkte ist die `Magento_Sales::actions_edit` ACL-Ressource erforderlich. <!-- ACCS-1284 -->
+Ändern Sie nach dem Aufruf von `edit/start` den zurückgegebenen Warenkorb mit den standardmäßigen Warenkorb-REST-Endpunkten und rufen Sie dann `edit/submit` auf. Die neue Bestellung übernimmt die Zahlungsmethode der ursprünglichen Bestellung, es sei denn, Sie überschreiben sie über den Warenkorb, und sie wird als verknüpfter Ersatz für das stornierte Original erstellt. Für beide Endpunkte ist die ACL-Ressource `Magento_Sales::actions_edit` erforderlich. <!-- ACCS-1284 -->
 
 ### Bestellungen und Rechnungen nach Firma filtern
 
-Die `GET /V1/orders`- und `GET /V1/invoices`-REST-API-Endpunkte unterstützen jetzt die Filterung nach `company_id` und `company_name`, sodass B2B-Integrationen Bestellungen oder Rechnungen für ein bestimmtes Unternehmen in einer einzigen Anfrage abrufen können. <!-- ACCS-1111, CCSAAS-5076 -->
+Die `GET /V1/orders`- und `GET /V1/invoices` REST-API-Endpunkte unterstützen jetzt das Filtern nach `company_id` und `company_name`, sodass B2B-Integrationen in einer einzigen Anfrage Bestellungen oder Rechnungen für ein bestimmtes Unternehmen abrufen können. <!-- ACCS-1111, CCSAAS-5076 -->
 
 ### Importieren Sie mehr Couponcodes pro Datei
 
@@ -894,7 +894,7 @@ Die Obergrenze für den Massenimport von Gutscheinen pro Datei kann angepasst we
 
 ### Verwalten von benutzerdefinierten E-Mail-Vorlagen über die API
 
-Mit den folgenden neuen REST-API-Endpunkten können Integrationen (benutzerdefinierte E-Mail[Vorlagen) auflisten, abrufen und erstellen](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/):
+Mit den folgenden neuen REST-API-Endpunkten können Integrationen [benutzerdefinierte E-Mail-Vorlagen](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) auflisten, abrufen und erstellen:
 
 | Methode | Endpunkt | Beschreibung |
 | --- | --- | --- |
@@ -902,9 +902,9 @@ Mit den folgenden neuen REST-API-Endpunkten können Integrationen (benutzerdefin
 | `GET` | `/V1/custom-email/templates/{id}` | Rufen Sie eine einzelne Vorlage ab, einschließlich ihres Textkörpers und Stils. |
 | `POST` | `/V1/custom-email/templates` | Erstellen Sie eine benutzerdefinierte E-Mail-Vorlage und geben Sie deren Server-zugewiesene ID zurück. |
 
-Verwenden Sie eine zurückgegebene Vorlagen-ID mit dem `POST /V1/custom-email/send`-Endpunkt, anstatt die ID manuell zu suchen.
+Anstatt die ID manuell zu suchen, eine zurückgegebene Vorlagen-ID mit dem Endpunkt `POST /V1/custom-email/send` verwenden.
 
-Alle `custom-email`-Endpunkte erfordern Zugriff auf die `Marketing > Communications > Email template` [Rollenressource](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/user-accounts/permissions-user-roles#step-2assign-resources). <!-- CCSAAS-5089, CCSAAS-5090 -->
+Alle `custom-email` Endpunkte erfordern Zugriff auf die `Marketing > Communications > Email template` [Rollenressource](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/user-accounts/permissions-user-roles#step-2assign-resources). <!-- CCSAAS-5089, CCSAAS-5090 -->
 
 ### Verwalten der vollständigen Bestellsequenz über die REST-API
 
@@ -912,7 +912,7 @@ Alle `custom-email`-Endpunkte erfordern Zugriff auf die `Marketing > Communicati
 >
 >Diese Funktion ist experimentell und muss aktiviert werden, indem Sie sich an Ihren Adobe Commerce Customer Success Manager wenden oder ein Support-Ticket erstellen.
 
-Neue [`orderChain`-REST-API](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/order-management/)Endpunkte: Ermöglicht Integrationen die Änderung einer Bestellung anhand der zugehörigen ID und die automatische Auflösung der gesamten Kette bearbeiteter Bestellungen:
+Neue [`orderChain` REST-API-Endpunkte](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/order-management/) ermöglichen es Integrationen, eine Bestellung anhand ihrer ID zu ändern und automatisch die gesamte Kette bearbeiteter Bestellungen aufzulösen:
 
 | Methode | Endpunkt | Beschreibung |
 | --- | --- | --- |
@@ -925,7 +925,7 @@ Neue [`orderChain`-REST-API](https://developer.adobe.com/commerce/webapi/rest/sa
 | `GET` | `/V1/orderChain/{id}/comments` | Abrufen der Bestellkommentare. |
 | `GET` | `/V1/orderChain/{id}/statuses` | Abrufen des aktuellen Bestellstatus. |
 
-`GET` Endpunkte, die das Filtern von Rechnungen, Sendungen, Gutschriften und Rücksendungen unterstützen, unterstützen jetzt das Filtern nach `order_original_id`. Die Filterung nach `order_original_id` gibt Details zur gesamten Bestellkette zurück, nicht nur zur einzelnen Bestellung. Ein Beispiel-Endpunkt, der diese Funktion unterstützt, ist `GET /V1/invoices`. <!-- ACCS-1004, ACCS-1005 -->
+`GET` Endpunkte, die das Filtern von Rechnungen, Sendungen, Gutschriften und Rücksendungen unterstützen, unterstützen jetzt das Filtern nach `order_original_id`. Die Filterung nach `order_original_id` gibt Details zur gesamten Bestellkette zurück, nicht nur zur einzelnen Bestellung. Ein Beispielendpunkt, der diese Funktion unterstützt, ist `GET /V1/invoices`. <!-- ACCS-1004, ACCS-1005 -->
 
 ### Suchen des Sortierrasters nach benutzerdefinierten Attributwerten
 
@@ -933,11 +933,11 @@ Neue [`orderChain`-REST-API](https://developer.adobe.com/commerce/webapi/rest/sa
 >
 >Diese Funktion ist standardmäßig deaktiviert. Wenden Sie sich zur Aktivierung an Ihren Adobe Commerce Customer Success Manager oder erstellen Sie ein Support-Ticket.
 
-Händler können jetzt das [!DNL Commerce Admin] Raster nach den Werten filtern, die in benutzerdefinierten Sortierattributen gespeichert sind. In [!UICONTROL **Filterzeile für das Sortierraster ist**] Filter „Benutzerdefinierte Attribute“ verfügbar.<!-- ACCS-923 -->
+Händler können jetzt das Bestellraster [!DNL Commerce Admin] nach den Werten filtern, die in den benutzerdefinierten Sortierattributen gespeichert sind. In der Filterzeile für das Sortierraster ist ein Filter für [!UICONTROL **benutzerdefinierte Attribute**] verfügbar.<!-- ACCS-923 -->
 
 ### Eine nominierte Lagerquelle für Warenkorbartikel festlegen
 
-Die neue `setNominatedSourceOnCartItems` GraphQL-Mutation weist den Artikeln des Warenkorbs eine bestimmte Inventarquelle zu und unterstützt Szenarien wie eine Ladenaufnahme (BOPIS) und eine Lieferung aus dem Geschäft. Die Mutation akzeptiert eine `cart_id` und eine Liste von Elementen mit jeweils einem `cart_item_uid` und einem `source_code` und gibt alle `rejected_items` mit einem strukturierten Fehler-Code zurück: `UNKNOWN_SOURCE`, `SOURCE_DISABLED`, `NOT_ENOUGH_QTY` oder `SKU_SOURCE_CONFLICT`. Jede SKU in einem Warenkorb wird in eine einzelne nominierte Quelle aufgelöst. Die Übergabe einer Null- oder leeren `source_code` löscht die Nominierung. <!-- ACCS-932 -->
+Die neue `setNominatedSourceOnCartItems` GraphQL-Mutation weist Warenkorbelementen eine bestimmte Inventarquelle zu und unterstützt Szenarien wie Ladenaufnahme (BOPIS) und Versand aus dem Geschäft. Die Mutation akzeptiert eine `cart_id` und eine Liste von Elementen mit jeweils einer `cart_item_uid` und einer `source_code` und gibt alle `rejected_items` mit dem strukturierten Fehler-Code `UNKNOWN_SOURCE`, `SOURCE_DISABLED`, `NOT_ENOUGH_QTY` oder `SKU_SOURCE_CONFLICT` zurück. Jede SKU in einem Warenkorb wird in eine einzelne nominierte Quelle aufgelöst. Die Übergabe einer null oder leeren `source_code` löscht die Nominierung. <!-- ACCS-932 -->
 
 ### Ereignis für Warenkörbe abonnieren, die mit Erinnerungsregeln übereinstimmen
 
@@ -945,11 +945,11 @@ Ein neues `observer.reminder_matched_carts`-Ereignis wird ausgegeben, nachdem di
 
 ### Transaktions-E-Mails nach Bereich oder Vorlage unterdrücken
 
-Eine neue Konfiguration [E-Mail](https://experienceleague.adobe.com/de/docs/commerce-admin/config/services/email-suppression)Unterdrückung) ([!UICONTROL **Stores**] > [!UICONTROL **Konfiguration**] > [!UICONTROL **Adobe Services**] > [!UICONTROL **E-Mail-Unterdrückung**]) ermöglicht es Admins, [!DNL Commerce] selektiv vom Versand von Transaktions-E-Mails abzuhalten. E-Mails können nach Funktionsbereich (Kundenkonto, Order Management, Rückgabe, Checkout, Marketing oder B2B) oder nach einer exakten Liste von Vorlagenkennungen unterdrückt werden.<!-- ACCS-1025 -->
+Eine neue Konfiguration für [E-Mail-Unterdrückung](https://experienceleague.adobe.com/de/docs/commerce-admin/config/services/email-suppression) ([!UICONTROL **Speichert**] > [!UICONTROL **Konfiguration**] > [!UICONTROL **Adobe Services**] > [!UICONTROL **E-Mail-Unterdrückung**]) ermöglicht es Admins, [!DNL Commerce] selektiv daran zu hindern, Transaktions-E-Mails zu senden. E-Mails können nach Funktionsbereich (Kundenkonto, Order Management, Rückgabe, Checkout, Marketing oder B2B) oder nach einer exakten Liste von Vorlagenkennungen unterdrückt werden.<!-- ACCS-1025 -->
 
 ### Anzeigen des Auftragsänderungsverlaufs in der Admin Console
 
-Auf der Seite mit den [!DNL Commerce Admin] Auftragsdetails wird nun die vollständige Änderungssequenz für eine Bestellung angezeigt, die die ursprüngliche Bestellung und alle durch nachfolgende Bearbeitungen erstellten untergeordneten Bestellungen enthält. Händler können in der Sequenzansicht zwischen Aufträgen navigieren, die Sichtbarkeit stornierter Aufträge umschalten und auf alle zugehörigen Rechnungen, Lieferungen, Gutschriften und Bestellkommentare zugreifen.<!-- ACCS-968 -->
+Auf der Seite mit den Bestelldetails [!DNL Commerce Admin] wird nun die vollständige Änderungssequenz für eine Bestellung angezeigt, die die ursprüngliche Bestellung und alle durch nachfolgende Bearbeitungen erstellten untergeordneten Bestellungen enthält. Händler können in der Sequenzansicht zwischen Bestellungen navigieren, die Sichtbarkeit stornierter Bestellungen umschalten und auf alle zugehörigen Rechnungen, Lieferungen, Gutschriften und Bestellkommentare zugreifen.<!-- ACCS-968 -->
 
 >[!NOTE]
 >
@@ -957,7 +957,7 @@ Auf der Seite mit den [!DNL Commerce Admin] Auftragsdetails wird nun die vollst�
 
 ### Anzeigen synchronisierter Assets in [!DNL AEM Assets]
 
-Die [!DNL AEM Assets]-Integration enthält jetzt eine Seite [!UICONTROL **Synchronisierungsstatus**] ([!UICONTROL **Stores**] > [!UICONTROL **AEM Assets**] > [!UICONTROL **Synchronisierungsstatus**]) mit einer Asset-orientierten Listenansicht aller synchronisierten Assets, einschließlich Filtern, sortierbarer Spalten wie dem letzten Synchronisierungsdatum und Fehlerdetails für fehlgeschlagene Synchronisierungen.<!-- ACAP-1246 -->
+Die [!DNL AEM Assets]-Integration enthält jetzt eine [!UICONTROL **Synchronisierungsstatus**]-Seite ([!UICONTROL **Stores**] > [!UICONTROL **AEM Assets**] > [!UICONTROL **Synchronisierungsstatus**]) mit einer Asset-orientierten Listenansicht aller synchronisierten Assets, einschließlich Filterung, sortierbarer Spalten wie letztes Synchronisierungsdatum und Fehlerdetails für fehlgeschlagene Synchronisierungen.<!-- ACAP-1246 -->
 
 ### Verbesserungen und Fehlerbehebungen
 
@@ -967,13 +967,13 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Fehlerkorrektur - Bei der Erstellung von Lieferungen für Bestellungen mit konfigurierbaren Produkten tritt jetzt kein Fehler mehr bei der Sendungserstellung auf. <!-- ACCS-1095 -->
 
-* Fehlerkorrektur - Das linke Navigationsmenü in der [!DNL Commerce Admin] kann jetzt nicht mehr ausgeblendet werden. <!-- ACCS-1035 -->
+* Es wurde ein Problem in [!DNL Commerce Admin] behoben, bei dem das linke Navigationsmenü verschwinden konnte. <!-- ACCS-1035 -->
 
 * Die Leistung beim Zuweisen und Aufheben der Zuweisung in freigegebenen Katalogen wurde verbessert. <!-- ACCS-1324, CCSAAS-5177, CCSAAS-5190, CCSAAS-5192 -->
 
-* Verbesserte Leistung bei der [!DNL AEM Assets]. <!-- ACAP-1242 -->
+* Verbesserte Integrationsleistung von [!DNL AEM Assets]. <!-- ACAP-1242 -->
 
-* Fehlerkorrektur - Beim Hinzufügen einer einfachen Produkt-SKU zu einem konfigurierbaren Produkt im [!DNL Commerce Admin] tritt jetzt kein Fehler mehr auf. <!-- ACCS-1132 -->
+* Fehlerkorrektur - Beim Hinzufügen einer einfachen Produkt-SKU zu einem konfigurierbaren Produkt in der [!DNL Commerce Admin] tritt jetzt kein Fehler mehr auf. <!-- ACCS-1132 -->
 
 * Fehlerkorrektur - Die Nachrichtenwarteschlange verarbeitet jetzt keine neuen Nachrichten mehr, wenn zu viele veraltete Datensätze gesammelt werden. <!-- ACCS-1292 -->
 
@@ -987,7 +987,7 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Es wurde ein Problem in der [!DNL AEM Assets]-Integration behoben, bei dem Produkt-Asset-Rollenattribute Gebietsschemadaten beim Katalogexport verloren haben. <!-- ACCS-1401 -->
 
-* Die beim Speichern einer Integration erhaltene Warnung, die darauf hinweist, dass [!DNL Dynamic Media] nicht aktiviert ist, wurde verbessert. <!-- ACAP-1298 -->
+* Die beim Speichern einer Integration erhaltene Warnung, die angibt, dass [!DNL Dynamic Media] nicht aktiviert ist, wurde verbessert. <!-- ACAP-1298 -->
 
 * Die Felder Ereignisname und Alias werden jetzt beim Abonnieren eines Ereignisses in Kleinbuchstaben überprüft. <!-- CEXT-6164 -->
 
@@ -1007,47 +1007,47 @@ Die folgenden Elemente wurden am 4. Juni 2026 in Produktionsumgebungen veröffen
 
 ### Hinzufügen und Bearbeiten von benutzerdefinierten Gutscheincodes in der Admin Console
 
-Händler können jetzt [benutzerdefinierte Gutscheincodes erstellen und bearbeiten](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#method-3-custom-coupon-codes) direkt über die [!DNL Commerce Admin] auf manuelle Warenkorbpreisregeln. Eine neue Schaltfläche [!UICONTROL **Benutzerdefinierten Gutschein hinzufügen**] ist im Abschnitt [!UICONTROL **Verwalten von Gutscheincodes**] verfügbar, wenn Sie eine Warenkorb-Preisregel bearbeiten. <!-- CCSAAS-4508 -->
+Händler können jetzt [benutzerdefinierte Gutscheincodes](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#method-3-custom-coupon-codes) direkt über [!DNL Commerce Admin] für manuelle Warenkorbpreisregeln erstellen und bearbeiten. Eine neue Schaltfläche [!UICONTROL **Benutzerdefinierten Gutschein hinzufügen**] ist im Abschnitt [!UICONTROL **Gutscheincodes verwalten**] beim Bearbeiten einer Warenkorb-Preisregel verfügbar. <!-- CCSAAS-4508 -->
 
 ### Verfolgen von Sendungen mit standardmäßigen und benutzerdefinierten Spediteuren
 
-Die Nachverfolgung von Bestellungen ist jetzt zuverlässig für standardmäßige und benutzerdefinierte Versanddienstleister in der [!DNL Commerce Admin], sodass Händler konsistente Tracking-Erlebnisse nach dem Kauf bereitstellen können. Zuvor konnte die Auswahl eines Providers wie UPS oder FedEx und die Anwendung einer Tracking-ID verhindern, dass der Tracking-Link angezeigt wurde. Es ist keine Händleraktion erforderlich, um dieses Verhalten wiederherzustellen. Die Unterstützung für Tracking-Links ist auch für [benutzerdefinierte Provider](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/shipping-reference) verfügbar, die mit dem [!DNL App Builder Integration Starter Kit] erstellt wurden. <!-- ACCS-891 -->
+Die Nachverfolgung von Bestellungen ist jetzt für standardmäßige und benutzerdefinierte Versanddienstleister in den [!DNL Commerce Admin] zuverlässig, sodass Händler konsistente Tracking-Erlebnisse nach dem Kauf bereitstellen können. Zuvor konnte die Auswahl eines Providers wie UPS oder FedEx und die Anwendung einer Tracking-ID verhindern, dass der Tracking-Link angezeigt wurde. Es ist keine Händleraktion erforderlich, um dieses Verhalten wiederherzustellen. Die Unterstützung für Tracking-Links ist auch für [benutzerdefinierte Provider](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/shipping-reference) verfügbar, die mit dem [!DNL App Builder Integration Starter Kit] erstellt wurden. <!-- ACCS-891 -->
 
 ### Anzeigen von Attributeingabetypen im Raster „Produktattribute“
 
-Eine neue Spalte [!UICONTROL **Attributtyp**] ist jetzt im Raster Produktattribute in ([!UICONTROL **Stores**] > _[!UICONTROL Attributes]_>[!UICONTROL **Product**]) sichtbar, die den Eingabetyp (z. B. Textfeld, Dropdown oder Ja/Nein) für jedes Produktattribut anzeigt, einschließlich der von Erweiterungen bereitgestellten Typen. Dies erleichtert die Identifizierung und Verwaltung von Attributen bei der Arbeit mit großen Attributsätzen. <!-- ACCS-925 -->
+Eine neue Spalte vom Typ [!UICONTROL **Attribut**] ist jetzt im Raster „Produktattribute“ in ([!UICONTROL **Stores**] > _[!UICONTROL Attributes]_>[!UICONTROL **Produkt**]) sichtbar, das den Eingabetyp (z. B. Textfeld, Dropdown oder Ja/Nein) für jedes Produktattribut anzeigt, einschließlich der von Erweiterungen bereitgestellten Typen. Dies erleichtert die Identifizierung und Verwaltung von Attributen bei der Arbeit mit großen Attributsätzen. <!-- ACCS-925 -->
 
 ### Anpassen der Antwortkopfzeile für benutzerdefinierte E-Mails
 
-Händler können jetzt den Header [!UICONTROL **Antwort an**] konfigurieren, der vom Endpunkt [POST /rest/V1/custom-email/send](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) verwendet wird, sodass Antworten von Kunden an eine andere Adresse als den Absender weitergeleitet werden können. <!-- ACCS-1037 -->
+Händler können jetzt die Kopfzeile [!UICONTROL **Antwort an**] konfigurieren, die vom Endpunkt [POST /rest/V1/custom-email/send](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) verwendet wird, sodass Antworten von Kunden an eine andere Adresse als den Absender weitergeleitet werden können. <!-- ACCS-1037 -->
 
 ### Zeigen Sie die Stufenpreise auf der Seite „Produktbearbeitung“ in großen freigegebenen Katalogumgebungen an.
 
-Händler mit einer großen Anzahl freigegebener Kataloge können jetzt auf die schreibgeschützte Registerkarte [!UICONTROL **Stufenpreise**] auf der Seite „Produktbearbeitung“ im [!DNL Commerce Admin] zugreifen. <!-- CCSAAS-4922 -->
+Händler mit einer großen Anzahl freigegebener Kataloge können jetzt auf die schreibgeschützte Registerkarte [!UICONTROL **Preisstufe**] auf der Seite zur Produktbearbeitung in [!DNL Commerce Admin] zugreifen. <!-- CCSAAS-4922 -->
 
 ### Verbesserungen und Fehlerbehebungen
 
 Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen sind in dieser Version enthalten:
 
-* Es wurde ein Problem behoben, bei dem der REST-Endpunkt POST `V1/async/custom-email/send` einen `UnstructuredArray` Validierungsfehler zurückgab. Der asynchrone Endpunkt funktioniert jetzt konsistent mit dem synchronen POST-`V1/custom-email/send`-Endpunkt. <!-- ACCS-921 -->
+* Es wurde ein Problem behoben, bei dem der REST-Endpunkt POST `V1/async/custom-email/send` einen `UnstructuredArray`-Validierungsfehler zurückgab. Der asynchrone Endpunkt funktioniert jetzt konsistent mit dem synchronen POST-Endpunkt `V1/custom-email/send`. <!-- ACCS-921 -->
 
 * Es wurde ein Problem behoben, bei dem benutzerdefinierte serialisierbare Attribute für Entitäten wie Unternehmen unbeabsichtigt gelöscht wurden, wenn die Entität über REST aktualisiert wurde, ohne die benutzerdefinierten Attribute in die Payload einzubeziehen. Benutzerdefinierte Attribute werden jetzt beibehalten, wenn sie nicht angegeben werden. <!-- ACCS-946 -->
 
-* Es wurde ein Fehler „Verbraucher ist nicht autorisiert“ behoben, der die Gastanmeldung bei GraphQL verhindern konnte, wenn der `X-Adobe-Company`-Header in der Anfrage vorhanden war. <!-- ACCS-949 -->
+* Der Fehler „Verbraucher ist nicht autorisiert“ wurde behoben, der dazu führen konnte, dass Gastanmeldungen bei GraphQL nicht möglich waren, wenn die Kopfzeile `X-Adobe-Company` in der Anfrage vorhanden war. <!-- ACCS-949 -->
 
-* Fehlerkorrektur - Das Bearbeiten oder Löschen einer Firma in der [!DNL Commerce Admin] schlägt jetzt nicht mehr fehl, nachdem über den REST-Endpunkt PUT `V1/customers/companies` REST eine Kundin oder ein Kunde der Firma zugewiesen wurde. <!-- ACCS-856 -->
+* Fehlerkorrektur - Das Bearbeiten oder Löschen einer Firma in der [!DNL Commerce Admin] schlägt jetzt nicht mehr mit dem Fehler „Keine derartige Entität“ fehl, nachdem dem Unternehmen über den REST-Endpunkt PUT `V1/customers/companies` ein Kunde zugewiesen wurde. <!-- ACCS-856 -->
 
 * Es wurde ein Problem mit veralteten Auftragsrasterstatus behoben. <!-- CCSAAS-4915 -->
 
-* Fehlerkorrektur - Auf der [!DNL Commerce Admin], auf der Dateien, die als Beispiele und Links zu herunterladbaren Produkten angehängt sind, beim Zugriff auf die Seite zur Produktbearbeitung einen `404` zurückgaben, tritt jetzt kein Fehler mehr auf. <!-- CCSAAS-4394 -->
+* Es wurde ein Problem in [!DNL Commerce Admin] behoben, bei dem Dateien, die als Beispiele und Links für herunterladbare Produkte angehängt waren, den Fehler `404` zurückgaben, wenn die Seite zur Produktbearbeitung aufgerufen wurde. <!-- CCSAAS-4394 -->
 
 * Fehlerkorrektur - Beim Erstellen einer Sendung für eine Bestellung, die konfigurierbare Produkte enthält, tritt jetzt kein Fehler mehr wegen des „Undefined Array Key &#39;simple_sku&#39;&quot; mehr auf. <!-- CCSAAS-4877 -->
 
-* Die `guestOrderByToken` GraphQL-Abfrage gibt jetzt eine aussagekräftigere Fehlermeldung zurück, wenn sie mit einem falsch formatierten Token statt mit einem internen Server-Fehler aufgerufen wird. <!-- CCSAAS-4921 -->
+* Die GraphQL-Abfrage `guestOrderByToken` gibt jetzt eine aussagekräftigere Fehlermeldung zurück, wenn sie mit einem falsch formatierten Token statt mit einem internen Server-Fehler aufgerufen wird. <!-- CCSAAS-4921 -->
 
-* Die `customer` GraphQL-Abfrage gibt jetzt eine informativere Fehlermeldung zurück, wenn Kundenbestellungen nicht geladen werden können. <!-- ACCS-867 -->
+* Die Abfrage von `customer` GraphQL gibt jetzt eine informativere Fehlermeldung zurück, wenn Kundenbestellungen nicht geladen werden können. <!-- ACCS-867 -->
 
-* Der GET- `V1/customers/{customerId}` REST-Endpunkt gibt jetzt das `assistance_allowed` Konfigurationsfeld zurück. <!-- USF-4132 -->
+* Der GET-`V1/customers/{customerId}` REST-Endpunkt gibt jetzt das Konfigurationsfeld `assistance_allowed` zurück. <!-- USF-4132 -->
 
 >[!ENDSHADEBOX]
 
@@ -1061,11 +1061,11 @@ Die folgenden Elemente wurden am 7. Mai 2026 in Produktionsumgebungen veröffent
 
 ### reCAPTCHA für programmgesteuerte OTP-Authentifizierung überspringen
 
-Mit einer neuen Konfigurationsoption können Sie die reCAPTCHA-Validierung für die [`exchangeOtpForCustomerToken`](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/exchange-otp-customer-token) GraphQL-Mutation überspringen. Dies ermöglicht B2B-Punchout-Workflows. Der einmalige Passwortaustausch (One-Time Password, OTP) wird programmgesteuert ohne Formulareingabe initiiert, wodurch eine reCAPTCHA-Validierung nicht erforderlich ist. Diese Funktion baut auf der Funktion [einmaligen Code-Anmeldung](https://experienceleague.adobe.com/de/docs/commerce-admin/customers/customer-accounts/manage/login-as-customer){target="_blank"} auf, die mit der Version vom März 2026 eingeführt wurde. Die `exchangeOtpForCustomerToken`-Mutation erfordert standardmäßig weiterhin reCAPTCHA, wenn reCAPTCHA für die Kundenanmeldung aktiviert ist. Wenden Sie sich an Ihren Adobe Commerce Customer Success Manager, um diese Option zu aktivieren. <!-- ACCS-850 -->
+Mit einer neuen Konfigurationsoption können Sie die reCAPTCHA-Validierung für die [`exchangeOtpForCustomerToken`](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/exchange-otp-customer-token) GraphQL-Mutation überspringen. Dies ermöglicht B2B-Punchout-Workflows. Der einmalige Passwortaustausch (One-Time Password, OTP) wird programmgesteuert ohne Formulareingabe initiiert, wodurch eine reCAPTCHA-Validierung nicht erforderlich ist. Diese Funktion baut auf der Funktion [einmalige Code-Anmeldung](https://experienceleague.adobe.com/de/docs/commerce-admin/customers/customer-accounts/manage/login-as-customer){target="_blank"} auf, die mit der Version vom März 2026 eingeführt wurde. Die `exchangeOtpForCustomerToken`-Mutation erfordert standardmäßig weiterhin reCAPTCHA, wenn reCAPTCHA für die Kundenanmeldung aktiviert ist. Wenden Sie sich an Ihren Adobe Commerce Customer Success Manager, um diese Option zu aktivieren. <!-- ACCS-850 -->
 
 ### Teilweise fakturierte Bestellungen bearbeiten
 
-Die Schaltfläche [!UICONTROL **Bearbeiten**] ist jetzt auf dem Bildschirm [!UICONTROL **Bestellansicht**] für teilweise fakturierte Bestellungen verfügbar, sodass Händler mehr Flexibilität haben, noch in Bearbeitung befindliche Bestellungen zu ändern. Zuvor konnten Bestellungen mit Rechnungen nicht bearbeitet werden, auch wenn nicht fakturierte Artikel übrig blieben. Solange ein beliebiger Artikel in der Bestellung noch fakturiert werden kann, kann die Bestellung bearbeitet werden. Händler mit benutzerdefinierten Integrationen, die sich auf die vorherige Bearbeitungsbeschränkung stützen, sollten ihre Workflows überprüfen. <!-- ACCS-849 -->
+Die Schaltfläche [!UICONTROL **Bearbeiten**] ist jetzt auf dem Bildschirm [!UICONTROL **Bestellansicht**] für teilweise fakturierte Bestellungen verfügbar, sodass Händler mehr Flexibilität haben, noch laufende Bestellungen zu ändern. Zuvor konnten Bestellungen mit Rechnungen nicht bearbeitet werden, auch wenn nicht fakturierte Artikel übrig blieben. Solange ein beliebiger Artikel in der Bestellung noch fakturiert werden kann, kann die Bestellung bearbeitet werden. Händler mit benutzerdefinierten Integrationen, die sich auf die vorherige Bearbeitungsbeschränkung stützen, sollten ihre Workflows überprüfen. <!-- ACCS-849 -->
 
 ### Verbesserungen und Fehlerbehebungen
 
@@ -1075,13 +1075,13 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Es wurde ein Problem behoben, bei dem Links zum Zurücksetzen des Kennworts in E-Mails einen 404-Fehler zurückgaben. <!-- ACCS-797 -->
 
-* Verbesserte Abfrageleistung des Auftragsverlaufs für Unternehmen, die Datumsbereichsfilter verwenden. <!-- ACCS-859 -->
+* Verbesserte Abfrageleistung für den Auftragsverlauf für Unternehmen, die Datumsbereichsfilter verwenden. <!-- ACCS-859 -->
 
 * Es wurde ein Problem behoben, bei dem Benutzer von B2B-Unternehmen Peer-Bestellungen von sehen konnten, bevor ein Benutzer dem Unternehmen beitrat. <!-- ACCS-859 -->
 
 * Es wurden Checkout-Timeout-Probleme behoben, die sich beim Laden von Anführungszeichen mit aktiviertem `trigger_recollect` auf die REST-API-Leistung auswirken konnten. <!-- CCSAAS-4904 -->
 
-* Es wurden Seitenladeprobleme behoben, die nach dem Senden einer Bestellung im [!DNL Commerce Admin] auftreten konnten. <!-- CCSAAS-4413 -->
+* Es wurden Seitenladeprobleme behoben, die nach dem Senden einer Bestellung in der [!DNL Commerce Admin] auftreten konnten. <!-- CCSAAS-4413 -->
 
 * Es wurde ein Problem behoben, bei dem Bestellungen mit demselben Zeitstempel veraltete Bestellstatusinformationen im Auftragsraster anzeigen konnten. <!-- CCSAAS-4890 -->
 
@@ -1099,15 +1099,15 @@ Die folgenden Elemente wurden am 27. April 2026 in Produktionsumgebungen veröff
 
 Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen sind in dieser Version enthalten:
 
-* Es wurde der Endpunkt `GET /V1/order-statuses` REST-API zum Abrufen aller konfigurierten Bestellstatus mit ihren Statuszuweisungen hinzugefügt. <!-- CEXT-6100 -->
+* Der Endpunkt `GET /V1/order-statuses` REST-API zum Abrufen aller konfigurierten Bestellstatus mit ihren Statuszuweisungen wurde hinzugefügt. <!-- CEXT-6100 -->
 
 * Es wurde ein Problem behoben, das dazu führte, dass `custom_attributes` für Entitäten wie Bestellung, Warenkorb, Rechnung, Gutschrift und Firma nicht im REST-Schema angezeigt wurden. <!-- CCSAAS-4818 -->
 
-* Doppelte Nachrichtenverarbeitungsfehler (`MessageLockException`) im asynchronen Bulk-API-Verbraucher behoben. <!-- CCSAAS-4805 -->
+* Doppelte Nachrichtenverarbeitungsfehler (`MessageLockException`) im asynchronen Bulk-API-Verbraucher wurden behoben. <!-- CCSAAS-4805 -->
 
-* Anzahl der Produktattribute, die jetzt als Von-/Bis-Bereichsfilter im [!DNL Commerce Admin] Produktraster gerendert werden, wenn das Attribut für Filteroptionen aktiviert ist. <!-- ACCS-761 -->
+* Die Anzahl der Produktattribute wird jetzt im Produktraster [!DNL Commerce Admin] als Von-/Bis-Bereich-Filter gerendert, wenn das Attribut für Filteroptionen aktiviert ist. <!-- ACCS-761 -->
 
-* Es wurde ein Problem behoben, bei dem in E-Mails zu Warenkorbabbruch bei Verwendung von [!DNL AEM Assets] keine Produktbilder angezeigt wurden. <!-- ACCS-798 -->
+* Es wurde ein Problem behoben, bei dem in E-Mails zu Warenkorbabbruch keine Produktbilder angezeigt wurden, wenn [!DNL AEM Assets] verwendet wurde. <!-- ACCS-798 -->
 
 * Fehlerkorrektur - Beim Hinzufügen von Dateien, Beispielen oder Links zu herunterladbaren Produkten tritt jetzt der Fehler „Max. Upload-Größe“ nicht mehr auf. <!-- ACCS-813 -->
 
@@ -1117,7 +1117,7 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Fehlerkorrektur - Die Validierung der Importdatei kann jetzt fehlschlagen. <!-- CCSAAS-4364 -->
 
-* Die **[!UICONTROL Recently Viewed/Compared Products]**-Konfiguration wurde aus dem Abschnitt **[!UICONTROL Catalog]** in **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;entfernt, da sie in [!DNL Adobe Commerce as a Cloud Service] Admin nicht unterstützt wird. <!-- ACCS-793 -->
+* Die Konfiguration **[!UICONTROL Recently Viewed/Compared Products]** wurde aus dem Abschnitt **[!UICONTROL Catalog]** in **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;entfernt, da sie in der Admin [!DNL Adobe Commerce as a Cloud Service] nicht unterstützt wird. <!-- ACCS-793 -->
 
 >[!ENDSHADEBOX]
 
@@ -1141,19 +1141,19 @@ Der `plugin.magento.out_of_process_totals_collector.api.get_total_modifications.
 >
 >Diese Funktion ist experimentell und muss aktiviert werden, indem Sie sich an Ihren Adobe Commerce Customer Success Manager wenden oder ein Support-Ticket erstellen.
 
-[E-Mail-Erinnerungsregeln](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/communications/email-reminders/email-reminder-rules#rule-repeatability) unterstützen jetzt eine optionale Einstellung für die Wiederverwendbarkeit von Regeln, mit der dieselbe Regel erneut auf einen Kunden angewendet werden kann, nachdem die ursprüngliche Trigger-Bedingung nicht mehr gilt.
+[E-Mail-Erinnerungsregeln](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/communications/email-reminders/email-reminder-rules#rule-repeatability) unterstützen jetzt eine optionale Wiederverwendbarkeitseinstellung für Regeln, mit der dieselbe Regel erneut auf einen Kunden angewendet werden kann, nachdem die ursprüngliche Trigger-Bedingung nicht mehr gilt.
 
 Wenn beispielsweise ein Kunde einen Warenkorb verlässt, den Kauf abschließt und später einen neuen Warenkorb aufgibt, kann die Regel erneut in Trigger treten. Ohne diese Einstellung wird ein Kunde, der den ursprünglichen Trigger löscht, dauerhaft von zukünftigen Übereinstimmungen derselben Regel ausgeschlossen.
 
 ### Auswertung „Zahlungsdienste-Transaktionen“ anzeigen
 
-Wenn Sie [[!DNL Payment Services]](https://experienceleague.adobe.com/de/docs/commerce/payment-services/get-started/production) aktiviert haben, ist die [Dashboard-Benutzeroberfläche](../payment-services/payments-home.md) jetzt in der [!DNL Commerce Admin] verfügbar und bietet Zugriff auf den [Transaktionsbericht](../payment-services/reporting.md#transactions-report-view) zum Anzeigen und Verwalten von Zahlungstransaktionen. <!-- PAY-6510 -->
+Wenn Sie [[!DNL Payment Services]](https://experienceleague.adobe.com/de/docs/commerce/payment-services/get-started/production) aktiviert haben, ist die [Dashboard-Benutzeroberfläche](../payment-services/payments-home.md) jetzt in [!DNL Commerce Admin] verfügbar, sodass Sie zum Anzeigen und Verwalten von Zahlungstransaktionen auf den [Transaktionsbericht](../payment-services/reporting.md#transactions-report-view) zugreifen können. <!-- PAY-6510 -->
 
 ### Verbesserungen und Fehlerbehebungen
 
 Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen sind in dieser Version enthalten:
 
-* Fehlerkorrektur - Auf der Seite „Freigegebene Kataloge - Firmen zuweisen“ tritt jetzt kein 500-Fehler mehr auf, wenn große freigegebene Kataloge mit der Admin-Benutzeroberfläche SDK verwendet werden. <!-- CCSAAS-4783 -->
+* Fehlerkorrektur - Auf der Seite „Freigegebene Kataloge - Firmen zuweisen“ tritt jetzt kein 500-Fehler mehr auf, wenn große freigegebene Kataloge mit der Admin-Benutzeroberfläche von SDK verwendet werden. <!-- CCSAAS-4783 -->
 
 * Es wurde ein Problem behoben, bei dem Firmenkunden keine eigenen Bestellungen sehen konnten, wenn diese Bestellungen aufgegeben wurden, bevor der Kunde dem Unternehmen zugewiesen wurde. <!-- ACCS-746 -->
 
@@ -1169,23 +1169,23 @@ Die folgenden Elemente wurden am 1. April 2026 in Produktionsumgebungen veröffe
 
 ### Hinzufügen von Dateien zu Produkten
 
-[!DNL Adobe Commerce as a Cloud Service] unterstützt jetzt [Hinzufügen von Dateien zu Produkten](./product-files.md) mithilfe von Produktattributen vom Typ „Datei“. Sie können Dateien manuell auf der Seite zur Produktbearbeitung, programmgesteuert über die REST-API oder stapelweise hochladen, indem Sie externe URLs in CSV bereitstellen. <!-- ACCS-535, ACCS-565 -->
+[!DNL Adobe Commerce as a Cloud Service] unterstützt jetzt das [Hinzufügen von Dateien zu Produkten](./product-files.md) mithilfe von Dateityp-Produktattributen. Sie können Dateien manuell auf der Seite zur Produktbearbeitung, programmgesteuert über die REST-API oder stapelweise hochladen, indem Sie externe URLs in CSV bereitstellen. <!-- ACCS-535, ACCS-565 -->
 
 ### Überprüfen Sie den Preis und den Status des Warnhinweis-Abonnements über GraphQL.
 
-Mit den neuen GraphQL-Abfragen [`isSubscribedProductAlertStock`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/is-subscribed-product-alert-stock){target="_blank"} und [`isSubscribedProductAlertPrice`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/is-subscribed-product-alert-price){target="_blank"} können Storefronts bestimmen, ob ein Käufer bereits Aktien- oder Preiswarnhinweise für ein Produkt abonniert hat. <!-- ACCS-334 -->
+Mit den neuen GraphQL-Abfragen [`isSubscribedProductAlertStock`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/is-subscribed-product-alert-stock){target="_blank"} und [`isSubscribedProductAlertPrice`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/is-subscribed-product-alert-price){target="_blank"} können Storefronts ermitteln, ob ein Käufer bereits Lager- oder Preiswarnhinweise für ein Produkt abonniert hat. <!-- ACCS-334 -->
 
 ### Erstellen numerischer Produktattribute zur Unterstützung negativer Werte
 
-Ein neuer `numeric` [Eingabetyp für Produktattribute](https://experienceleague.adobe.com/de/docs/commerce-admin/catalog/product-attributes/attributes-input-types) ermöglicht es Händlern, Dezimalattribute zu erstellen, die negative Werte unterstützen. <!-- ACCS-600 -->
+Ein neuer `numeric` [Eingabetyp für Produktattribute](https://experienceleague.adobe.com/de/docs/commerce-admin/catalog/product-attributes/attributes-input-types) ermöglicht Händlern das Erstellen von Dezimalattributen, die negative Werte unterstützen. <!-- ACCS-600 -->
 
 ### Abfrage einer reCAPTCHA-Konfiguration für mehrere Formulare in einer GraphQL-Anfrage
 
-Die [`recaptchaFormConfigs` Abfrage &#x200B;](https://developer.adobe.com/commerce/webapi/graphql/schema/store/queries/recaptcha-form-configs) Konfigurationsdetails für mehrere Formulartypen in einer einzigen Anfrage zurückgeben. <!-- ACCS-628 -->
+Die Abfrage [`recaptchaFormConfigs`](https://developer.adobe.com/commerce/webapi/graphql/schema/store/queries/recaptcha-form-configs) kann Konfigurationsdetails für mehrere Formulartypen in einer einzigen Anfrage zurückgeben. <!-- ACCS-628 -->
 
 ### Alle Firmenbestellungen mit neuer B2B-Berechtigung anzeigen
 
-Eine neue `view_all_company_orders` [Unternehmensrolle](https://developer.adobe.com/commerce/webapi/rest/b2b/roles) ermöglicht es B2B-Unternehmenskunden, alle Bestellungen innerhalb ihres Unternehmens anzuzeigen, einschließlich historischer Bestellungen, die von Admin-Benutzern erstellt wurden. <!-- ACCS-675 -->
+Eine neue `view_all_company_orders` [Unternehmensrolle](https://developer.adobe.com/commerce/webapi/rest/b2b/roles) ermöglicht es B2B-Unternehmenskunden, alle Bestellungen innerhalb ihrer Firma anzuzeigen, einschließlich historischer Bestellungen, die von Admin-Benutzern erstellt wurden. <!-- ACCS-675 -->
 
 ### Verbesserungen und Fehlerbehebungen
 
@@ -1211,36 +1211,36 @@ Die folgenden Elemente wurden am 24. März 2026 in Produktionsumgebungen veröff
 
 ### Melden Sie sich als Kunde mit einmaligen Codes an
 
-Admins können jetzt [einmalige Codes) über die [!DNL Commerce Admin]- und REST](https://experienceleague.adobe.com/de/docs/commerce-admin/customers/customer-accounts/manage/login-as-customer)API für den Kundidentitätswechsel generieren. Der einmalige Code kann über die `generateCustomerToken`- oder `exchangeOtpForCustomerToken` GraphQL-Mutationen in ein Kunden-Zugriffstoken umgetauscht werden, sodass für verkäuferunterstützte Einkaufsszenarien passwortlose Abläufe „Als Kunde anmelden“ möglich sind. <!-- ACCS-404 -->
+Admins können jetzt [Einmalcodes](https://experienceleague.adobe.com/de/docs/commerce-admin/customers/customer-accounts/manage/login-as-customer) für den Kundidentitätswechsel über die [!DNL Commerce Admin]- und REST-API generieren. Der einmalige Code kann über die `generateCustomerToken`- oder `exchangeOtpForCustomerToken`-GraphQL-Mutationen in ein Kunden-Zugriffs-Token umgetauscht werden, sodass für verkäuferunterstützte Einkaufsszenarien passwortlose Abläufe „Als Kunde anmelden“ ermöglicht werden. <!-- ACCS-404 -->
 
-Anleitungen zur Implementierung dieser Funktion mithilfe von APIs finden Sie in der Dokumentation [REST-](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/login-as-customer/)) und [GraphQL](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/generate-token) .
+Anleitungen zur Implementierung dieser Funktion mithilfe von APIs finden Sie in der Dokumentation zur [REST-API](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/login-as-customer/) und [GraphQL](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/generate-token).
 
 ### Verwalten von Geschenkkartenkonten über die REST-API
 
-[Geschenkkartenkonten](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/gift-card-accounts/) können jetzt über die REST-API erstellt, aktualisiert, gelöscht und abgefragt werden. Darüber hinaus ist die Unterstützung von JSON-Massenimporten über den `/V1/import/json`-Endpunkt verfügbar, sodass bei Drittanbieterintegrationen Geschenkgutscheine programmgesteuert synchronisiert werden können. <!-- ACCS-476 -->
+[Geschenkkartenkonten](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/gift-card-accounts/) können jetzt über die REST-API erstellt, aktualisiert, gelöscht und abgefragt werden. Darüber hinaus ist die Unterstützung für den JSON-Massenimport über den Endpunkt `/V1/import/json` verfügbar, sodass bei Drittanbieterintegrationen Geschenkkarten programmgesteuert synchronisiert werden können. <!-- ACCS-476 -->
 
 ### Trigger-Transaktions-E-Mails über die REST-API
 
-Mit einem neuen REST-API-Endpunkt (`POST /V1/custom-email/send`) können Sie bei Bedarf Transaktions-E-Mails von [Triggern &#x200B;](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/), indem Sie eine E-Mail-Vorlagen-ID, eine Empfänger-E-Mail und Vorlagenvariablen angeben. Die API unterstützt verschachtelte Arrays als Vorlagenvariablen für komplexe E-Mail-Inhalte. <!-- ACCS-325, ACCS-481 -->
+Ein neuer REST-API-Endpunkt (`POST /V1/custom-email/send`) ermöglicht es Ihnen, bei Bedarf [Trigger-Transaktions-E-Mails](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) zu senden, indem Sie eine E-Mail-Vorlagen-ID, eine Empfänger-E-Mail und Vorlagenvariablen angeben. Die API unterstützt verschachtelte Arrays als Vorlagenvariablen für komplexe E-Mail-Inhalte. <!-- ACCS-325, ACCS-481 -->
 
 ### Abonnieren Sie den Webhook „Out-of-Process Shipping Get-Rates“
 
-Der `plugin.out_of_process_shipping_methods.api.shipping_rate_repository.get_rates` Webhook ist jetzt in der Liste Admin Webhooks in [!DNL Adobe Commerce as a Cloud Service] verfügbar. Verwenden Sie sie zur Implementierung [benutzerdefinierter Versandmethoden](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/shipping-use-cases#shipping-methods). <!-- ACCS-478 -->
+Der Webhook `plugin.out_of_process_shipping_methods.api.shipping_rate_repository.get_rates` ist jetzt in der Liste „Admin Webhooks“ in [!DNL Adobe Commerce as a Cloud Service] verfügbar. Verwenden Sie sie, um [benutzerdefinierte Versandmethoden](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/shipping-use-cases#shipping-methods) zu implementieren. <!-- ACCS-478 -->
 
 ### Hochladen von PDFs und anderen Dateien über Produktattribute
 
-Mit einer neuen „Datei“ [Attributeingabetyp](https://experienceleague.adobe.com/de/docs/commerce-admin/catalog/product-attributes/attributes-input-types) können Sie Attributsätze erstellen, in denen Sie Dateien wie PDFs in einzelne Produkte hochladen können. Sie können die zulässigen Dateierweiterungen und die maximale Dateigröße konfigurieren, indem Sie zu [!UICONTROL **Stores**] > [!UICONTROL **Konfiguration**] > [!UICONTROL _Katalog_] > [!UICONTROL **Produktdateiattribute**] navigieren. <!-- ACCS-535, ACCS-565 -->
+Ein neuer „Datei“-[Attributeingabetyp](https://experienceleague.adobe.com/de/docs/commerce-admin/catalog/product-attributes/attributes-input-types) ermöglicht das Erstellen von Attributsätzen, in die Sie Dateien wie PDFs in einzelne Produkte hochladen können. Sie können die zulässigen Dateierweiterungen und die maximale Dateigröße konfigurieren, indem Sie zu [!UICONTROL **Stores**] > [!UICONTROL **Konfiguration**] > [!UICONTROL _Katalog_] > [!UICONTROL **Produktdateiattribute**] navigieren. <!-- ACCS-535, ACCS-565 -->
 
 ### Benutzerdefinierte Unternehmensattribute konfigurieren
 
-Administratoren können jetzt benutzerdefinierte Attribute für Unternehmen auf der Seite „Unternehmen bearbeiten“ im [!DNL Commerce Admin] verwalten. Benutzerdefinierte Attribute können über die Admin-Benutzeroberfläche konfiguriert, gespeichert und für [!DNL Adobe Commerce as a Cloud Service] validiert werden.
+Administratoren können jetzt benutzerdefinierte Attribute für Unternehmen auf der Seite „Unternehmen bearbeiten“ in der [!DNL Commerce Admin] verwalten. Benutzerdefinierte Attribute können über die Admin-Benutzeroberfläche für [!DNL Adobe Commerce as a Cloud Service] konfiguriert, gespeichert und validiert werden.
 
 Um die benutzerdefinierten Attribute eines Unternehmens zu konfigurieren, navigieren Sie zu [!UICONTROL **Kunden**] > [!UICONTROL **Firmen**] und wählen Sie ein Unternehmen aus, um die Bearbeitungsseite zu öffnen. Wählen Sie dann die Registerkarte [!UICONTROL **Benutzerdefinierte Attribute**], um neue Attribute hinzuzufügen.
 <!-- ACCS-294 -->
 
 ### Abonnieren von Preis- und Aktienwarnhinweisen über GraphQL
 
-EDS-Storefronts funktionieren jetzt mit [Preis- und Lagerwarnungen](https://experienceleague.adobe.com/de/docs/commerce-admin/inventory/configuration/product-alerts/alert-setup). <!-- ACCS-334 -->
+EDS-Storefronts funktionieren jetzt mit [Preis- und Stock-Warnhinweisen](https://experienceleague.adobe.com/de/docs/commerce-admin/inventory/configuration/product-alerts/alert-setup). <!-- ACCS-334 -->
 
 Darüber hinaus gibt es mehrere neue GraphQL-Mutationen, um Preis- und Aktienwarnungen zu abonnieren oder zu kündigen:
 
@@ -1306,9 +1306,9 @@ mutation {
 
 Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen sind in dieser Version enthalten:
 
-* Die Rolle [!UICONTROL Sales] > [!UICONTROL View Orders] Unternehmen funktioniert jetzt erwartungsgemäß. <!-- ACCS-604 -->
+* Die Unternehmensrolle [!UICONTROL Sales] > [!UICONTROL View Orders] funktioniert jetzt erwartungsgemäß. <!-- ACCS-604 -->
 
-* Das Attribut `last_login_at`-Kundenerweiterung ist jetzt über die REST-API verfügbar, sodass Integrationen das neueste Anmeldedatum für jeden Kunden abrufen können. <!-- ACCS-555 -->
+* Das Kundenerweiterungsattribut `last_login_at` ist jetzt über die REST-API verfügbar, sodass Integrationen das neueste Anmeldedatum für jeden Kunden abrufen können. <!-- ACCS-555 -->
 
 * Es wurde ein Problem mit den Vorschlägen für [!DNL AEM Assets] Integrationsformulare behoben. <!-- ACCS-209 -->
 
@@ -1320,7 +1320,7 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Fehlerkorrektur - Bei der Produktbearbeitung tritt jetzt kein Timeout mehr auf, wenn große freigegebene Kataloge verwendet werden. <!-- CCSAAS-4657 -->
 
-* Die Endpunkte GET `/V1/directory/countries` und GET `/V1/directory/countries/:countryId` REST API für Admin-Integrationen wurden erneut aktiviert, sodass Kunden gültige Länder- und Regionsdaten nachschlagen können. <!-- ACCS-518 -->
+* Die Endpunkte GET `/V1/directory/countries` und GET `/V1/directory/countries/:countryId` REST API für Admin-Integrationen wurden erneut aktiviert, sodass Clients gültige Länder- und Regionsdaten nachschlagen können. <!-- ACCS-518 -->
 
 * Fehlerkorrektur - In der REST-API tritt jetzt kein Timeout mehr auf, wenn ein Benutzer über einen großen freigegebenen Katalog verfügt. <!-- ACCS-4657 -->
 
@@ -1330,7 +1330,7 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Es wurde ein Problem behoben, bei dem angehängte Dateigrößen nicht korrekt angezeigt wurden. <!-- ACCS-566 -->
 
-* Es wurde ein Problem beim Erstellen und Löschen von „Datei“-Attributtypen in der [!DNL Commerce Admin] behoben. <!-- ACCS-605, ACCS-606 -->
+* Es wurde ein Problem beim Erstellen und Löschen von „Datei“-Attributtypen in [!DNL Commerce Admin] behoben. <!-- ACCS-605, ACCS-606 -->
 
 >[!ENDSHADEBOX]
 
@@ -1345,7 +1345,7 @@ Die folgenden Elemente wurden am 9. März 2026 in Produktionsumgebungen von [!DN
 
 ### App Builder AI-Kodierungstools und -Tutorials
 
-Sie können jetzt das Entwickler-Tool [AI-Codierung](https://developer.adobe.com/commerce/extensibility/developer-agent/coding-tools/){target="_blank"} verwenden, um neue [!DNL App Builder]-Programme zu erstellen und vorhandene [!DNL Adobe Commerce] PHP-Erweiterungen in [!DNL App Builder]-Programme zu konvertieren. Die folgenden Tutorials zeigen, wie Sie die Tools verwenden:
+Sie können jetzt die Entwickler-Tools für die [KI-Codierung](https://developer.adobe.com/commerce/extensibility/developer-agent/coding-tools/){target="_blank"} verwenden, um neue [!DNL App Builder] Anwendungen zu erstellen und bestehende [!DNL Adobe Commerce] PHP-Erweiterungen in [!DNL App Builder] Anwendungen zu konvertieren. Die folgenden Tutorials zeigen, wie Sie die Tools verwenden:
 
 * [Voraussetzungen für das Tutorial](./tutorials/tutorial-prerequisites.md)
 * [Tutorial zur Bewertungserweiterung](./tutorials/ratings-extension.md)
@@ -1353,15 +1353,15 @@ Sie können jetzt das Entwickler-Tool [AI-Codierung](https://developer.adobe.com
 
 ### Zugriff auf die App Builder-App-Verwaltung über den Administrator
 
-Die [!DNL Commerce Admin] enthält jetzt ein Menüelement mit einer Verknüpfung zu [App Management](https://developer.adobe.com/commerce/extensibility/app-management/){target="_blank"}, einer einheitlichen Shell für die Verwaltung [!DNL App Builder] Apps, die mit der Commerce-Instanz verknüpft sind. Dieser Zusatz basiert auf dem neuesten SDK-Update der Admin-Benutzeroberfläche. <!-- CEXT-5755 -->
+[!DNL Commerce Admin] enthält jetzt ein Menüelement, das mit [App Management](https://developer.adobe.com/commerce/extensibility/app-management/){target="_blank"} verknüpft ist, einer einheitlichen Shell für die Verwaltung von [!DNL App Builder] Apps, die mit der Commerce-Instanz verknüpft sind. Dieser Zusatz basiert auf dem neuesten SDK-Update der Admin-Benutzeroberfläche. <!-- CEXT-5755 -->
 
 ### Änderung des Erstellungslimits der Anforderungsentität
 
-Die Anzahl der Websites, Stores und Store-Ansichten war zuvor auf 50 begrenzt. Sie können jetzt eine [Support-Anfrage](https://experienceleague.adobe.com/home?lang=de&support-tab=home#support) senden, um diese Beschränkungen bei Bedarf zu ändern. <!-- ACCS-398 -->
+Die Anzahl der Websites, Stores und Store-Ansichten war zuvor auf 50 begrenzt. Sie können jetzt eine [Support-Anfrage](https://experienceleague.adobe.com/home?lang=de&support-tab=home#support) senden, um diese Limits bei Bedarf zu ändern. <!-- ACCS-398 -->
 
 ### Anpassen von Storefront-Authentifizierungsnachrichten mit strukturierten Fehler-Codes
 
-Die [`generateCustomerToken` GraphQL-Mutation](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/generate-token){target="_blank"} gibt jetzt typisierte Fehler-Codes zusammen mit Fehlermeldungen zurück, sodass Storefronts bestimmte Benutzeroberflächenmeldungen pro Fehlerursache anzeigen können. Zu den verfügbaren Fehlercodes gehören: `CUSTOMER_MISSING_EMAIL`, `CUSTOMER_MISSING_PASSWORD`, `CUSTOMER_SIGN_IN_INCORRECT_OR_LOCKED`, `CUSTOMER_ACCOUNT_NOT_CONFIRMED` und `CUSTOMER_GENERIC_ERROR`. <!-- ACCS-301 -->
+Die [`generateCustomerToken` GraphQL-Mutation](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/generate-token){target="_blank"} gibt jetzt typisierte Fehler-Codes zusammen mit Fehlermeldungen zurück, sodass Storefronts bestimmte Benutzeroberflächenmeldungen pro Fehlerursache anzeigen können. Verfügbare Fehlercodes sind: `CUSTOMER_MISSING_EMAIL`, `CUSTOMER_MISSING_PASSWORD`, `CUSTOMER_SIGN_IN_INCORRECT_OR_LOCKED`, `CUSTOMER_ACCOUNT_NOT_CONFIRMED` und `CUSTOMER_GENERIC_ERROR`. <!-- ACCS-301 -->
 
 ### Senden automatischer E-Mail-Erinnerungen für Inaktivität bei Warenkorb und Wunschliste
 
@@ -1369,11 +1369,11 @@ Das [E-Mail-Erinnerungsmodul](https://experienceleague.adobe.com/de/docs/commerc
 
 ### Webhook zum Abonnieren von Ereignissen zum Löschen von Kategorien
 
-Der `observer.catalog_category_delete_before` Webhook ist jetzt in [!DNL Adobe Commerce as a Cloud Service] verfügbar. Verwenden Sie sie, um Logik auszuführen, bevor eine Kategorie gelöscht wird. <!-- CEXT-5862 -->
+Der Webhook `observer.catalog_category_delete_before` ist jetzt in [!DNL Adobe Commerce as a Cloud Service] verfügbar. Verwenden Sie sie, um Logik auszuführen, bevor eine Kategorie gelöscht wird. <!-- CEXT-5862 -->
 
 ### Verfolgen von Gastbestellungen mit einer registrierten E-Mail
 
-Mit einer neuen optionalen Konfiguration auf Store-Ebene können Kunden [&#x200B; von ihnen &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/point-of-purchase/checkout/checkout-guest#allow-guest-order-access-for-registered-emails) Gastbestellungen verfolgen. Dies gilt, wenn die Bestellung über eine E-Mail-Adresse aufgegeben wurde, die mit einem registrierten Kundenkonto übereinstimmt. <!-- ACCS-289 -->
+Eine neue optionale Konfiguration auf Store-Ebene ermöglicht Kunden die [Verfolgung von Gastbestellungen](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/point-of-purchase/checkout/checkout-guest#allow-guest-order-access-for-registered-emails), die sie getätigt haben. Dies gilt, wenn die Bestellung über eine E-Mail-Adresse aufgegeben wurde, die mit einem registrierten Kundenkonto übereinstimmt. <!-- ACCS-289 -->
 
 ### Verbesserungen und Fehlerbehebungen
 
@@ -1381,9 +1381,9 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Es wurde ein Problem behoben, bei dem einige Organisations-Admins fälschlicherweise ohne Berechtigung für Einzelmandanten auf Mandanteninstanzen zugreifen konnten. <!-- ACCS-335 -->
 
-* Fehlerkorrektur - Jetzt wird kein Benutzer mehr aus dem [!DNL Commerce Admin] abgemeldet, wenn Änderungen an einem freigegebenen Katalog vorgenommen werden. <!-- ACCS-318 -->
+* Es wurde ein Problem behoben, durch das ein Benutzer bei Änderungen an einem freigegebenen Katalog von [!DNL Commerce Admin] abgemeldet werden konnte. <!-- ACCS-318 -->
 
-* Ein Problem wurde behoben, das dazu führte, dass einige Webhooks-Felder in der [!DNL Commerce Admin]-Benutzeroberfläche falsch angezeigt wurden. <!-- CEXT-5874 -->
+* Es wurde ein Problem behoben, das dazu führte, dass einige Webhooks-Felder in der Benutzeroberfläche [!DNL Commerce Admin] falsch angezeigt wurden. <!-- CEXT-5874 -->
 
 >[!ENDSHADEBOX]
 
@@ -1397,17 +1397,17 @@ Die folgenden Elemente wurden am 24. Februar 2026 in Produktionsumgebungen von [
 
 ### Kontextfelder mit Commerce-Ereignissen senden
 
-[!DNL Adobe Commerce as a Cloud Service] unterstützt jetzt [Kontextfelder](https://developer.adobe.com/commerce/extensibility/events/context-fields) in Ereignis-Payloads, sodass Sie Daten einschließen können, die standardmäßig nicht Teil des Ereignisses sind. <!-- CEXT-5713 -->
+[!DNL Adobe Commerce as a Cloud Service] unterstützt jetzt [Kontextfelder](https://developer.adobe.com/commerce/extensibility/events/context-fields) in Ereignis-Payloads, sodass Sie Daten einbeziehen können, die standardmäßig nicht Teil des Ereignisses sind. <!-- CEXT-5713 -->
 
 ### Speichern von Angebotselementen mit einem neuen Webhook abonnieren
 
-Der `observer.sales_quote_item_save_before` Webhook ist jetzt in [!DNL Adobe Commerce as a Cloud Service] verfügbar. Verwenden Sie sie, um Logik auszuführen, bevor ein Angebotselement gespeichert wird. <!-- ACCS-346 -->
+Der Webhook `observer.sales_quote_item_save_before` ist jetzt in [!DNL Adobe Commerce as a Cloud Service] verfügbar. Verwenden Sie sie, um Logik auszuführen, bevor ein Angebotselement gespeichert wird. <!-- ACCS-346 -->
 
 ### Verbesserungen und Fehlerbehebungen
 
 Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen sind in dieser Version enthalten:
 
-* Es wurde ein Fehler behoben, der zu Anzeigeproblemen in der [!DNL Commerce Admin] Produktliste führen konnte. Die Produktliste begrenzt jetzt die Anzahl der angezeigten freigegebenen Kataloge, um die Leistung zu verbessern. <!-- CCSAAS-1242 -->
+* Es wurde ein Fehler behoben, der zu Anzeigeproblemen in der Produktliste [!DNL Commerce Admin] führen konnte. Die Produktliste begrenzt jetzt die Anzahl der angezeigten freigegebenen Kataloge, um die Leistung zu verbessern. <!-- CCSAAS-1242 -->
 
 * Es wurde ein GraphQL-Fehler behoben, der das Hinzufügen anpassbarer Geschenkkarten zum Warenkorb verhindern konnte. <!-- ACCS-313 -->
 
@@ -1423,19 +1423,19 @@ Die folgenden Elemente wurden am 10. Februar 2026 in Produktionsumgebungen von [
 
 ### Versandmethoden anpassen und Admin-Berichte anzeigen
 
-An der [!DNL Commerce Admin] wurden die folgenden Verbesserungen vorgenommen:
+Die folgenden Verbesserungen wurden an [!DNL Commerce Admin] vorgenommen:
 
-* Verbesserte prozessexterne (Versand[Webhook-Payloads), &#x200B;](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/shipping-use-cases#payload) benutzerdefinierte Attribute für Versandadressen einzuschließen. Durch diese Änderung können Händler benutzerdefinierte Versandmethoden implementieren. <!-- ACCS-235 -->
+* Verbesserte prozessexterne [Webhook-Payloads für den Versand](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/shipping-use-cases#payload), um benutzerdefinierte Attribute für Versandadressen einzuschließen. Durch diese Änderung können Händler benutzerdefinierte Versandmethoden implementieren. <!-- ACCS-235 -->
 
-* Zugriff auf Admin-Berichte hinzugefügt, einschließlich Berichte für [Kunden](https://experienceleague.adobe.com/de/docs/commerce-admin/start/reporting/customer-reports), [Marketing](https://experienceleague.adobe.com/de/docs/commerce-admin/start/reporting/marketing-reports), [Produkte](https://experienceleague.adobe.com/de/docs/commerce-admin/start/reporting/product-reports) und [Verkauf](https://experienceleague.adobe.com/de/docs/commerce-admin/start/reporting/sales-reports). <!-- CCSAAS-3085 -->
+* Zugriff auf Admin-Berichte hinzugefügt, einschließlich Berichte für [Kunden](https://experienceleague.adobe.com/de/docs/commerce-admin/start/reporting/customer-reports), [Marketing](https://experienceleague.adobe.com/de/docs/commerce-admin/start/reporting/marketing-reports), [Produkte](https://experienceleague.adobe.com/de/docs/commerce-admin/start/reporting/product-reports) und [Verkäufe](https://experienceleague.adobe.com/de/docs/commerce-admin/start/reporting/sales-reports). <!-- CCSAAS-3085 -->
 
 >[!NOTE]
 >
->Berichte, die in [!DNL Adobe Commerce as a Cloud Service] nicht verfügbar sind, sind nur als PaaS gekennzeichnet [!BADGE nur PaaS]{type=Informative url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."}.
+>Berichte, die in [!DNL Adobe Commerce as a Cloud Service] nicht verfügbar sind, werden nur als PaaS gekennzeichnet ([!BADGE PaaS only]{type=Informative url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."}).
 
 ### Benutzerdefinierte Rechnungsbeträge über die REST-API erfassen
 
-Die Rechnung-API unterstützt jetzt [benutzerdefinierte &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/invoices#custom-capture-amounts)) mithilfe von Erweiterungsattributen. <!-- ACCS-186, ACCS-197, ACCS-143 -->
+Die Rechnung-API unterstützt jetzt [benutzerdefinierte Erfassungsbeträge](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/invoices#custom-capture-amounts) unter Verwendung von Erweiterungsattributen. <!-- ACCS-186, ACCS-197, ACCS-143 -->
 
 >[!NOTE]
 >
@@ -1447,11 +1447,11 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Der Filter Couponraster wurde korrigiert, sodass alle benutzerdefinierten Coupons angezeigt werden, die über die API oder durch Importieren erstellt wurden. <!-- CCSAAS-4509 -->
 
-* Es wurde ein Problem in der [!DNL Storefront Compatibility B2B Package] behoben, bei dem die `setNegotiableQuoteShippingAddress`-Mutation die manuell eingegebenen Adressen nicht im Adressbuch des Kunden speicherte, selbst wenn `save_in_address_book` auf `true` gesetzt war. <!-- LYNX-1031 -->
+* Es wurde ein Problem in [!DNL Storefront Compatibility B2B Package] behoben, bei dem die `setNegotiableQuoteShippingAddress`-Mutation die manuell eingegebenen Adressen nicht im Adressbuch des Kunden speicherte, selbst wenn `save_in_address_book` auf `true` gesetzt war. <!-- LYNX-1031 -->
 
 <!-- The above change will also be covered by the B2B changelog published on February 13, 2026. -->
 
-* Es wurde ein Problem behoben, bei dem Produktbilder aufgrund beschädigter `no_selection` in benutzerdefinierten Attributen im Zusammenhang mit Asset-Rollen nicht richtig in [!DNL Edge Delivery Services] angezeigt wurden. <!-- ACAP-1206 -->
+* Es wurde ein Problem behoben, bei dem Produktbilder in [!DNL Edge Delivery Services] aufgrund beschädigter `no_selection`-Werte in benutzerdefinierten Attributen im Zusammenhang mit Asset-Rollen nicht richtig angezeigt wurden. <!-- ACAP-1206 -->
 
 * Es wurde ein Problem behoben, das den Zugriff von zusammengeführten Benutzerkonten mit null Vornamen- oder Nachnamenwerten auf den Commerce-Admin verhinderte. <!-- ACCS-200 -->
 
@@ -1473,15 +1473,15 @@ Die folgenden Elemente wurden am 20. Januar 2026 in Produktionsumgebungen von [!
 
 An den B2B-Drop-in-Komponenten wurden die folgenden Änderungen vorgenommen:
 
-* [!DNL Commerce Storefront on Edge Delivery Services] enthält jetzt [B2B-Drop-in-Komponenten](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/). Die folgenden B2B-Drop-ins sind jetzt verfügbar:
+* [!DNL Commerce Storefront on Edge Delivery Services] enthält jetzt [B2B-Dropdown-Komponenten](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/). Die folgenden B2B-Drop-ins sind jetzt verfügbar:
 
   * **[Unternehmensverwaltung](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/company-management/)** - Ermöglicht die Verwaltung von Unternehmensprofilen und rollenbasierte Berechtigungen für Adobe Commerce-Storefronts.
-  * **[Unternehmens-](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/company-switcher/)**: Bietet eine UI-Komponente, mit der Benutzende zwischen mehreren Unternehmen wechseln können, denen sie zugeordnet sind.
+  * **[Unternehmens-Umschalter](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/company-switcher/)** - Bietet eine UI-Komponente, mit der Benutzende zwischen mehreren Unternehmen wechseln können, denen sie zugeordnet sind.
   * **[Bestellungen](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/purchase-order/)** - Verwaltet Bestellungen-Workflows, Genehmigungsregeln und den Bestellverlauf für B2B-Transaktionen.
   * **[Angebotsverwaltung](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/quote-management/)** - Ermöglicht verhandelbare Angebote für B2B-Kunden mit Angebotsanfrage-, Verhandlungs- und Genehmigungs-Workflows.
-  * **[Anforderungslisten](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/requisition-list/)**: Bietet Tools zum Erstellen und Verwalten von Anforderungslisten für Wiederholungskäufe und Massenbestellungen.
+  * **[Anforderungslisten](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/requisition-list/)** - Bietet Tools zum Erstellen und Verwalten von Anforderungslisten für Wiederholungskäufe und Massenbestellungen.
 
-* Das Kompatibilitätspaket für die B2B-Storefront wurde veröffentlicht. Dieses Paket erweitert das [!DNL Adobe Commerce] B2B-GraphQL-Schema , um die Entwicklung auf B2B-Systemen zu verbessern.
+* Das Kompatibilitätspaket für die B2B-Storefront wurde veröffentlicht. Dieses Paket erweitert das Schema [!DNL Adobe Commerce] B2B GraphQL , um die Entwicklung auf B2B-Systemen zu verbessern.
 
 <!-- 
 * [!DNL Commerce Storefront on Edge Delivery Services] now includes [B2B drop-in components](http://experienceleague.adobe.com/en/tools/commerce-storefront/dropins-b2b/). For a complete list of available B2B drop-in blocks, refer to the [storefront documentation](http://experienceleague.adobe.com/en/tools/commerce-storefront/merchants/b2b-commerce-blocks/).
@@ -1491,7 +1491,7 @@ An den B2B-Drop-in-Komponenten wurden die folgenden Änderungen vorgenommen:
 
 ### Klickbare Links zu externen Versandtrackern
 
-Wandeln Sie die in den Kunden-E-Mails enthaltenen Sendungsverfolgungsnummern aus reinem Text in anklickbare Links um, indem Sie [benutzerdefinierte Tracking-URLs aktivieren](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/delivery/shipping-settings#shipment-tracking-urls). Diese Funktion wird für USPS, UPS, FedEx und DHL unterstützt. <!-- See PR #716 in commerce-admin -->
+Wandeln Sie die in den Kunden-E-Mails enthaltenen Sendungsverfolgungsnummern vom Klartext in anklickbare Links um, indem Sie [benutzerdefinierte Tracking-URLs aktivieren](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/delivery/shipping-settings#shipment-tracking-urls). Diese Funktion wird für USPS, UPS, FedEx und DHL unterstützt. <!-- See PR #716 in commerce-admin -->
 
 ### Google reCAPTCHA Enterprise-Support
 
@@ -1499,12 +1499,12 @@ Wandeln Sie die in den Kunden-E-Mails enthaltenen Sendungsverfolgungsnummern aus
 
 ### Instanzspezifischer Admin-Zugriff
 
-Sie können jetzt [&#x200B; einzelnen [!DNL Adobe Commerce as a Cloud Service]-Instanzen in der Admin Console &#x200B;](./user-management.md#add-users)Benutzerzugriff zuweisen“. <!-- CCSAAS-4337 -->
+Sie können jetzt [Benutzenden Zugriff](./user-management.md#add-users) zu einzelnen [!DNL Adobe Commerce as a Cloud Service] Instanzen in der Admin Console zuweisen. <!-- CCSAAS-4337 -->
 <!-- See PR #332 -->
 
 ### Beobachtbarkeit
 
-Durch die Verwendung von [!DNL App Builder] erhalten Sie einen tieferen Einblick in Ihre [!DNL Adobe Commerce as a Cloud Service]-Instanz mit [OpenTelemetry Observability](https://developer.adobe.com/commerce/extensibility/observability/), die jetzt automatisch verfügbar ist. OpenTelemetry bietet Metriken, Protokolle und Traces, mit denen Sie die Leistung überwachen, Probleme schneller beheben und Ihre Storefront optimieren können. Diese Funktion ermöglicht proaktive Einblicke in den Systemzustand und verbessert die Zuverlässigkeit für Ihre Kunden.
+Durch die Verwendung von [!DNL App Builder] können Sie mit der jetzt automatisch verfügbaren [OpenTelemetry-Beobachtbarkeit](https://developer.adobe.com/commerce/extensibility/observability/) einen tieferen Einblick in Ihre [!DNL Adobe Commerce as a Cloud Service]-Instanz erhalten. OpenTelemetry bietet Metriken, Protokolle und Traces, mit denen Sie die Leistung überwachen, Probleme schneller beheben und Ihre Storefront optimieren können. Diese Funktion ermöglicht proaktive Einblicke in den Systemzustand und verbessert die Zuverlässigkeit für Ihre Kunden.
 
 >[!NOTE]
 >
@@ -1512,7 +1512,7 @@ Durch die Verwendung von [!DNL App Builder] erhalten Sie einen tieferen Einblick
 
 ### Preisstufe für Katalogpreisregeln
 
-Sie können jetzt mehrstufige Preisnachlässe mit Rabatten für Katalogregeln mithilfe von [Katalogpreisregeln](https://experienceleague.adobe.com/de/docs/commerce-admin/catalog/products/pricing/product-price-tier#enable-tier-pricing-for-catalog-price-rules) kombinieren. Diese Verbesserung ermöglicht es Ihnen, dynamischere und wettbewerbsfähigere Preisstrategien zu entwickeln, die Masseneinkäufe belohnen und gleichzeitig Aktionsrabatte anwenden. Das Ergebnis ist eine größere Flexibilität, um Kunden zu gewinnen, den Bestellwert zu steigern und Konversionen zu fördern.<!-- See PR #708 in commerce-admin -->
+Sie können jetzt Preisnachlässe auf Stufenebene mit Rabatten auf Katalogregeln kombinieren, indem Sie [Katalogpreisregeln](https://experienceleague.adobe.com/de/docs/commerce-admin/catalog/products/pricing/product-price-tier#enable-tier-pricing-for-catalog-price-rules) verwenden. Diese Verbesserung ermöglicht es Ihnen, dynamischere und wettbewerbsfähigere Preisstrategien zu entwickeln, die Masseneinkäufe belohnen und gleichzeitig Aktionsrabatte anwenden. Das Ergebnis ist eine größere Flexibilität, um Kunden zu gewinnen, den Bestellwert zu erhöhen und Konversionen zu steigern.<!-- See PR #708 in commerce-admin -->
 
 ### Verbesserungen und Fehlerbehebungen
 
@@ -1520,11 +1520,11 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Fehlerkorrektur - Beim Hochladen einer Datei auf S3 tritt jetzt kein Fehler mehr auf. <!-- CCSAAS-4189 -->
 
-* Es wurde ein `User is not entitled to access this instance` behoben, der beim Anmelden bei Commerce Admin oder beim Zugriff auf die REST-API auftreten konnte. <!-- CCSAAS-4324 -->
+* Es wurde ein `User is not entitled to access this instance`-Fehler behoben, der beim Anmelden bei Commerce Admin oder beim Zugriff auf die REST-API auftreten konnte. <!-- CCSAAS-4324 -->
 
 * Fehlerkorrektur - Bei der Vorschau eines Newsletters aus dem Newsletter-Vorlagenraster oder beim Einreihen in die Warteschlange tritt jetzt kein Fehler mehr auf. <!-- CCSAAS-4398 -->
 
-* Fehlerkorrektur - Beim Klicken auf die Schaltfläche [!UICONTROL **Daten neu laden**] im Admin-Dashboard tritt jetzt kein `404` mehr auf. <!-- CCSAAS-4468 -->
+* Fehlerkorrektur - Beim Klicken auf die Schaltfläche [!UICONTROL **Daten neu laden**] im Admin-Dashboard tritt jetzt kein Fehler mehr auf `404`. <!-- CCSAAS-4468 -->
 
 * Es wurde ein Problem behoben, bei dem benutzerdefinierte Produktattribute nicht über die REST-API aktualisiert wurden, wenn [!DNL AEM Assets integration] aktiviert war und das Produkt Bilder hatte. <!-- ACAP-1178 -->
 
@@ -1545,15 +1545,15 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 ### Verbesserungen
 
-* [Benutzerverwaltung](./user-management.md) - Die Rolle **Produktadministrator** in der Admin Console wurde geändert, um den Benutzerzugriff auf den Commerce-Administrator automatisch zu aktualisieren. <!-- CCSAAS-3012 -->
+* [Benutzerverwaltung](./user-management.md) — hat die Rolle **Produktadministrator** in der Admin Console geändert, um den Benutzerzugriff automatisch auf den Commerce-Administrator zu aktualisieren. <!-- CCSAAS-3012 -->
 
-* Es wurde die Möglichkeit hinzugefügt, verhandelbare Angebotsanhänge sowie Dateien und Bilder, die mit Kunden und Kundenadressen verknüpft sind, mithilfe von vordefinierten URLs in [GraphQL](https://developer.adobe.com/commerce/webapi/graphql/schema/uploads/) und [REST3 hochzuladen und &#x200B;](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads/) abzurufen. Mit REST können Sie auch Kategoriebilder hochladen. <!-- CCSAAS-3250 -->
+* Es wurde die Möglichkeit hinzugefügt, verhandelbare Angebotsanhänge sowie Dateien und Bilder, die mit Kunden und Kundenadressen verknüpft sind, mithilfe von vordefinierten URLs in [GraphQL](https://developer.adobe.com/commerce/webapi/graphql/schema/uploads/) und [REST](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads/) in Amazon S3 hochzuladen und abzurufen. Mit REST können Sie auch Kategoriebilder hochladen. <!-- CCSAAS-3250 -->
 
-* Die Endpunkte `POST /V1/customers` und `PUT /V1/customers/{customerId}` wurden der [REST-API“ hinzugefügt](https://developer.adobe.com/commerce/webapi/rest/reference/) um Kunden zu erstellen und zu aktualisieren. Diese Endpunkte erfordern eine IMS-Autorisierung. <!-- CCSAAS-3112 -->
+* Die Endpunkte `POST /V1/customers` und `PUT /V1/customers/{customerId}` wurden zur [REST-API](https://developer.adobe.com/commerce/webapi/rest/reference/) hinzugefügt, um Kunden zu erstellen und zu aktualisieren. Diese Endpunkte erfordern eine IMS-Autorisierung. <!-- CCSAAS-3112 -->
 
-* Es wurde die [`exchangeOtpForCustomerToken`-Mutation hinzugefügt](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/exchange-otp-customer-token) für die die E-Mail-Adresse eines Käufers und ein einmaliges Kennwort (One-Time Password, OTP) erforderlich sind und für die im Austausch ein Kunden-Token empfangen wird. Diese Mutation wird normalerweise in Szenarien verwendet, in denen sich ein Kunde mithilfe eines OTP authentifizieren muss, der an seine E-Mail oder sein Telefon gesendet wird.
+* Die [`exchangeOtpForCustomerToken`-Mutation](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/exchange-otp-customer-token) wurde hinzugefügt, die die E-Mail-Adresse eines Käufers und ein einmaliges Kennwort (One-Time Password, OTP) erfordert und im Austausch ein Kunden-Token erhält. Diese Mutation wird normalerweise in Szenarien verwendet, in denen sich ein Kunde mithilfe eines OTP authentifizieren muss, der an seine E-Mail oder sein Telefon gesendet wird.
 
-* Wenn eine im Konfigurationsbildschirm [!UICONTROL **E-Mail-Adressen speichern**] im Admin-Bereich definierte Adresse einen Wert enthält, der auf `example.com` endet, sendet Commerce keine E-Mails an diese Adresse. Stattdessen protokolliert das System, dass die E-Mail nicht gesendet wurde.  <!-- CCSAAS-3533 -->
+* Wenn eine im Konfigurationsbildschirm [!UICONTROL **E-Mail-Adressen speichern**] im Administrator definierte Adresse einen Wert enthält, der auf `example.com` endet, sendet Commerce keine E-Mails an diese Adresse. Stattdessen protokolliert das System, dass die E-Mail nicht gesendet wurde.  <!-- CCSAAS-3533 -->
 
 #### Benutzerdefinierte Bestellattribute
 
