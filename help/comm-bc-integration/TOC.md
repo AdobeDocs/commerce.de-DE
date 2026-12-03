@@ -11,4 +11,4 @@ ht-degree: 0%
 # Integration von [!DNL Adobe Commerce] und [!DNL Adobe Brand Concierge] {#comm-bc-integration}
 
 - [Übersicht über die Integration mit [!DNL Adobe Brand Concierge]](overview.md)
-- [ [!DNL Adobe Brand Concierge]  mit Commerce verbinden](connect.md)
+- [&#x200B; [!DNL Adobe Brand Concierge]  mit Commerce verbinden](connect.md)

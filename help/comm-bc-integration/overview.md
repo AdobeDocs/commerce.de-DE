@@ -60,4 +60,4 @@ Vorerst schließen Käufer Käufe in Ihrer Storefront ab. Wenn sie zum Kauf bere
 
 ## Nächster Schritt {#next-step}
 
-[ [!DNL Adobe Brand Concierge]  mit Commerce verbinden](connect.md)
+[&#x200B; [!DNL Adobe Brand Concierge]  mit Commerce verbinden](connect.md)

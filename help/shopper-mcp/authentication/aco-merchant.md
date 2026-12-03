@@ -215,7 +215,7 @@ curl -X POST 'https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphq
 
 ## Schritt 6: Umleitungsseite hosten {#redirect-page}
 
-Nach der Anmeldung leitet Ihr Autorisierungs-Server den Browser des Käufers mit `code` und `state` oder mit `error` und `state` zu Ihrem `redirect_uri` weiter. Auf dem Server **** muss die Seite:
+Nach der Anmeldung leitet Ihr Autorisierungs-Server den Browser des Käufers mit `code` und `state` oder mit `error` und `state` zu Ihrem `redirect_uri` weiter. Auf dem Server **&#x200B;**&#x200B;muss die Seite:
 
 1. Leiten Sie die Abfragezeichenfolge **unverändert** an den MCP-Auth-Server-Callback `GET https://<mcp-auth-server-host>/oauth2/callback?<original-query-string>` mit `Authorization: Bearer <ims-service-token>` weiter.
 1. leitet den Browser (`302`) zu einer Ergebnisseite um, deren URL **nein** `code` oder `state` aufweist, und zeigt eine Nachricht basierend auf dem Ergebnis an. Siehe [Nachrichten für den Erstkäufer](#shopper-messages). Wenn der Käufer die Ergebnisseite aktualisiert, wird der Rückruf nicht erneut gesendet.

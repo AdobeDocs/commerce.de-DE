@@ -25,7 +25,7 @@ ht-degree: 1%
     - [Einrichten der Shopper-Authentifizierung für Adobe Commerce Optimizer](authentication/aco-merchant.md)
     - [Einrichten eines KI-Agenten für die Kundenauthentifizierung](authentication/aco-agent.md)
   - [Verbindung zum MCP-Server des Kunden herstellen](connect.md)
-  - [ [!DNL Google Pay] einrichten](payments-integration.md)
+  - [&#x200B; [!DNL Google Pay] einrichten](payments-integration.md)
 - [Tools-Referenz](tools-reference.md)
 - Benutzerdefinierte Tools {#custom-tools}
   - [Erstellen eines Servers mit benutzerdefinierten Tools](custom-tools/create-server.md)
