@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # Installieren des MCP-Authentifizierungsaktivierungsmoduls für Erstkäufer
 
-[!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."}
+[!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."}
 
 Das Aktivierungsmodul für die MCP-Authentifizierung für Erstkäufer fügt den [!DNL Adobe Commerce] OAuth 2.0-Server hinzu, mit dem sich Erstkäufer über einen KI-Agenten anmelden können, und mit dem Sie Ihren Store beim MCP-Server für Erstkäufer registrieren können. Dies ist der erste Schritt in [Einrichten der Shopper-Authentifizierung](../authentication.md).
 
@@ -33,7 +33,7 @@ Das Modul stellt keine Katalogdaten bereit. Siehe [Voraussetzungen](../prerequis
 ## Bevor Sie beginnen {#before-you-begin}
 
 - Schließen Sie die [Voraussetzungen](../prerequisites.md) ab.
-- Konfigurieren Sie die Commerce Services Connector-API-Schlüssel für die Produktions- oder Sandbox-Umgebung, die Sie verbinden möchten. Siehe [Commerce Services-Connector](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas).
+- Konfigurieren Sie die Commerce Services Connector-API-Schlüssel für die Produktions- oder Sandbox-Umgebung, die Sie verbinden möchten. Siehe [Commerce Services-Connector](https://experienceleague.adobe.com/de/docs/commerce/user-guides/integration-services/saas).
 
 ## Installieren des Moduls {#install}
 

@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # Konfigurieren der Anmeldung für eine Luma-Storefront
 
-[!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."}
+[!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."}
 
 An einer Luma-Storefront meldet sich der Erstkäufer auf einer [!DNL Adobe Commerce]-Seite an, daher wird für die Anmeldung die [!DNL Adobe Commerce]-Kundensitzung verwendet:
 

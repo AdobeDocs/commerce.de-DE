@@ -155,7 +155,7 @@ Der Katalog-Service sorgt für genaue Preisaktualisierungen und Berechnungen, in
 
 Der Implementierungsprozess umfasst Folgendes:
 
-1. [!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."} **[Katalogdienst installieren und konfigurieren](installation.md)**—Katalogdiensterweiterung installieren und konfigurieren und SaaS-Verbindung mithilfe von [!DNL Commerce Services Connector] einrichten.
+1. [!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."} **[Katalogdienst installieren und konfigurieren](installation.md)**—Katalogdiensterweiterung installieren und konfigurieren und SaaS-Verbindung mithilfe von [!DNL Commerce Services Connector] einrichten.
 1. **Storefront-Code aktualisieren**: Integrieren Sie GraphQL-Abfragen des Katalog-Services in Ihr Frontend.
 1. **Routing-Abfragen**: Alle Catalog Service-Abfragen durchlaufen das GraphQL-Gateway (die URL wird beim Onboarding angegeben)
 1. **Datensynchronisation überwachen und Fehlerbehebung**: Überprüfen Sie die verbesserte Leistung und überwachen Sie die Ergebnisse

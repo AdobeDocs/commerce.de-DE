@@ -4,7 +4,7 @@ description: Erfahren Sie mehr über [!DNL Adobe Commerce] Katalogdaten und den 
 role: Admin, Developer
 feature: Integration
 recommendations: noCatalog
-badgePaas: label="Nur PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."
+badgePaas: label="Nur PaaS" type="Informative" url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."
 source-git-commit: f1b09a6d0b45f85684ffee744854eaab847f5bee
 workflow-type: tm+mt
 source-wordcount: '94'

@@ -135,4 +135,4 @@ E-Commerce ist nicht mehr auf Storefronts und Suchergebnisse beschränkt. LLMs u
 * [Commerce-APIs](../../apis/commerce-apis.md)
 * [Verbindung zum MCP-Server des Kunden herstellen](/help/shopper-mcp/connect.md)
 * [Übersicht über die Integration mit [!DNL Adobe Brand Concierge]](/help/comm-bc-integration/overview.md)
-* [Commerce Developer Agent-Playlist](https://experienceleague.adobe.com/en/playlists/commerce-developer-agent) - Sehen Sie sich technische Videos zum Einrichten und Verwenden des Commerce Developer Agent an.
+* [Commerce Developer Agent-Playlist](https://experienceleague.adobe.com/de/playlists/commerce-developer-agent) - Sehen Sie sich technische Videos zum Einrichten und Verwenden des Commerce Developer Agent an.
