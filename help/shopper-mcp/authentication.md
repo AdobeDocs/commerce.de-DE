@@ -4,10 +4,10 @@ description: Ermöglichen Sie Käufern, sich von einem KI-Agenten bei ihrem [!DN
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 101782635db0c8b041b212ff5d6ad561b5a8e932
 workflow-type: tm+mt
-source-wordcount: '1212'
-ht-degree: 0%
+source-wordcount: '1527'
+ht-degree: 3%
 ---
 
 # Einrichten der Kundenauthentifizierung
@@ -33,12 +33,36 @@ Der Fluss verwendet die OAuth 2.0-Autorisierungs-Code-Gewährung mit PKCE (Proof
 - Vergewissern Sie sich, dass Ihre Bereitstellung die [Voraussetzungen](prerequisites.md) erfüllt.
 - Stellen Sie sicher, dass Ihre Storefront und Ihre [!DNL Adobe Commerce]-Instanz über HTTPS bereitgestellt werden.
 - [!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."} [Installieren Sie das Aktivierungsmodul für die MCP-Authentifizierung beim Erstkäufer](authentication/install-module.md).
+- Stellen Sie sicher, dass Ihre Admin-Rolle auf die MCP-Seiten des Einkäufers zugreifen kann. Rollen mit Zugriff auf alle Ressourcen, z. B. **[!UICONTROL Administrators]**, haben bereits Zugriff. Benutzerdefinierte Rollen erhalten die neuen Ressourcen nicht automatisch. Siehe [Administratorberechtigungen](#admin-permissions).
+
+## Administratorberechtigungen {#admin-permissions}
+
+Der Einkäufer-MCP fügt eine **[!UICONTROL Agentic Commerce]**-Ressource auf der obersten Ebene der Ressourcenstruktur der Rolle hinzu. Um sie einer benutzerdefinierten Rolle zu gewähren, gehen Sie zu **[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**, öffnen Sie die Rolle und wählen Sie die Ressourcen auf der Registerkarte **[!UICONTROL Role Resources]**&#x200B;aus. Siehe [Benutzerrollen](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/user-accounts/permissions-user-roles).
+
+>[!NOTE]
+>
+>[!BADGE Nur SaaS]{type=Positive url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce as a Cloud Service-Projekte (von Adobe verwaltete SaaS-Infrastruktur)."} Jede Instanz enthält Standardrollen. **[!UICONTROL Administrators (Default)]** und **[!UICONTROL Integrations (Default)]** haben Zugriff auf alle Ressourcen, einschließlich **[!UICONTROL Agentic Commerce]**. **[!UICONTROL Developers (Default)]** und **[!UICONTROL Users (Default)]** enthalten nicht die **[!UICONTROL Agentic Commerce]** Ressourcen. Sie können die Standardrollen nicht umbenennen oder löschen, aber Sie können ihre Ressourcen auf dieselbe Weise bearbeiten. Bevor Sie auf **[!UICONTROL Save Role]** klicken, öffnen Sie die Registerkarte **[!UICONTROL Role Info]** und klicken Sie auf **[!UICONTROL Confirm Identity]** neben **[!UICONTROL Verify Identity with Adobe IMS]**. Die Rolle wird erst gespeichert, nachdem Ihre Adobe-Identität überprüft wurde.
+
+| Ressource | Gewährt Zugriff auf | Ressourcen-ID |
+| --- | --- | --- |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]** | Die Seite **[!UICONTROL OAuth 2.0 Clients]** | `AdobeCommerce_Oauth2Server::clients` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** | Die Seite **[!UICONTROL Shopper MCP]** und **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL Shopper MCP]** | `AdobeCommerce_ShopperMcpEnablement::shopper_mcp` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** | **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** | `AdobeCommerce_Oauth2Server::config` |
+
+Zum Öffnen der Konfigurationsseiten benötigt die Rolle außerdem **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]**. Nachdem Sie eine Rolle geändert haben, müssen sich deren Benutzer abmelden und erneut anmelden.
+
+Die Seiten sind je nach Admin-Benutzeroberfläche in verschiedenen Menüs verfügbar:
+
+| Admin-Benutzeroberfläche | OAuth 2.0-Clients | MCP-Einkäufer |
+| --- | --- | --- |
+| Nur Unified Shell-Benutzeroberfläche [!BADGE SaaS]{type=Positive tooltip="Gilt nur für Adobe Commerce as a Cloud Service- und Adobe Commerce Optimizer-Projekte (von Adobe verwaltete SaaS-Infrastruktur)."} | **[!UICONTROL System]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL System]** > **[!UICONTROL Shopper MCP]** |
+| Klassische Benutzeroberfläche | **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** |
 
 ## Schritt 1: Registrieren eines OAuth 2.0-Clients {#register-client}
 
 Ein OAuth 2.0-Client identifiziert die Anwendung, die den Zugriff für den Erstkäufer anfordert.
 
-1. Wechseln Sie in Commerce Admin zu **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]**.
+1. Öffnen Sie in Commerce Admin die Seite **[!UICONTROL OAuth 2.0 Clients]**. Siehe [Administratorberechtigungen](#admin-permissions) für den Menüpfad.
 
 1. Klicken Sie auf **[!UICONTROL New Client]**.
 
@@ -139,7 +163,7 @@ Die Cache-Kopfzeilen, die [!DNL Adobe Commerce] sendet, beibehalten: Token-Antwo
 
 Activation registriert Ihren Shop beim Shopper MCP Server, damit KI-Agenten Ihre Storefronts finden und sich bei Ihren Shoppern anmelden können.
 
-1. Wechseln Sie in Commerce Admin zu **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]**.
+1. Öffnen Sie in Commerce Admin die Seite **[!UICONTROL Shopper MCP]**. Siehe [Administratorberechtigungen](#admin-permissions) für den Menüpfad.
 
 1. Klicken Sie auf **[!UICONTROL Activate]**.
 
