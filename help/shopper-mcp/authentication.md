@@ -4,9 +4,9 @@ description: Ermöglichen Sie Käufern, sich von einem KI-Agenten bei ihrem [!DN
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 101782635db0c8b041b212ff5d6ad561b5a8e932
+source-git-commit: 0a91b6c66de4d395b5fcda90166e63c2570c9304
 workflow-type: tm+mt
-source-wordcount: '1527'
+source-wordcount: '1581'
 ht-degree: 3%
 ---
 
@@ -46,10 +46,12 @@ Der Einkäufer-MCP fügt eine **[!UICONTROL Agentic Commerce]**-Ressource auf de
 | Ressource | Gewährt Zugriff auf | Ressourcen-ID |
 | --- | --- | --- |
 | **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]** | Die Seite **[!UICONTROL OAuth 2.0 Clients]** | `AdobeCommerce_Oauth2Server::clients` |
-| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** | Die Seite **[!UICONTROL Shopper MCP]** und **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL Shopper MCP]** | `AdobeCommerce_ShopperMcpEnablement::shopper_mcp` |
-| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** | **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** | `AdobeCommerce_Oauth2Server::config` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** | Die Seite **[!UICONTROL Shopper MCP]** und **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL Shopper MCP]** | `AdobeCommerce_ShopperMcpEnablement::shopper_mcp` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** | **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** | `AdobeCommerce_Oauth2Server::config` |
 
-Zum Öffnen der Konfigurationsseiten benötigt die Rolle außerdem **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]**. Nachdem Sie eine Rolle geändert haben, müssen sich deren Benutzer abmelden und erneut anmelden.
+Die Ressourcen **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** und **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** zeigen die Abschnitte MCP für Erstkäufer und OAuth2 auf der Commerce-Konfigurationsseite an, gewähren jedoch keinen Zugriff auf die Seite selbst. Zum Öffnen der Konfigurationsseite (**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]**) benötigt die Rolle außerdem die Kernressource mit demselben Namen. Select beide in der Ressourcenstruktur der Rolle .
+
+Rollenänderungen werden wirksam, wenn sich ein Benutzer das nächste Mal anmeldet. Bitten Sie nach dem Ändern einer Rolle Benutzer mit dieser Rolle, sich abzumelden und erneut anzumelden.
 
 Die Seiten sind je nach Admin-Benutzeroberfläche in verschiedenen Menüs verfügbar:
 
@@ -146,7 +148,7 @@ Befolgen Sie die Anleitung für Ihre Storefront:
 
 [!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."}
 
-Sie können den Aussteller des Autorisierungsservers unter **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]** festlegen. Wenn Sie das Feld leer lassen, verwendet der Server die sichere Basis-URL der Store-Ansicht.
+Sie können den Aussteller des Autorisierungsservers unter **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]** festlegen. Wenn Sie das Feld leer lassen, verwendet der Server die sichere Basis-URL der Store-Ansicht.
 
 Wenn [!DNL Fastly] sowohl Ihre [!DNL Edge Delivery Services] Storefront als auch [!DNL Adobe Commerce] in derselben Domain bereitstellt, konfigurieren Sie Fastly so, dass Anfragen für die folgenden Pfade an [!DNL Adobe Commerce] weitergeleitet werden:
 

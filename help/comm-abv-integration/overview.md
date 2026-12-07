@@ -3,9 +3,9 @@ title: Commerce-Kataloge mit [!DNL Adobe Brand Visibility] integrieren
 description: Erfahren Sie, wie die Verbindung eines Adobe Commerce-, Adobe Commerce Optimizer- oder Drittanbieter-Commerce-Katalogs mit [!DNL Adobe Brand Visibility] KI-Assistenten dabei hilft, Ihre Produkte zu finden, zu verstehen und zu empfehlen.
 role: Admin, User, Leader, Developer
 recommendations: noCatalog
-source-git-commit: 804a514d75227867c7f7b25fda62e8b67a35e732
+source-git-commit: 4f9e1817ded5ba83f55510996f1c05cfe5d2f3bd
 workflow-type: tm+mt
-source-wordcount: '536'
+source-wordcount: '482'
 ht-degree: 1%
 ---
 # Commerce-Kataloge mit [!DNL Adobe Brand Visibility] integrieren
@@ -23,6 +23,9 @@ Ihr Katalog bleibt die Quelle der Wahrheit. Sie können jeden Vorschlag überpr�
 >[!NOTE]
 >
 >In diesem Handbuch wird der Commerce-Teil der Integration behandelt. Allgemeine Informationen zu [!DNL Adobe Brand Visibility] finden Sie in der [[!DNL Adobe Brand Visibility] Dokumentation](https://experienceleague.adobe.com/de/docs/brand-visibility/using/home).
+
+
+![Übersicht über die Integration](./assets/data-flow-overview.png)
 
 ## Für wen ist dieses Handbuch? {#who-this-is-for}
 
@@ -49,15 +52,6 @@ Wie die genehmigte **Kataloganreicherung** in Ihren Katalog gelangt, hängt davo
 | [!DNL Adobe Commerce] in der Cloud-Infrastruktur oder lokal, oder [!DNL Adobe Commerce as a Cloud Service] | Auf Produktfelder im Katalog [!DNL Adobe Commerce] angewendet. Admin-Benutzer können die angereicherten Werte überschreiben. | [Verbindung zu einem [!DNL Adobe Commerce] Katalog herstellen](connect-to-abv/cloud-on-prem.md) |
 | [!DNL Adobe Commerce Optimizer] (einschließlich Headless) | In [!DNL Adobe Commerce Optimizer] als Katalogschicht mit dem Namen [!DNL Adobe Brand Visibility] gespeichert. Der Basiskatalog bleibt unverändert. | [Verbindung zu einem [!DNL Adobe Commerce Optimizer] Katalog herstellen](connect-to-abv/optimizer.md) |
 | Commerce-Plattform eines Drittanbieters, z. B. [!DNL Salesforce B2C Commerce] oder [!DNL SAP Commerce] | In [!DNL Adobe Commerce Optimizer] als Ebene gespeichert. Ihre Synchronisierungs-Back-Integration ruft die Werte ab und schreibt sie auf Ihre Plattform. | [Funktionsweise der Integration von Drittanbietern](connect-to-abv/third-party/overview.md) |
-
-## Datenfluss {#data-flow}
-
-![Übersicht über die Integration](./assets/abv-integration-overview.png)
-
-| Richtung | Was bewegt sich |
-| --- | --- |
-| **Externer Katalog an[!DNL Adobe Brand Visibility]** | Ihr verbundener Katalog stellt Produkt- und URL-Daten bereit, die [!DNL Adobe Brand Visibility] verwendet, um Chancen und Vorschläge zu generieren. |
-| **[!DNL Adobe Brand Visibility]zu Katalog und Storefront** | Die genehmigte Kataloganreicherung wird wie in [Unterstützte Katalogquellen](#supported-sources) beschrieben geschrieben. Genehmigte PDP-Anreicherung wird über Optimieren bei Edge an KI-Agenten in der Storefront bereitgestellt. |
 
 ## Erste Schritte {#get-started}
 
