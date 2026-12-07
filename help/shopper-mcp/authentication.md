@@ -37,7 +37,7 @@ Der Fluss verwendet die OAuth 2.0-Autorisierungs-Code-Gewährung mit PKCE (Proof
 
 ## Administratorberechtigungen {#admin-permissions}
 
-Der Einkäufer-MCP fügt eine **[!UICONTROL Agentic Commerce]**-Ressource auf der obersten Ebene der Ressourcenstruktur der Rolle hinzu. Um sie einer benutzerdefinierten Rolle zu gewähren, gehen Sie zu **[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**, öffnen Sie die Rolle und wählen Sie die Ressourcen auf der Registerkarte **[!UICONTROL Role Resources]**aus. Siehe [Benutzerrollen](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/user-accounts/permissions-user-roles).
+Der Einkäufer-MCP fügt eine **[!UICONTROL Agentic Commerce]**-Ressource auf der obersten Ebene der Ressourcenstruktur der Rolle hinzu. Um sie einer benutzerdefinierten Rolle zu gewähren, gehen Sie zu **[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**, öffnen Sie die Rolle und wählen Sie die Ressourcen auf der Registerkarte **[!UICONTROL Role Resources]**&#x200B;aus. Siehe [Benutzerrollen](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/user-accounts/permissions-user-roles).
 
 >[!NOTE]
 >
