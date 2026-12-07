@@ -10,7 +10,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->Wenn die Seite Synchronisierungsstatus für Daten-Feeds nicht in der Commerce Admin für Commerce in Cloud- oder lokalen Bereitstellungen verfügbar ist, befolgen Sie die [Installationsanweisungen für Erweiterungen](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status#install-the-extension){target="_blank"}, um sie zu aktivieren.
+>Wenn die Seite „Synchronisierungsstatus für Daten-Feeds“ in der Commerce Admin für Commerce in Cloud- oder lokalen Bereitstellungen nicht verfügbar ist, befolgen Sie die [Installationsanweisungen für Erweiterungen](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status#install-the-extension){target="_blank"}, um sie zu aktivieren.
 
 
 ## Ausrichtung der Adobe Commerce Optimizer-Integrationsumgebung {#aco-integration-environment-alignment}
@@ -35,13 +35,13 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->Bei Bereitstellungen, die den [[!DNL Adobe Commerce Optimizer Connector]](../aco-connector/overview.md) zum Exportieren von Katalogdaten nach [!DNL Adobe Commerce Optimizer] verwenden, überprüfen Sie die Synchronisierung von Katalogdaten auf der [Seite „Status der Daten-Feed-](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status)&quot; in der Commerce Admin- und [Datensynchronisierungsseite](../optimizer/setup/data-sync.md) in [!DNL Adobe Commerce Optimizer Studio], nicht im [Daten-Management-Dashboard](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard).
+>Bei Bereitstellungen, die [[!DNL Adobe Commerce Optimizer Connector]](../aco-connector/overview.md) zum Exportieren von Katalogdaten nach [!DNL Adobe Commerce Optimizer] verwenden, überprüfen Sie die Synchronisierung der Katalogdaten mithilfe der [Seite Status der Daten-Feed-Synchronisierung](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) in Commerce Admin und der [Seite zur Datensynchronisierung](../optimizer/setup/data-sync.md) in [!DNL Adobe Commerce Optimizer Studio], nicht mit dem [Dashboard zur Datenverwaltung](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard).
 
 ## Adobe Commerce Optimizer-Dropdown-Hinweis für API-Aktualisierungen {#aco-api-updates-and-dropins}
 
 >[!NOTE]
 >
->[Dropdown-Komponenten](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/introduction/) für [!DNL Commerce Storefront on Edge Delivery Services], die die neuesten GraphQL-Änderungen automatisch übernehmen (neue Felder, Einschränkungen und Abfrageverhalten).
+>[Dropin-Komponenten](https://experienceleague.adobe.com/en/tools/commerce-storefront/dropins/all/introduction/) für [!DNL Commerce Storefront on Edge Delivery Services] übernehmen automatisch die neuesten GraphQL-Änderungen (neue Felder, Einschränkungen und Abfrageverhalten).
 
 ## Frühzeitiger Zugriff auf ACCS {#accs-early-access}
 
@@ -59,7 +59,7 @@ ht-degree: 0%
     <td style="vertical-align: middle;"><a href="https://developer.adobe.com/commerce/webapi/"><img alt="Developers" src="../assets/icons/developers.svg" /> <strong>Developers</strong></a></td>
     <td style="vertical-align: middle;"><a href="https://experienceleague.adobe.com/en/tools/commerce-storefront/"><img alt="Storefront" src="../assets/icons/storefront.svg" /> <strong>Storefront</strong></a></td>
     <td style="vertical-align: middle;"><a href="../cloud-service/overview.md"><img alt="Merchants" src="../assets/icons/merchants.svg" /> <strong>Merchants</strong></a></td>
-    <td style="vertical-align: middle;"><a href="https://experienceleague.adobe.com/de/docs/commerce-learn/tutorials/getting-started/commerce-as-a-cloud-service/overview"><img alt="Videos" src="../assets/icons/videos.svg" /> <strong>Videos</strong></a></td>
+    <td style="vertical-align: middle;"><a href="https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/getting-started/commerce-as-a-cloud-service/overview"><img alt="Videos" src="../assets/icons/videos.svg" /> <strong>Videos</strong></a></td>
     <td style="vertical-align: middle;"><a href="https://experienceleague.adobe.com/en/tools/commerce-storefront/playgrounds/commerce-services/"><img alt="Playgrounds" src="../assets/icons/playgrounds.svg" /> <strong>Playgrounds</strong></a></td>
   </tr>
 </table>
@@ -81,13 +81,13 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->Beim Verbinden von [!DNL Adobe Commerce as a Cloud Service] mit [!DNL AEM Assets] wird Ihre [!DNL AEM Assets]-Staging-Instanz Ihrer Sandbox-[!DNL Adobe Commerce as a Cloud Service]-Instanz und allen anderen Nicht-Produktionsumgebungen zugeordnet. Ihre [!DNL AEM Assets] Produktionsinstanz wird Ihrer [!DNL Adobe Commerce as a Cloud Service] Produktionsinstanz zugeordnet.
+>Beim Verbinden von [!DNL Adobe Commerce as a Cloud Service] mit [!DNL AEM Assets] wird Ihre [!DNL AEM Assets] Staging-Instanz Ihrer Sandbox-[!DNL Adobe Commerce as a Cloud Service]-Instanz und allen anderen Nicht-Produktionsumgebungen zugeordnet. Ihre [!DNL AEM Assets]-Produktionsinstanz wird Ihrer [!DNL Adobe Commerce as a Cloud Service]-Produktionsinstanz zugeordnet.
 
 ## IMS-Identität und Single-Sign-on-Informationen {#ims-identity-and-sso-config}
 
 Die Identitätsverwaltung und -authentifizierung von Adobe Commerce wird über Adobe Admin Console vom Adobe Identity Management System (IMS) verwaltet.
 
-Informationen zu den Konfigurationsoptionen für Identitäten, einschließlich Adobe ID, Enterprise ID und Federated ID, und Anweisungen zum Konfigurieren von Single Sign-On (SSO) für einen sicheren Zugriff auf Adobe-Apps finden Sie unter [Einrichten von Identitäten und Single Sign-On](https://helpx.adobe.com/de/enterprise/using/set-up-identity.html) in der Dokumentation *Enterprise Admin Console*.
+Informationen zu den Konfigurationsoptionen für die Identität, einschließlich Adobe ID, Enterprise ID und Federated ID, und Anweisungen zum Konfigurieren von Single Sign-On (SSO) für den sicheren Zugriff auf Adobe-Apps finden Sie unter [Einrichten von Identität und Single Sign-On](https://helpx.adobe.com/enterprise/using/set-up-identity.html) in der Dokumentation zu *Enterprise Admin Console*.
 
 ## ACS Services und Erweiterbarkeit - Versionshinweise {#accs-release}
 
@@ -97,13 +97,13 @@ Informationen zu den Konfigurationsoptionen für Identitäten, einschließlich A
 
 | Dienste | Erweiterbarkeit | Schaufenster |
 | --- | --- | --- |
-| <ul><li>[Katalog-Service](../catalog-service/release-notes.md)</li><li>[Live-Suche](../live-search/release-notes.md)</li><li>[Zahlungsdienste](../payment-services/release-notes.md)</li><li>[Produktempfehlungen](../product-recommendations/release-notes.md)</li><li>[SaaS-Datenexport](../data-export/release-notes.md)</li></ul> | <ul><li>[Admin-Benutzeroberfläche - SDK](https://developer.adobe.com/commerce/extensibility/admin-ui-sdk/release-notes/)</li><li>[API-Mesh](https://developer.adobe.com/graphql-mesh-gateway/mesh/release/)</li><li>[Ereignisse](https://developer.adobe.com/commerce/extensibility/events/release-notes/)</li><li>[Webhooks](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes/)</li></ul> | <ul><li>[Versionsinformationen](https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/)</li><li>[Changelog](https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/changelog/)</li></ul> |
+| <ul><li>[Katalog-Service](../catalog-service/release-notes.md)</li><li>[Live-Suche](../live-search/release-notes.md)</li><li>[Zahlungs-Services](../payment-services/release-notes.md)</li><li>[Produktempfehlungen](../product-recommendations/release-notes.md)</li><li>[SaaS-Datenexport](../data-export/release-notes.md)</li></ul> | <ul><li>[Admin-Benutzeroberfläche - SDK](https://developer.adobe.com/commerce/extensibility/admin-ui-sdk/release-notes/)</li><li>[API-Mesh](https://developer.adobe.com/graphql-mesh-gateway/mesh/release/)</li><li>[Ereignisse](https://developer.adobe.com/commerce/extensibility/events/release-notes/)</li><li>[Webhooks](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes/)</li></ul> | <ul><li>[Versionsinformationen](https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/)</li><li>[Änderungsprotokoll](https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/changelog/)</li></ul> |
 
 ## Versionshinweise zu Adobe Commerce Optimizer Services {#aco-release}
 
 ### Zusätzliche Versionshinweise
 
-[!DNL Adobe Commerce Optimizer] funktioniert mit den neuesten Versionen der AEM Assets-Integration, dem Commerce Optimizer-Connector und [!DNL Adobe Commerce Storefront]. Über die folgenden Links können Sie Versionshinweise für jeden Bereich anzeigen:
+[!DNL Adobe Commerce Optimizer] arbeitet mit den neuesten Versionen der AEM Assets-Integration, dem Commerce Optimizer-Connector und [!DNL Adobe Commerce Storefront]. Über die folgenden Links können Sie Versionshinweise für jeden Bereich anzeigen:
 
 | Dienste | Schaufenster |
 | --- | --- |
@@ -121,6 +121,6 @@ Informationen zu den Konfigurationsoptionen für Identitäten, einschließlich A
 >
 >Detaillierte Installationsanweisungen für Erweiterungen finden Sie in den folgenden Handbüchern:
 >
->[Installieren der Erweiterung in  [!DNL Adobe Commerce]  Cloud-Infrastruktur](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/configure-store/extensions)
+>[Erweiterung auf  [!DNL Adobe Commerce] in der Cloud-Infrastruktur installieren](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure-store/extensions)
 >
->[Installieren einer Erweiterung  [!DNL Adobe Commerce]  On-Premise](https://experienceleague.adobe.com/de/docs/commerce-operations/installation-guide/tutorials/extensions)
+>[Erweiterung auf  [!DNL Adobe Commerce] On-Premise](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/tutorials/extensions) installieren
