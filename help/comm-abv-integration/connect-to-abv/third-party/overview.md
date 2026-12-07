@@ -3,9 +3,9 @@ title: Funktionsweise der Commerce-Integration von Drittanbietern
 description: Erfahren Sie, wie sich ein Commerce-Katalog eines Drittanbieters über [!DNL Adobe Commerce Optimizer] mit [!DNL Adobe Brand Visibility] verbindet, von der Aufnahme bis zur Rücksynchronisierung.
 role: Admin, User, Developer
 recommendations: noCatalog
-source-git-commit: 512a368e915faf181ec6d40fecc43a8564d6cde3
+source-git-commit: 0eda6a850438207767f280787a4295806f946405
 workflow-type: tm+mt
-source-wordcount: '877'
+source-wordcount: '969'
 ht-degree: 1%
 ---
 # Funktionsweise der Commerce-Integration von Drittanbietern
@@ -15,6 +15,21 @@ Händler auf Plattformen wie [!DNL Salesforce B2C Commerce], [!DNL SAP Commerce]
 >[!NOTE]
 >
 >Diese Funktion ist sowohl bei [!DNL Adobe Commerce Optimizer] als auch bei Headless [!DNL Adobe Commerce Optimizer] verfügbar. In diesem Handbuch wird [!DNL Adobe Commerce Optimizer] verwendet, um auf beide zu verweisen.
+
+## Datenfluss {#data-flow}
+
+Die folgende Abbildung zeigt, wie ein Commerce-Katalog eines Drittanbieters an [!DNL Adobe Brand Visibility] über [!DNL Adobe Commerce Optimizer] gesendet wird.
+
+![Übersicht über die Integration von Drittanbietern](../../assets/abv-integration-overview.png)
+
+| Richtung | Was bewegt sich |
+| --- | --- |
+| **Externer Katalog an[!DNL Adobe Brand Visibility]** | Ihr verbundener Katalog stellt Produkt- und URL-Daten bereit, die [!DNL Adobe Brand Visibility] verwendet, um Chancen und Vorschläge zu generieren. |
+| **[!DNL Adobe Brand Visibility]zu Katalog und Storefront** | Die genehmigte Kataloganreicherung wird wie in [Unterstützte Katalogquellen](../../overview.md#supported-catalog-sources) beschrieben geschrieben. Genehmigte PDP-Anreicherung wird über Optimieren bei Edge an KI-Agenten in der Storefront bereitgestellt. |
+
+Das folgende Video zeigt die Integration zwischen Adobe Brand Visibility und Adobe Commerce Optimizer mithilfe einer Salesforce Commerce Cloud-Storefront.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509183)
 
 ## Vorteile {#benefits}
 
