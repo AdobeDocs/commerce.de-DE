@@ -29,7 +29,7 @@ Die folgende Abbildung zeigt, wie ein Commerce-Katalog eines Drittanbieters an [
 
 Das folgende Video zeigt die Integration zwischen Adobe Brand Visibility und Adobe Commerce Optimizer mithilfe einer Salesforce Commerce Cloud-Storefront.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509190?captions=ger)
 
 ## Vorteile {#benefits}
 
