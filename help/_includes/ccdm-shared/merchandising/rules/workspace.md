@@ -103,7 +103,7 @@ Bei einer **Suchunterdrückungsregel** verhindert das Deaktivieren der Regel, da
 | Status | Filtert die Liste der Regeln nach Status. Optionen: Alle, aktiv, inaktiv, geplant |
 | ![Spaltenauswahl](/help/assets/ccdm-shared/rules/btn-show-hide-columns.png) | Gibt die im Raster sichtbaren Spalten an. Optionen: Zuletzt aktualisiert, Startdatum, Enddatum, Status |
 | Suche | Sucht nach einer Regel anhand des vollständigen Namens oder einer teilweisen Übereinstimmung. |
-| ![Auswahl für weitere ](/help/assets/ccdm-shared/recommendations/btn-more.png) | Zeigt ein Menü mit weiteren Aktionen an, die auf die ausgewählte Regel angewendet werden können. Optionen: Bearbeiten, Details anzeigen, Löschen |
+| ![Auswahl für weitere &#x200B;](/help/assets/ccdm-shared/recommendations/btn-more.png) | Zeigt ein Menü mit weiteren Aktionen an, die auf die ausgewählte Regel angewendet werden können. Optionen: Bearbeiten, Details anzeigen, Löschen |
 
 ## Regeldetails
 
