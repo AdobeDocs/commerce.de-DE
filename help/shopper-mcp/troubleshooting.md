@@ -4,9 +4,9 @@ description: Beheben Sie häufige Probleme mit dem MCP-Server für Kunden, Tools
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: ce5dee21a44fa9ef4c40256b3b60f0bbbfe24743
+source-git-commit: 8327f2d45cd404f4421e66a48fa8b05d74e328d4
 workflow-type: tm+mt
-source-wordcount: '301'
+source-wordcount: '324'
 ht-degree: 0%
 ---
 
@@ -24,6 +24,7 @@ Verwenden Sie diese Prüfungen, um häufige Probleme mit Shopper-MCP-Server-Verb
 | Recommendations-Tool fehlt | Vergewissern Sie sich, dass [!DNL Product Recommendations] für den Mandanten aktiviert ist. |
 | Falsche Produkte oder Datenspeicherung | Überprüfen Sie die Umgebungs-ID sowie die Website-, Store- und Store-Ansichts-Codes. |
 | Warenkorb- oder Checkout-Aufruf schlägt fehl | Vergewissern Sie sich, dass Ihre Bereitstellung das Tool unterstützt, dass die erforderlichen Warenkorb- oder Adresswerte vorhanden sind und dass gegebenenfalls `X-Magento-Admin-Endpoint` festgelegt ist. |
+| **[!UICONTROL OAuth 2.0 Clients]** oder **[!UICONTROL Shopper MCP]** fehlen im Admin-Menü | Gewähren der **[!UICONTROL Agentic Commerce]**-Ressourcen für die Rolle des Benutzers. Benutzerdefinierte Rollen erhalten sie nicht automatisch. Siehe [Administratorberechtigungen](authentication.md#admin-permissions). |
 | Benutzerdefinierte Tools fehlen in `tools/list` | Führen Sie `php bin/onboard-custom-tools get` aus, um die Registrierung zu bestätigen, und `refresh`, nachdem Sie Tooländerungen bereitgestellt haben. Siehe [Benutzerdefinierte Tools registrieren](custom-tools/register.md). |
 
 Die vollständige Liste der Kopfzeilen finden Sie unter [Verbinden mit dem MCP-Server des Erstkäufers](connect.md#headers).
