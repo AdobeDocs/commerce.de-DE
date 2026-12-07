@@ -6,7 +6,7 @@ ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/rules/best-practice.md
+https://github.com/Adobe-Enterprise-Docs/commerce.de-DE/blob/main/help/_includes/ccdm-shared/merchandising/rules/best-practice.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -16,11 +16,11 @@ This includes related images in help/assets/ccdm-shared/.
 
 # Best Practices für Merchandising-Regeln
 
-Um die Konversion und den Umsatz zu optimieren, implementieren Sie effektive **Suchregeln**, eine starke **Standardsuchregel**, eine **Standardkategorieregel** und zielgerichtete **[Kategorieregeln](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#rule-types)**. Rankings mit Verkaufsdaten, Lagern, Werbeaktionen und [intelligentem Ranking](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking) anpassen.
+Um die Konversion und den Umsatz zu optimieren, implementieren Sie effektive **Suchregeln**, eine starke **Standardsuchregel**, eine **Standardkategorieregel** und zielgerichtete **[Kategorieregeln](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add#rule-types)**. Rankings mit Verkaufsdaten, Lagern, Werbeaktionen und [intelligentem Ranking](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking) anpassen.
 
-Verwenden Sie [Unterdrückungsregeln für Suchen](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules) nur, wenn übereinstimmende Kundenabfragen null Produkte zurückgeben müssen - nicht, wenn Produkte ein anderes Ranking benötigen.
+Verwenden Sie [Unterdrückungsregeln für Suchen](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules) nur, wenn übereinstimmende Kundenabfragen null Produkte zurückgeben müssen - nicht, wenn Produkte ein anderes Ranking benötigen.
 
-Es ist von entscheidender Bedeutung, wohl durchdachte Zahlungsausfälle herbeizuführen. Ihre [Standard-Suchregel](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-rule) bestimmt, wie Suchergebnisse anfänglich sortiert werden, wenn keine spezifischere Suchregel mehr gilt. Ihre [Standard-Kategorieregel](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule) bietet Rangfolgen und Merchandising für Kategorien ohne eine bestimmte Regel. Überprüfen Sie beide regelmäßig, damit sie mit den Anforderungen und Kampagnen der Kundschaft Schritt halten.
+Es ist von entscheidender Bedeutung, wohl durchdachte Zahlungsausfälle herbeizuführen. Ihre [Standard-Suchregel](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/overview#default-rule) bestimmt, wie Suchergebnisse anfänglich sortiert werden, wenn keine spezifischere Suchregel mehr gilt. Ihre [Standard-Kategorieregel](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule) bietet Rangfolgen und Merchandising für Kategorien ohne eine bestimmte Regel. Überprüfen Sie beide regelmäßig, damit sie mit den Anforderungen und Kampagnen der Kundschaft Schritt halten.
 
 ## Tipps zum Optimieren von Suchregeln
 
@@ -30,21 +30,21 @@ Es ist von entscheidender Bedeutung, wohl durchdachte Zahlungsausfälle herbeizu
 - Produkte mit höheren Gewinnspannen leicht priorisieren, ohne die Relevanz zu beeinträchtigen.
 - Heben Sie Produkte hervor, die zum Verkauf stehen oder Teil von Sonderaktionen sind.
 - Legen Sie Suchregeln während der Promotion oder des Verkaufszeitraums automatisch fest, indem Sie den Datumsbereich während des Promotion-Zeitraums verwenden.
-- Passen Sie Suchergebnisse mithilfe von [intelligentem Ranking](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking), z. B. „Für Sie empfohlen“, „Am häufigsten angezeigt“ usw., auf das individuelle Kundenverhalten an.
-- Wenn eine andere intelligente Strategie als **Keine** ausgewählt ist, optimieren Sie **[Intelligente Rangverstärkung](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)** pro Regel und validieren Sie in **Testen Sie Ihre Regel**, bevor Sie sie veröffentlichen.
+- Passen Sie Suchergebnisse mithilfe von [intelligentem Ranking](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking), z. B. „Für Sie empfohlen“, „Am häufigsten angezeigt“ usw., auf das individuelle Kundenverhalten an.
+- Wenn eine andere intelligente Strategie als **Keine** ausgewählt ist, optimieren Sie **[Intelligente Rangverstärkung](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)** pro Regel und validieren Sie in **Testen Sie Ihre Regel**, bevor Sie sie veröffentlichen.
 - Verwenden Sie immer das Bedienfeld „Regel testen“, um eine Vorschau anzuzeigen, wie sich Ihre intelligente Rangfolgestrategie auf die tatsächlichen Suchergebnisse für verschiedene Abfragen auswirkt.
 
 ## Tipps für Kategorieregeln
 
 - Beginnen Sie mit einer **Standard-Kategorieregel** für die freigegebene Strategie und erstellen Sie dann kategoriespezifische Regeln nur dann, wenn eine Kategorie anderes Merchandising benötigt. Die spezifische Regel ersetzt den Standard für diese Kategorie und fügt ihn nicht hinzu.
-- Verwenden Sie [Kategorieregeln](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#rule-types) für **Kategorieseiten** mit hohem Traffic oder hoher Marge, bei denen die kuratierte Reihenfolge genauso wichtig ist wie die Suche, z. B. saisonale Sammlungen oder vorgestellte Abteilungen.
-- Intelligente Rangfolge **1&rbrace; (z. B. Trend, am häufigsten angezeigt) an der Art und Weise ausrichten, wie Käufer diese Kategorie durchsuchen. Kategorieseiten verwenden nicht den Suchabfragetext, wie Suchregeln das tun.** Siehe [Intelligente Rangfolge](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking). Verwenden Sie für andere intelligente Methoden als **Keine** den **[Intelligenten Ranking-Boost](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)** und die Kategorievorschau, um die Verhaltensstärke für diese Kategorieregel anzupassen.
-- Wenden Sie **Pin**, **Boost** und **Bury** konsistent mit Ihrem Kampagnenplan an. Denken Sie daran, dass manuelle Positionen in der Regel nur dann gelten, wenn der Einkäufer die **Standardsortierung** für den Eintrag verwendet. Siehe [Manuelle Rangfolge](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#manual-ranking).
+- Verwenden Sie [Kategorieregeln](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add#rule-types) für **Kategorieseiten** mit hohem Traffic oder hoher Marge, bei denen die kuratierte Reihenfolge genauso wichtig ist wie die Suche, z. B. saisonale Sammlungen oder vorgestellte Abteilungen.
+- Intelligente Rangfolge **1&rbrace; (z. B. Trend, am häufigsten angezeigt) an der Art und Weise ausrichten, wie Käufer diese Kategorie durchsuchen. Kategorieseiten verwenden nicht den Suchabfragetext, wie Suchregeln das tun.** Siehe [Intelligente Rangfolge](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking). Verwenden Sie für andere intelligente Methoden als **Keine** den **[Intelligenten Ranking-Boost](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)** und die Kategorievorschau, um die Verhaltensstärke für diese Kategorieregel anzupassen.
+- Wenden Sie **Pin**, **Boost** und **Bury** konsistent mit Ihrem Kampagnenplan an. Denken Sie daran, dass manuelle Positionen in der Regel nur dann gelten, wenn der Einkäufer die **Standardsortierung** für den Eintrag verwendet. Siehe [Manuelle Rangfolge](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add#manual-ranking).
 - Vorschau im Regelfluss **Kategorie** im Editor und Validierung in der Storefront nach der Veröffentlichung, dieselbe Disziplin, die Sie für das Bedienfeld „Regel testen“ bei der Suche verwenden.
 
 ## Best Practices für Standardkategorienregeln {#default-category-rule-best-practices}
 
-- Verwenden Sie die **[Standard-Kategorieregel](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)** für allgemeine Merchandising-Ziele, z. B. das Verstärken beworbener Produkte über Kategorien hinweg, anstatt dieselbe Regel für jede Kategorie zu erstellen.
+- Verwenden Sie die **[Standard-Kategorieregel](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)** für allgemeine Merchandising-Ziele, z. B. das Verstärken beworbener Produkte über Kategorien hinweg, anstatt dieselbe Regel für jede Kategorie zu erstellen.
 - Wählen Sie eine Rangfolgestrategie aus, die über verschiedene Kategoriesortimente hinweg sinnvoll ist. Verwenden Sie beispielsweise **Am häufigsten angezeigte** als Grundlinie und dann eine kategoriespezifische Regel für eine saisonale Sammlung, für die eine kuratierte Reihenfolge erforderlich ist.
 - Schließen Sie alle erforderlichen Aktionen in jeder kategoriespezifischen Regel ein. Standardaktionen werden nicht vererbt: Wenn die Standardeinstellung ein beworbenes Produkt steigert, eine Kategorie jedoch ihre eigene Regel hat, wird diese Verbesserung dort nicht angewendet, es sei denn, Sie konfigurieren sie auch in der kategoriespezifischen Regel.
 - Verwenden Sie keine Root-Kategorieauswahl als Sammelpunkt. Die standardmäßige Kategorieregel erfordert keine Kategorieauswahl und ist nicht vom Export von Adobe Commerce-Stammkategorien abhängig.
@@ -53,7 +53,7 @@ Es ist von entscheidender Bedeutung, wohl durchdachte Zahlungsausfälle herbeizu
 
 ## Best Practices und Anwendungsfälle für die Suchunterdrückung {#search-suppression-best-practices}
 
-Eine Suchunterdrückungsregel blockiert Ergebnisse für Abfragen, die ihren Bedingungen entsprechen, sodass die Storefront eine Suchergebnisseite mit null Produkten anzeigt. Der Regeleditor stellt keine Vorschau für Unterdrückungsregeln bereit. Verwenden Sie die engste Bedingung, die die Einschränkung erfüllt, und befolgen Sie dann [die Regeln zur Suchunterdrückung erstellen und verwalten](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules). Nachdem die Regel aktiviert wurde, überprüfen Sie übereinstimmende und nicht übereinstimmende Suchen in der Storefront. Überprüfen Sie die tatsächliche ergebnislose Präsentation der Storefront.
+Eine Suchunterdrückungsregel blockiert Ergebnisse für Abfragen, die ihren Bedingungen entsprechen, sodass die Storefront eine Suchergebnisseite mit null Produkten anzeigt. Der Regeleditor stellt keine Vorschau für Unterdrückungsregeln bereit. Verwenden Sie die engste Bedingung, die die Einschränkung erfüllt, und befolgen Sie dann [die Regeln zur Suchunterdrückung erstellen und verwalten](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules). Nachdem die Regel aktiviert wurde, überprüfen Sie übereinstimmende und nicht übereinstimmende Suchen in der Storefront. Überprüfen Sie die tatsächliche ergebnislose Präsentation der Storefront.
 
 | Anwendungsfall | Empfohlene Konfiguration | Was zu überprüfen ist |
 | --- | --- | --- |

@@ -100,7 +100,7 @@ Eine Unterdrückungsregel für die Suche blockiert die Ergebnisse für Abfragen,
 
 1. Die Schritte [Zeitplan und Veröffentlichung abschließen](#schedule-publish-search-suppression).
 
-Informationen zu Umfang und Interaktionen mit anderen Regeln finden Sie unter [Unterdrückungsregeln für Suchen](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules).
+Informationen zu Umfang und Interaktionen mit anderen Regeln finden Sie unter [Unterdrückungsregeln für Suchen](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules).
 
 >[!TAB Kategorieregel]
 
@@ -199,7 +199,7 @@ Der Umfang der Katalogansicht kann nach der Erstellung nicht mehr geändert werd
 1. Select **Regel deaktivieren**, um die Sucheinschränkung zu stoppen, oder **Regel aktivieren**, um sie entsprechend den konfigurierten Daten anzuwenden.
 1. Bestätigen Sie den Status der Regel im Arbeitsbereich.
 
-Durch Deaktivieren einer Regel wird ihre Konfiguration beibehalten. Um die Bedingungen oder den Zeitplan zu ändern, bearbeiten und veröffentlichen Sie die Regel. Detaillierte Informationen finden Sie unter [Merchandising-Regeln - Workspace](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/workspace).
+Durch Deaktivieren einer Regel wird ihre Konfiguration beibehalten. Um die Bedingungen oder den Zeitplan zu ändern, bearbeiten und veröffentlichen Sie die Regel. Detaillierte Informationen finden Sie unter [Merchandising-Regeln - Workspace](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/workspace).
 
 ### Intelligente Rangfolge {#intelligent-ranking}
 
@@ -298,7 +298,7 @@ Informationen zur Verbesserung der Auffindbarkeit von Produkten mithilfe von Reg
 
 Informationen zum Festlegen der Suchgewichtung:
 
-- Informationen zu allen Adobe Commerce-Bereitstellungen finden Sie unter [Suchergebnisse](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/catalog/search/search-results) im _Handbuch zur Katalogverwaltung_.
+- Informationen zu allen Adobe Commerce-Bereitstellungen finden Sie unter [Suchergebnisse](https://experienceleague.adobe.com/de/docs/commerce-admin/catalog/catalog/search/search-results) im _Handbuch zur Katalogverwaltung_.
 - Informationen zu eigenständigen Adobe Commerce Optimizer-Bereitstellungen finden Sie in der [Metadaten-REST-API](https://developer.adobe.com/commerce/services/reference/rest/#operation/createProductMetadata) im _Merchandising Services-Entwicklerhandbuch_.
 
 ### Manuelle Rangfolge {#manual-ranking}
@@ -336,7 +336,7 @@ Wenn **[!UICONTROL Hide a product]** in der **Standardsuchregel** konfiguriert i
 
 >[!AVAILABILITY]
 >
->Diese Funktion befindet sich in der [Betaversion](https://experienceleague.adobe.com/en/docs/commerce-operations/release/beta#attribute-ranking-public-beta).
+>Diese Funktion befindet sich in der [Betaversion](https://experienceleague.adobe.com/de/docs/commerce-operations/release/beta#attribute-ranking-public-beta).
 
 **Das Attribut-Ranking** wendet automatisch eine **[!UICONTROL Boost]**-, **[!UICONTROL Bury]**- oder **[!UICONTROL Hide]**-Aktion auf jedes Produkt an, das einer oder mehreren Attributbedingungen entspricht, ohne dass Sie einzelne SKUs auswählen müssen. Die Attributreihenfolge wird im Regeleditor neben [Intelligente Rangfolge](#intelligent-ranking) und [Manuelle Rangfolge](#manual-ranking) angezeigt und ist für die **Regel für alle Produkte**, **Suchregeln** und **Kategorieregeln** verfügbar. Verwenden Sie diese Option, um das Merchandising auf große Kataloge zu skalieren, z. B. um jedes Produkt einer bestimmten Marke zu steigern oder jedes Produkt in einer nicht mehr unterstützten Farbe zu vergraben.
 
@@ -393,7 +393,7 @@ Befolgen Sie für die Standardkategorieregel die Anweisungen [Erstellen und Verw
 
 ## Regeln bearbeiten, anzeigen und löschen {#edit-view-and-delete-rules}
 
-Gehen Sie wie folgt vor, um die Eigenschaften vorhandener Regeln zu aktualisieren. Sie können die Katalogansicht (den Umfang) einer Regel nicht ändern, nachdem sie erstellt wurde. Der Umfang wird beim Erstellen der Regel festgelegt. Siehe [Select-Katalogansicht](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/workspace#select-catalog-view).
+Gehen Sie wie folgt vor, um die Eigenschaften vorhandener Regeln zu aktualisieren. Sie können die Katalogansicht (den Umfang) einer Regel nicht ändern, nachdem sie erstellt wurde. Der Umfang wird beim Erstellen der Regel festgelegt. Siehe [Select-Katalogansicht](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/workspace#select-catalog-view).
 
 ### Regel bearbeiten
 

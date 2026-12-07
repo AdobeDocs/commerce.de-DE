@@ -6,7 +6,7 @@ ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/rules/workspace.md
+https://github.com/Adobe-Enterprise-Docs/commerce.de-DE/blob/main/help/_includes/ccdm-shared/merchandising/rules/workspace.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -16,7 +16,7 @@ This includes related images in help/assets/ccdm-shared/.
 
 # Merchandising-Regeln - Workspace
 
-Der Arbeitsbereich *Merchandising-Regeln* listet die aktuelle Auswahl von Regeln und deren Status auf und bietet Zugriff auf Tools, die Sie zum Erstellen und Verwalten von Regeln benötigen. Sie können Regeln auf alle [Katalogansichten](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/catalog-view) (global) oder auf eine einzelne Katalogansicht beschränken. Unter [Select-Katalogansicht](#select-catalog-view) finden Sie Informationen zum Filtern nach Katalogansicht und zum Erstellen von Regeln pro Katalogansicht. Im Arbeitsbereich haben Sie folgende Möglichkeiten:
+Der Arbeitsbereich *Merchandising-Regeln* listet die aktuelle Auswahl von Regeln und deren Status auf und bietet Zugriff auf Tools, die Sie zum Erstellen und Verwalten von Regeln benötigen. Sie können Regeln auf alle [Katalogansichten](https://experienceleague.adobe.com/de/docs/commerce/optimizer/setup/catalog-view) (global) oder auf eine einzelne Katalogansicht beschränken. Unter [Select-Katalogansicht](#select-catalog-view) finden Sie Informationen zum Filtern nach Katalogansicht und zum Erstellen von Regeln pro Katalogansicht. Im Arbeitsbereich haben Sie folgende Möglichkeiten:
 
 - Nach Regeln suchen
 - Regeldetails anzeigen
@@ -24,7 +24,7 @@ Der Arbeitsbereich *Merchandising-Regeln* listet die aktuelle Auswahl von Regeln
 - Regeln löschen
 - Zugriff auf den Regeleditor
 
-Der Arbeitsbereich enthält auch **[Unterdrückungsregeln für Suchen](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)**. Verwenden Sie dieselben Regelverwaltungssteuerelemente zum Bearbeiten, Planen, Aktivieren oder Deaktivieren dieser Regeln. Informationen zum Konfigurieren von Abfragebedingungen und Veröffentlichungsänderungen finden Sie unter [Erstellen und Verwalten von Unterdrückungsregeln für Suchen](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules). Für Unterdrückungsregeln für Suchen wird keine Vorschau angezeigt.
+Der Arbeitsbereich enthält auch **[Unterdrückungsregeln für Suchen](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)**. Verwenden Sie dieselben Regelverwaltungssteuerelemente zum Bearbeiten, Planen, Aktivieren oder Deaktivieren dieser Regeln. Informationen zum Konfigurieren von Abfragebedingungen und Veröffentlichungsänderungen finden Sie unter [Erstellen und Verwalten von Unterdrückungsregeln für Suchen](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules). Für Unterdrückungsregeln für Suchen wird keine Vorschau angezeigt.
 
 ![Merchandising-Regeln - Workspace](/help/assets/ccdm-shared/rules/rules-workspace.png)
 
@@ -34,11 +34,11 @@ Die **Standard-Kategorieregel** ist ein separater Regeltyp neben der **Kategorie
 
 Suchen Sie im Arbeitsbereich nach **Standardkategorie** in der Spalte **Bedingungen**, um die Standardkategorieregel zu identifizieren. Kategoriespezifische Regeln zeigen **Kategorie** an, während die Standardsuchregel **Standard** anzeigt.
 
-1. Um die Regel zu erstellen, klicken Sie auf **[!UICONTROL Create rule]** und wählen Sie **Standard-Kategorieregel** unter **[!UICONTROL Rule type & conditions]** aus. [Kategorieregel erstellen und verwalten](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#default-category-rule).
+1. Um die Regel zu erstellen, klicken Sie auf **[!UICONTROL Create rule]** und wählen Sie **Standard-Kategorieregel** unter **[!UICONTROL Rule type & conditions]** aus. [Kategorieregel erstellen und verwalten](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/add#default-category-rule).
 1. Um den vorhandenen Standard zu aktualisieren, suchen Sie die Zeile mit der Kennzeichnung **Standardkategorie** und wählen Sie **Mehr** (…) > **Bearbeiten**. Überprüfen Sie Ranking, Merchandising-Aktionen und Details und klicken Sie dann auf **Speichern und veröffentlichen**.
 1. Überprüfen Sie nach der Veröffentlichung Kategorieseiten ohne eine bestimmte Regel, um das Standardverhalten zu überprüfen. Überprüfen Sie außerdem eine Kategorie mit einer eigenen Regel, um sicherzustellen, dass ihr vorhandenes Merchandising unverändert bleibt.
 
-Eine kategoriespezifische Regel hat Vorrang vor der standardmäßigen Kategorieregel. Für jede Kategorie gilt nur eine Regel. Die Regeln werden nicht gestapelt. Informationen zum Fallback-Verhalten finden Sie unter [Standard-Kategorieregel](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule).
+Eine kategoriespezifische Regel hat Vorrang vor der standardmäßigen Kategorieregel. Für jede Kategorie gilt nur eine Regel. Die Regeln werden nicht gestapelt. Informationen zum Fallback-Verhalten finden Sie unter [Standard-Kategorieregel](https://experienceleague.adobe.com/de/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule).
 
 ## Spalten ein-/ausblenden
 
@@ -99,7 +99,7 @@ Bei einer **Suchunterdrückungsregel** verhindert das Deaktivieren der Regel, da
 | Kontrolle | Beschreibung |
 |--- |--- |
 | Regel hinzufügen | Öffnet den [Regeleditor](add.md). |
-| Katalogansicht | Filtert die Tabelle nach Regeln, die für die ausgewählte Katalogansicht gelten. Legt auch den Umfang beim [Erstellen einer Regel](add.md) fest. Optionen: *Alle Ansichten* oder eine bestimmte [Katalogansicht](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/catalog-view). Siehe [Select-Katalogansicht](#select-catalog-view). |
+| Katalogansicht | Filtert die Tabelle nach Regeln, die für die ausgewählte Katalogansicht gelten. Legt auch den Umfang beim [Erstellen einer Regel](add.md) fest. Optionen: *Alle Ansichten* oder eine bestimmte [Katalogansicht](https://experienceleague.adobe.com/de/docs/commerce/optimizer/setup/catalog-view). Siehe [Select-Katalogansicht](#select-catalog-view). |
 | Status | Filtert die Liste der Regeln nach Status. Optionen: Alle, aktiv, inaktiv, geplant |
 | ![Spaltenauswahl](/help/assets/ccdm-shared/rules/btn-show-hide-columns.png) | Gibt die im Raster sichtbaren Spalten an. Optionen: Zuletzt aktualisiert, Startdatum, Enddatum, Status |
 | Suche | Sucht nach einer Regel anhand des vollständigen Namens oder einer teilweisen Übereinstimmung. |
@@ -122,7 +122,7 @@ Bei einer **Suchunterdrückungsregel** verhindert das Deaktivieren der Regel, da
 Der **[!UICONTROL Catalog view]**-Selektor auf der Seite „Merchandising-Regeln“ hat zwei Aufgaben:
 
 1. **Filtert die Tabelle** - Zeigt nur Regeln (und deren Details) an, die für die ausgewählte Katalogansicht gelten.
-1. **Legt den Umfang für neue Regeln fest** - Wenn Sie [eine Regel erstellen](add.md), wird die ausgewählte Katalogansicht als Umfang der Regel verwendet. Die Optionen sind *Alle Ansichten* oder eine bestimmte [Katalogansicht](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/catalog-view).
+1. **Legt den Umfang für neue Regeln fest** - Wenn Sie [eine Regel erstellen](add.md), wird die ausgewählte Katalogansicht als Umfang der Regel verwendet. Die Optionen sind *Alle Ansichten* oder eine bestimmte [Katalogansicht](https://experienceleague.adobe.com/de/docs/commerce/optimizer/setup/catalog-view).
 
    - **Alle Ansichten** - Die Regel gilt für alle Katalogansichten. Das Such- und Ranking-Verhalten ist in jeder Storefront, die den Katalog verwendet, identisch.
    - **Katalogansicht** - Die Regel gilt nur für die ausgewählte Katalogansicht (z. B. eine Storefront, Region, Händler oder Marke). Verwenden Sie dies, wenn verschiedene Katalogansichten eine andere Merchandising-Logik benötigen.
@@ -137,7 +137,7 @@ Erstellen Sie Regeln pro Katalogansicht, wenn verschiedene Storefronts, Regionen
 - **Multi-Region** - Separate Katalogansichten für die EU, die USA oder andere Regionen mit regionsspezifischen Merchandising-Regeln.
 - **Mehrmarken** - Jede Marke verfügt über eine eigene Katalogansicht. Sie benötigen markenspezifische Regeln (z. B. eine unterschiedliche Standard-Rangfolge oder beworbene Produkte pro Marke).
 
-Verhaltensdaten, die den [intelligenten Rang](add.md#intelligent-ranking) unterstützen (z. B. am häufigsten angezeigt, am häufigsten gekauft, Trends), werden standardmäßig pro Katalogansicht berechnet. Regeln, die ein intelligentes Ranking verwenden, spiegeln daher das Käuferverhalten dieser Katalogansicht wider. Wenn Ihr Konto über eine große Anzahl von Katalogansichten verfügt, kann das System Verhaltensdaten global aggregieren, um die Leistung aufrechtzuerhalten. In diesem Fall kann das Ranking stärker durch Katalogansichten mit hohem Traffic beeinflusst werden, und die Relevanz für Ansichten mit niedrigerem Traffic kann reduziert werden. Siehe [Beschränkungen und Grenzen](https://experienceleague.adobe.com/en/docs/commerce/optimizer/boundaries-limits) für aktuelle Beschränkungen.
+Verhaltensdaten, die den [intelligenten Rang](add.md#intelligent-ranking) unterstützen (z. B. am häufigsten angezeigt, am häufigsten gekauft, Trends), werden standardmäßig pro Katalogansicht berechnet. Regeln, die ein intelligentes Ranking verwenden, spiegeln daher das Käuferverhalten dieser Katalogansicht wider. Wenn Ihr Konto über eine große Anzahl von Katalogansichten verfügt, kann das System Verhaltensdaten global aggregieren, um die Leistung aufrechtzuerhalten. In diesem Fall kann das Ranking stärker durch Katalogansichten mit hohem Traffic beeinflusst werden, und die Relevanz für Ansichten mit niedrigerem Traffic kann reduziert werden. Siehe [Beschränkungen und Grenzen](https://experienceleague.adobe.com/de/docs/commerce/optimizer/boundaries-limits) für aktuelle Beschränkungen.
 
 ### Einrichten einer Regel pro Katalogansicht
 
