@@ -9,6 +9,12 @@ badgePaas: label="Nur PaaS" type="Informative" url="https://experienceleague.ado
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -28,24 +34,24 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
 source-wordcount: '734'
 ht-degree: 0%
 ---
 # Befehlszeilenkonfiguration
 
-Nach der Installation von [!DNL Payment Services] können Sie diese einfach über [die Startseite](payments-home.md) oder die Befehlszeilenschnittstelle (CLI) konfigurieren.
+Nach der Installation von [!DNL Payment Services] können Sie es einfach über [&#x200B; auf der Startseite](payments-home.md) oder über die Befehlszeilenschnittstelle (Command Line Interface, CLI) konfigurieren.
 
 ## Konfigurieren des Datenexports
 
-[!DNL Payment Services] kombiniert aus [!DNL Magento Open Source] und [!DNL Adobe Commerce] exportierte Auftragsdaten mit aggregierten Zahlungsdaten von Zahlungsdienstleistern, um nützliche Berichte zu erstellen. Die [!DNL Payment Services]-Erweiterung verwendet Indexer, um alle erforderlichen Daten für die Berichte effizient zu erfassen.
+[!DNL Payment Services] kombiniert aus [!DNL Magento Open Source] und [!DNL Adobe Commerce] exportierte Bestelldaten mit aggregierten Zahlungsdaten von Zahlungsdienstleistern, um nützliche Berichte zu erstellen. Die Erweiterung [!DNL Payment Services] verwendet Indexer, um alle erforderlichen Daten für die Berichte effizient zu erfassen.
 
-Informationen zu den in [!DNL Payment Services] Berichten verwendeten Daten finden Sie unter [Bericht zum Zahlungsstatus von Bestellungen](order-payment-status.md#data-used-in-the-report).
+Weitere Informationen zu den im Reporting zu [!DNL Payment Services] verwendeten Daten finden Sie unter Bericht zum Zahlungsstatus der Bestellung[2&rbrace;.](order-payment-status.md#data-used-in-the-report)
 
-### Konfigurieren von Cron auf [!DNL Magento Open Source]
+### Cron für [!DNL Magento Open Source] konfigurieren
 
-Wenn Sie einen `BY SCHEDULE` Indexmodus für [!DNL Magento Open Source] verwenden möchten, müssen Sie Cron konfigurieren. Siehe [Konfigurieren und Ausführen von cron](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs).
+Wenn Sie einen `BY SCHEDULE`-Indexmodus für [!DNL Magento Open Source] verwenden möchten, müssen Sie Cron konfigurieren. Siehe [Konfigurieren und Ausführen von cron](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs).
 
 ### Festlegen von Indexern
 
@@ -69,13 +75,13 @@ bin/magento indexer:set-mode schedule sales_order_data_exporter sales_order_stat
 >
 >Wenn Sie in Ihrem Befehl keine Indexer angeben, werden alle Indexer auf denselben Wert aktualisiert. Wenn Sie einen bestimmten Indexer ändern möchten, müssen Sie ihn in Ihrem Befehl auflisten.
 
-Weitere Informationen zum manuellen Ändern des Modus eines Indexers finden Sie unter [Konfigurieren von Indexern](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/manage-indexers#configure-indexers){target="_blank"} in der Entwicklerdokumentation. Informationen zum Ändern im Admin-Bereich finden Sie unter [Indexverwaltung](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/tools/index-management#change-the-index-mode){target="_blank"} im Benutzerhandbuch zu Core.
+Weitere Informationen zum manuellen Ändern des Modus eines Indexers finden Sie unter [Konfigurieren von Indexern](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/manage-indexers#configure-indexers){target="_blank"} in der Entwicklerdokumentation. Informationen zum Ändern im Admin-Bereich finden Sie unter [Indexverwaltung](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/tools/index-management#change-the-index-mode){target="_blank"} im Core-Benutzerhandbuch.
 
 ### Daten manuell neu indizieren
 
-Sie können Daten manuell neu indizieren, anstatt darauf zu warten, dass sie automatisch auftreten. Weitere Informationen finden [&#x200B; unter &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/manage-indexers#reindex){target="_blank"} in [Verwalten &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/manage-indexers){target="_blank"} Indexer“.
+Sie können Daten manuell neu indizieren, anstatt darauf zu warten, dass sie automatisch auftreten. Weitere Informationen finden Sie unter [Neuindizieren](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/manage-indexers#reindex){target="_blank"} in [Verwalten der Indexer](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/manage-indexers){target="_blank"}.
 
-Wenn `BY SCHEDULE` Modus festgelegt ist, verfolgt das System geänderte Entitäten und der Cron-Auftrag aktualisiert den Index für sie basierend auf einem festgelegten Zeitplan. Unter [Ausführen von cron über die Befehlszeile](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#config-cli-cron-group-run) in [Konfigurieren und Ausführen von cron](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs)) erfahren Sie, wie Sie die Trigger-Indizierung mithilfe von Cron-Aufträgen manuell durchführen.
+Wenn der Modus `BY SCHEDULE` festgelegt ist, verfolgt das System geänderte Entitäten und der Cron-Auftrag aktualisiert den Index für sie auf der Grundlage eines festgelegten Zeitplans. Unter [Ausführen von Cron über die Befehlszeile](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#config-cli-cron-group-run) in [Konfigurieren und Ausführen von Cron](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs)) erfahren Sie, wie Sie die Indizierung mithilfe von Cron-Aufträgen manuell Trigger durchführen.
 
 ### Senden von neu indizierten Daten an den Zahlungsdienst
 
@@ -92,7 +98,7 @@ Verwenden Sie die folgenden Befehlsoptionen:
 | `bin/magento saas:resync --feed [feedName]` | Führt eine Neuindizierung des angegebenen Feeds durch und sendet sie an den entsprechenden Service |
 | `bin/magento saas:resync --no-reindex` | Überspringt die Indizierung und sendet nicht synchronisierte Daten aus den Indizes |
 
-Mit dem `--feed` können Sie angeben, welchen Feed Sie senden möchten:
+Mit dem Parameter `--feed` können Sie angeben, welchen Feed Sie senden möchten:
 
 | Futter | Beschreibung |
 |  ---  |  ---  |
@@ -103,25 +109,25 @@ Mit dem `--feed` können Sie angeben, welchen Feed Sie senden möchten:
 | `paymentServicesStoresProduction` | Stores im Produktionsmodus |
 | `paymentServicesStoresSandbox` | Speichert im Sandbox-Modus |
 
-Alle für die Berichte erforderlichen Daten werden automatisch an [!DNL Payment Services] gesendet, wenn cron konfiguriert und installiert ist. Sie können den Prozess des Sendens von Cron-Daten an [!DNL Payment Services] auch manuell mit einem Trigger versehen.
+Alle für die Berichte erforderlichen Daten werden automatisch an [!DNL Payment Services] gesendet, wenn Cron konfiguriert und installiert ist. Sie können den Prozess des Sendens von Cron-Daten an [!DNL Payment Services] auch manuell als Trigger ausführen.
 
 ```bash
 bin/magento cron:run --group payment_services_data_export
 ```
 
-Weitere Informationen zur Neuindizierung und Indizierung finden Sie unter [Verwalten der &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/manage-indexers)&quot; in der Entwicklerdokumentation.
+Weitere Informationen zur Neuindizierung und zu Indexern finden Sie unter [Verwalten der Indexer](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/manage-indexers) in der Entwicklerdokumentation.
 
 ## Konfigurieren des Umfangs über CLI
 
-[!DNL Payment Services] können Händler ([&#x200B; PayPal-Konten) &#x200B;](configure-admin.md#use-multiple-paypal-accounts). Jetzt können Sie die Bereiche für diese Konten über die CLI ändern.
+Mit [!DNL Payment Services] können Händler [mehrere PayPal-Konten](configure-admin.md#use-multiple-paypal-accounts) verwenden. Jetzt können Sie die Bereiche für diese Konten über die CLI ändern.
 
-Um den Bereich auf die `website` zu setzen, führen Sie Folgendes aus:
+Um den Bereich auf die Ebene `website` festzulegen, führen Sie Folgendes aus:
 
 ```bash
 bin/magento config:set payment/payment_services/mba_scoping_level website
 ```
 
-Um den Bereich auf die `store` zu setzen, verwenden Sie:
+Um den Bereich auf die Ebene `store` festzulegen, verwenden Sie:
 
 ```bash
 bin/magento config:set payment/payment_services/mba_scoping_level store
@@ -129,7 +135,7 @@ bin/magento config:set payment/payment_services/mba_scoping_level store
 
 >[!TIP]
 >
-> Wenn Sie den Umfang auf die Store-Ebene ändern möchten, wenden Sie sich an Ihren [!DNL Payment Services].
+> Wenn Sie den Umfang auf Store-Ebene ändern möchten, wenden Sie sich an Ihren [!DNL Payment Services]-Vertriebsmitarbeiter.
 
 Leeren Sie den Cache nach der Änderung des Umfangs, um die Änderungen anzuzeigen:
 
@@ -139,11 +145,11 @@ bin/magento cache:clean:payment_services_merchant_scopes
 
 ## Konfigurieren der L2/L3-Verarbeitung
 
-[!DNL Payment Services] können Daten der Ebenen 2 und 3 aus Kartenzahlungstransaktionen verarbeiten, um zusätzliche Informationen für Händler bereitzustellen.
+[!DNL Payment Services] kann Daten der Ebenen 2 und 3 aus Kartenzahlungstransaktionen verarbeiten, um zusätzliche Informationen für Händler bereitzustellen.
 
 >[!WARNING]
 >
-> Die Integration mit Level 2 und Level 3 Verarbeitung mit PayPal ist nur für US Händler verfügbar. Weitere Informationen finden [&#x200B; in der &#x200B;](https://developer.paypal.com/docs/checkout/advanced/processing/){target=_blank}-Dokumentation für PayPal-Entwickler unter „Zahlungsabwicklung“.
+> Die Integration mit Level 2 und Level 3 Verarbeitung mit PayPal ist nur für US Händler verfügbar. Weitere Informationen finden Sie in der Dokumentation zu PayPal Developer unter [Zahlungsverarbeitung](https://developer.paypal.com/expanded/level2-level3-processing){target=_blank}.
 
 Wenn Sie L2/L3-Verarbeitungsdaten für [!DNL Payment Services] verwenden möchten oder Fragen haben, wenden Sie sich bitte an Ihren [!DNL Payment Services] Account Manager.
 

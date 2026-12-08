@@ -1,11 +1,17 @@
 ---
 title: Testen und Validieren
-description: Tests und Validierungen tragen dazu bei, dass [!DNL Payment Services] Funktionen erwartungsgemäß funktionieren und Ihren Kunden die besten Zahlungsoptionen bieten
+description: Tests und Validierung helfen sicherzustellen, dass [!DNL Payment Services] erwartungsgemäß funktioniert und die besten Zahlungsoptionen für Ihre Kunden bereitstellt
 exl-id: 95b4615e-73b0-41e8-83e2-e65a0b22f10f
 feature: Payments, Checkout, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,37 +28,41 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b3ce7cadce74310cef2b7253b965eccb4a17107d
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '806'
+source-wordcount: '801'
 ht-degree: 0%
 ---
 # Testen und Validieren
 
-Bevor Sie Ihren Käufern [!DNL Payment Services] für [!DNL Adobe Commerce] und [!DNL Magento Open Source] zur Verfügung stellen, empfiehlt es sich, diese in Ihrer Sandbox-Umgebung _und)_ Produktion zu testen. Tests und Validierung helfen sicherzustellen, dass [!DNL Payment Services] Funktionen erwartungsgemäß funktionieren und die besten Zahlungsoptionen für Ihr Geschäft und Ihre Kunden bieten.
+Bevor Sie [!DNL Payment Services] für [!DNL Adobe Commerce] und [!DNL Magento Open Source] Ihren Käufern bereitstellen, sollten Sie es in Ihrer Sandbox-Umgebung _und_ in der Produktion testen. Tests und Validierung helfen sicherzustellen, dass [!DNL Payment Services] erwartungsgemäß funktioniert und die besten Zahlungsoptionen für Ihren Store und Ihre Kunden bereitstellt.
 
 ## Testen in Sandbox-Umgebung
 
 Das Testen von [!DNL Payment Services] in einer Sandbox-Umgebung ist ein wichtiger Validierungsschritt, auch wenn es sich um eine simulierte Umgebung handelt, die nur mit der PayPal-Sandbox und nicht mit echten Banken und Händlern verbunden ist.
 
-1. Schließen Sie einen erfolgreichen Checkout aus Ihrem Geschäft ab, entweder mit [Kreditkartenfeldern](payments-options.md#credit-card-fields) oder einer der [PayPal-Zahlungsschaltflächen](payments-options.md#paypal-payment-buttons). Weitere Informationen [&#x200B; Verwendung gefälschter Kreditkarten zum Testen finden &#x200B;](#testing-credentials) unter „Testen von Anmeldeinformationen“.
-1. Erfassen Sie (wenn Ihre Zahlungsaktion [auf `Authorize and Capture`](production.md#set-payment-services-as-payment-method) eingestellt), [Rückerstattung](refunds.md) oder [Annullierung](voids.md) die gerade abgeschlossene Bestellung. Sie können auch einfach [Rechnung erstellen](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"} für eine Bestellung, wenn Ihre Zahlungsaktion auf `Authorize` statt auf `Authorize and Capture` gesetzt ist.
-1. Zeigen Sie die Transaktion und andere Informationen innerhalb von 24-48 Stunden im [Auszahlungsbericht](payouts.md) an.
-1. Weitere Informationen zur Bestellung finden Sie im [Bericht zum Status der &#x200B;](order-payment-status.md).
+1. Schließen Sie mit [Kreditkartenfeldern](payments-options.md#credit-card-fields) oder einer der [PayPal-Zahlungsschaltflächen](payments-options.md#paypal-payment-buttons) eine erfolgreiche Kasse in Ihrem Geschäft ab. Weitere Informationen zur Verwendung gefälschter Kreditkarten zum Testen finden Sie unter [Testen von Anmeldeinformationen](#testing-credentials).
+1. Erfassen Sie die abgeschlossene Bestellung (wenn Ihre Zahlungsaktion [auf `Authorize and Capture`](production.md#set-payment-services-as-payment-method) gesetzt ist), [erstatten](refunds.md) oder [ungültig](voids.md).
+
+Sie können auch [eine Rechnung](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"} für eine Bestellung erstellen, wenn Ihre Zahlungsaktion auf `Authorize` statt `Authorize and Capture` gesetzt ist.
+
+1. Zeigen Sie die Transaktion und andere Informationen innerhalb von 24-48 Stunden im Bericht [Auszahlungen](payouts.md) an.
+
+1. Details zur Bestellung finden Sie im Bericht [Status der Bestellzahlung](order-payment-status.md).
 
 ### Testen von lokalen Entwicklungsumgebungen
 
-Wenn Sie PayPal-, PayLater- und Venmo-Zahlungsmethoden in lokalen Entwicklungsumgebungen testen möchten, muss Ihre Umgebung über das Internet zugänglich sein. Diese Zahlungsmethoden verwenden einen [Server-seitigen Versand-Callback](https://developer.paypal.com/docs/multiparty/checkout/standard/customize/shipping-module/) der erfordert, dass PayPal mit Ihrer Commerce-Instanz kommuniziert, um Versandoptionen abzurufen und Gesamtwerte zu berechnen.
+Wenn Sie PayPal-, PayLater- und Venmo-Zahlungsmethoden in lokalen Entwicklungsumgebungen testen möchten, muss Ihre Umgebung über das Internet zugänglich sein. Diese Zahlungsmethoden verwenden einen [Server-seitigen Versand-Callback](https://developer.paypal.com/platforms/checkout/standard/customize/shipping-module), bei dem PayPal mit Ihrer Commerce-Instanz kommunizieren muss, um Versandoptionen abzurufen und Gesamtwerte zu berechnen.
 
 >[!INFO]
 >
->Ohne eine URL, auf die über das Internet zugegriffen werden kann, kann der Versandrückruf nicht funktionieren, was zu einem anderen Checkout-Ablauf führt als die Produktion. Immer mit einer barrierefreien URL testen, um genaue Ergebnisse zu gewährleisten.
+>Um genaue Ergebnisse zu erhalten, testen Sie immer mit einer barrierefreien URL. Wenn Sie keine URL verwenden, auf die über das Internet zugegriffen werden kann, kann der Versandrückruf nicht funktionieren, was zu einem anderen Checkout-Ablauf führt als die Produktion.
 
 So stellen Sie Ihre lokale Umgebung bereit:
 
 1. Verwenden Sie einen Tunneling-Service wie [ngrok](https://ngrok.com/), um eine öffentlich zugängliche URL für Ihre lokale Umgebung zu erstellen.
 
-1. Aktualisieren Sie Ihre Commerce-Basis-URL-Konfiguration, um sie an die Netzwerk-URL anzupassen:
+1. Aktualisieren Sie Ihre Commerce-Basis-URL-Konfiguration, damit sie mit der Netzwerk-URL übereinstimmt:
 
    ```bash
    bin/magento config:set web/unsecure/base_url https://your-ngrok-url.ngrok.io/
@@ -68,43 +78,43 @@ Wenn die Reaktionszeit des Endpunkts mehr als 5 Sekunden beträgt, zeigt PayPal 
 
 #### Apple Pay Lokale Entwicklung
 
-Apple Pay erfordert eine zusätzliche Konfiguration für die lokale Entwicklung. Apple Pay verwendet die Domain-Registrierung, um zu überprüfen, ob Ihre Website berechtigt ist, Apple Pay-Zahlungen zu akzeptieren. Das bedeutet, dass Apple Ihre Domain erreichen muss, um eine Domain-Verifizierungsdatei unter `/.well-known/apple-developer-merchantid-domain-association` zu validieren.
+Apple Pay erfordert eine zusätzliche Konfiguration für die lokale Entwicklung. Apple Pay verwendet die Domain-Registrierung, um zu überprüfen, ob Ihre Website berechtigt ist, Apple Pay-Zahlungen zu akzeptieren. Das bedeutet, dass Apple Ihre Domain erreichen muss, um eine Domain-Überprüfungsdatei unter `/.well-known/apple-developer-merchantid-domain-association` zu validieren.
 
 Für die lokale Entwicklung muss Ihre Umgebung die folgenden Anforderungen erfüllen:
 
-* **Öffentlich zugänglich** muss Apple in der Lage sein, Ihre Domain über das Internet zu erreichen.
-* **HTTPS-Protokoll** funktioniert Apple Pay nur bei sicheren Verbindungen.
+* **Öffentlich zugänglich**. Apple muss Ihre Domain über das Internet erreichen können.
+* **HTTPS-Protokoll**, Apple Pay funktioniert nur bei sicheren Verbindungen.
 
-Der Einsatz eines Tunneldienstes wie [ngrok](https://ngrok.com/) erfüllt beide Anforderungen. Nachdem Sie nGrok wie oben beschrieben eingerichtet haben[&#x200B; registrieren Sie Ihre Sandbox-Domain &#x200B;](https://developer.paypal.com/docs/checkout/apm/apple-pay/#link-registeryoursandboxdomains) PayPal über die URL **ngrok**.
+Die Verwendung eines Tunneldienstes wie [ngrok](https://ngrok.com/) erfüllt beide Anforderungen. Nach der oben beschriebenen Einrichtung von ngrok [registrieren Sie Ihre Sandbox-Domain](https://developer.paypal.com/v5/apple-pay/integrate#register-your-sandbox-domains) bei PayPal mithilfe der URL **ngrok**.
 
 ### Testen von Anmeldeinformationen
 
 Beim Testen und Validieren Ihrer Sandbox müssen Sie gefälschte Kreditkartennummern verwenden, damit Sie keine echten Gebühren für ein vorhandenes Kreditkartenkonto erstellen.
 
-Verwenden Sie den Kreditkartengenerator von PayPal, um [zufällige Kreditkarteninformationen) zum Testen &#x200B;](https://www.paypal.com/us/smarthelp/article/where-can-i-find-test-credit-card-numbers-ts2157) generieren.
+Verwenden Sie den Kreditkartengenerator von PayPal, um [zufällige Kreditkarteninformationen](https://developer.paypal.com/credit-card-number-generator) zum Testen zu generieren.
 
 So testen Sie Apple Pay im Sandbox-Modus:
 
-* Erstellen Sie ein [Apple Sandbox-Tester](https://developer.apple.com/apple-pay/sandbox-testing/#create-a-sandbox-tester-account)Konto, einschließlich gefälschter Kreditkarten- und Rechnungsinformationen.
-* [Registrieren von Sandbox-Domains](https://developer.paypal.com/docs/checkout/apm/apple-pay/#link-registeryoursandboxdomains).
+* Erstellen Sie ein [Apple Sandbox-Tester-Konto](https://developer.apple.com/apple-pay/sandbox-testing/#create-a-sandbox-tester-account), einschließlich gefälschter Kreditkarten- und Rechnungsinformationen.
+* [Sandbox-Domains registrieren](https://developer.paypal.com/v5/apple-pay/integrate#register-your-sandbox-domains).
 
 >[!NOTE]
 >
->Die Sandbox-Zahlungsabwicklung von PayPal ist manchmal langsam, und der Service kann gelegentlich ausfallen. Diese Situation ist kein Hinweis auf die Geschwindigkeit und Effizienz der Verarbeitung von Live-Produktzahlungen.
+>Die Sandbox-Zahlungsabwicklung von PayPal ist manchmal langsam und der Service kann gelegentlich ausfallen. Diese Situation ist kein Hinweis auf die Geschwindigkeit und Effizienz der Verarbeitung von Live-Produktzahlungen.
 
 ## Test in Produktion
 
-Es wird dringend empfohlen, [!DNL Payment Services] in der Produktion mit echten Kreditkarten und Banken zu testen, bevor Sie diese Funktion Käufern offenlegen. Obwohl das Testen von [!DNL Payment Services] in Sandbox wichtig ist, ist das Testen in der Produktion die sicherste Methode, um sicherzustellen, [!DNL Payment Services] wie erwartet funktioniert.
+Es wird dringend empfohlen, [!DNL Payment Services] in der Produktion mit echten Kreditkarten und Banken zu testen, bevor Sie diese Funktion Käufern offenlegen. Obwohl das Testen von [!DNL Payment Services] in Sandbox wichtig ist, sind Tests in der Produktion die zuverlässigste Methode, um sicherzustellen, dass [!DNL Payment Services] wie erwartet funktioniert.
 
-Sie haben zwei Möglichkeiten, [!DNL Payment Services] in der Produktion zu testen:
+Sie können [!DNL Payment Services] in der Produktion mit einer der folgenden Methoden testen:
 
-* Wählen Sie einen Zeitpunkt aus, zu dem keine Bestellungen von Käufern aufgegeben werden.
+* Wählen Sie einen Zeitpunkt aus, zu dem Sie wissen, dass Käufer keine Bestellungen aufgeben.
 * Verwenden Sie einen Webstore, auf den Käufer vorübergehend nicht zugreifen können, der Ihnen jedoch zum Testen zur Verfügung steht.
 
-Testen Sie Ihre Produktion mit echten Kreditkarten und PayPal-Konten und testen Sie den gesamten Lebenszyklus einer Zahlung, einschließlich Erfassung und Rückerstattung. Wenn Sie den gesamten Checkout- und Zahlungsfluss während des Tests abschließen, erhalten Sie ein klares Bild davon, wie Ihre [!DNL Payment Services]-Funktionalität funktionieren wird, wenn Live-Shopper sie verwenden.
+Testen Sie Ihre Produktion mit echten Kreditkarten und PayPal-Konten und testen Sie den gesamten Lebenszyklus einer Zahlung, einschließlich Erfassung und Rückerstattung. Wenn Sie den gesamten Checkout- und Zahlungsfluss während des Tests abschließen, erhalten Sie ein klares Bild davon, wie Ihre [!DNL Payment Services]-Funktionen funktionieren werden, wenn Live-Käufer sie verwenden.
 
-Sie sollten auch überprüfen, ob die Informationen, die auf den Kontoauszügen für die Zahlungsmethoden angezeigt werden, die Sie in Produktionstests verwenden, korrekt und erwartet sind (einschließlich der Beschreibung Ihres Unternehmens).
+Stellen Sie sicher, dass die Informationen auf den Kontoauszügen für die Zahlungsmethoden, die Sie in Produktionstests verwenden, korrekt und erwartet sind (einschließlich der Beschreibung Ihres Unternehmens).
 
 ### Testen von Apple Pay in der Produktion
 
-Um Apple Pay im Produktionsmodus zu testen, müssen Sie [Ihre Produktionsdomänen registrieren](https://developer.paypal.com/docs/checkout/apm/apple-pay/#register-your-live-domain).
+Um Apple Pay im Produktionsmodus zu testen, müssen Sie [Ihre Produktions-Domains registrieren](https://developer.paypal.com/v5/apple-pay/integrate#register-your-live-domain-on-paypal).

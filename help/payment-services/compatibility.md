@@ -9,6 +9,12 @@ TQID: 'https://experienceleague.adobe.com/UUD0IiEiwh0sZKMkclOJtoC2bKYcmDN3WAWD16
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
     internal-label: Configuration
@@ -26,58 +32,62 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '533'
 ht-degree: 0%
 ---
 # Kompatibilität für [!DNL Payment Services]
 
-[!DNL Payment Services] ist für [!DNL Adobe Commerce as a Cloud Service], alle unterstützten Versionen von [!DNL Adobe Commerce on Cloud] und On-Premise sowie für Magento Open Source verfügbar. Versionsspezifische Informationen finden [&#x200B; auf &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-operations/release/planning/lifecycle-policy) Seite „Lebenszyklusrichtlinie“.
+[!DNL Payment Services] ist für [!DNL Adobe Commerce as a Cloud Service], alle unterstützten Versionen von [!DNL Adobe Commerce on Cloud] und On-Premise sowie für Magento Open Source verfügbar. Versionsspezifische Informationen finden Sie auf der Seite [Lebenszyklusrichtlinie](https://experienceleague.adobe.com/de/docs/commerce-operations/release/planning/lifecycle-policy).
 
 ## Voraussetzungen
 
-Um [!DNL Payment Services] zu verwenden, müssen Sie zunächst eine Verbindung mit Ihrer Commerce-Instanz herstellen. **Sie führen diese Verbindung nur einmal**.
+Um [!DNL Payment Services] zu verwenden, müssen Sie zunächst eine Verbindung mit Ihrer Commerce-Instanz herstellen. **Sie führen diese Verbindung nur einmal durch**.
 
 1. Wenn Sie sich nicht sicher sind, ob Ihre Instanz verbunden ist, navigieren Sie zu **System** > Services > **Commerce Services Connector**, um Ihre API-Schlüssel und SaaS-Kennungsdetails anzuzeigen. Wenn diese Werte vorhanden sind, ist Ihre Instanz verbunden.
 
-1. Wenn Sie weiterhin eine Verbindung mit Ihrer Instanz herstellen müssen, lesen Sie die Anweisungen auf der Seite [Commerce Services Connector](../landing/saas.md) .
+1. Wenn Sie weiterhin eine Verbindung zu Ihrer Instanz herstellen müssen, lesen Sie die Anweisungen auf der Seite [Commerce Services Connector](../landing/saas.md).
 
    >[!TIP]
    >
-   > Weitere Informationen finden Sie in unserem Tutorial-Video [&#128279;](https://experienceleague.adobe.com/de/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-commerce-services-connector) Adobe Commerce Services Connector.
+   > Weitere Informationen finden Sie in unserem Anleitungsvideo zum [Adobe Commerce Services Connector](https://experienceleague.adobe.com/de/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector).
 
-1. Wenn Sie Ihre Instanz bereits verbunden haben, navigieren Sie für die nächsten Schritte zur [Onboarding](onboard.md)-Seite.
+1. Wenn Sie bereits eine Verbindung mit Ihrer Instanz hergestellt haben, navigieren Sie für die nächsten Schritte zur Seite [Onboarding](onboard.md).
 
 >[!IMPORTANT]
 >
-> Alle Händler, die eine Berechtigung für [!DNL Payment Services] haben **können (einen Produktionsdatenbereich** und **zwei Testdatenbereiche** nutzen.
+> Alle für [!DNL Payment Services] berechtigten Händler können **einen Produktionsdatenbereich** und **zwei Testdatenbereiche** verwenden.
 
-## Standard im Vergleich zu Advanced [!DNL Payment Services] Experience
+## Hyvä-Kompatibilität
 
-[!DNL Payment Services] bietet **Standard** (Express-Checkout) und **Erweitert** (vollständig unterstützt) Zahlungsoptionen und Onboarding-Flüsse, je nach dem Land, in dem Sie tätig sind.
+Kompatibilitätsmodule sind für Hyvä Themes und Hyvä Checkout auf [!DNL Adobe Commerce] und [!DNL Magento Open Source] verfügbar. Unter [Voraussetzungen für Hyvä-Designs](hyva-themes.md#requirements) und [Voraussetzungen für das Auschecken von Hyvä](hyva-checkout.md#requirements) finden Sie unterstützte Versionen und Voraussetzungen.
+
+## Standarderlebnis und erweitertes [!DNL Payment Services]-Erlebnis
+
+[!DNL Payment Services] bietet **Standard** (Express-Checkout) und **Erweitert** (vollständig unterstützt) Zahlungsoptionen und Onboarding-Flüsse, je nach Land, in dem Sie tätig sind.
 
 >[!NOTE]
 >
-> [!DNL Payment Services] bietet [Express-Checkout](../payment-services/payments-options.md) (eine Untergruppe von Zahlungsoptionen) für andere [verfügbare Länder beim Onboarding](../payment-services/production.md#complete-merchant-onboarding).
+> [!DNL Payment Services] bietet [Express-Checkout-Funktionen](../payment-services/payments-options.md) (eine Untergruppe von Zahlungsoptionen) für andere [verfügbare Länder während des Onboarding](../payment-services/production.md#complete-merchant-onboarding).
 
-### Welche [!DNL Payment Services] ist die richtige für Sie?
+### Welche Option [!DNL Payment Services] ist die richtige für Sie?
 
 >[!VIDEO](https://video.tv.adobe.com/v/3447927?captions=ger)
 
-Siehe [Verbinden](connect.md) für weitere Informationen zum Einrichten der [!DNL Payment Services].
+Weitere Informationen zum Einrichten der Erweiterung [!DNL Payment Services] finden Sie unter [Verbinden](connect.md).
 
 >[!BEGINTABS]
 
 >[!TAB Standard (Express-Checkout)]
 
-![check](assets/icon-check.png) PayPal Checkout
+![Check](assets/icon-check.png) PayPal-Checkout
 
-![check](assets/icon-check.png) PayPal Debit- oder Kreditkartenschaltfläche
+![Scheck](assets/icon-check.png) PayPal Debit- oder Kreditkartenschaltfläche
 
-![check](assets/icon-check.png) Benutzerdefinierte Checkout-Konfigurationen
+![Überprüfen](assets/icon-check.png) benutzerdefinierter Checkout-Konfigurationen
 
-![check](assets/icon-check.png) Standardpreise
+![Überprüfen](assets/icon-check.png) Standardpreise
 
 ![check](assets/icon-check.png) **Verfügbar in über 200 Ländern**
 
@@ -85,43 +95,43 @@ Siehe [Verbinden](connect.md) für weitere Informationen zum Einrichten der [!DN
 
 >[!TAB Erweitert (vollständig unterstützt)]
 
-![check](assets/icon-check.png) Debitkarte
+![Scheck](assets/icon-check.png) Debitkarte
 
-![check](assets/icon-check.png) PayPal-Guthaben
+![Scheck](assets/icon-check.png) PayPal-Guthaben
 
-![Überprüfen](assets/icon-check.png) Kreditkartenfelder
+![Scheck](assets/icon-check.png) Kreditkartenfelder
 
-![check](assets/icon-check.png) Apple Pay-Schaltfläche
+![Scheck](assets/icon-check.png) Apple-Bezahlschaltfläche
 
-![check](assets/icon-check.png) Google Pay-Schaltfläche
+![Scheck](assets/icon-check.png) Google-Bezahlschaltfläche
 
-![check](assets/icon-check.png) PayPal-Zahlungsschaltflächen
+![Scheck](assets/icon-check.png) PayPal-Zahlungs-Buttons
 
-![check](assets/icon-check.png) Venmo-Taste
+![Giftknopf prüfen](assets/icon-check.png)
 
-![check](assets/icon-check.png) PayPal Debit- oder Kreditkartenschaltfläche
+![Scheck](assets/icon-check.png) PayPal Debit- oder Kreditkartenschaltfläche
 
-![check](assets/icon-check.png) Schaltfläche „Später bezahlen“
+![Scheck](assets/icon-check.png) Schaltfläche „Später bezahlen“
 
-![check](assets/icon-check.png) Benutzerdefinierte Checkout-Konfigurationen
+![Überprüfen](assets/icon-check.png) benutzerdefinierter Checkout-Konfigurationen
 
-![check](assets/icon-check.png) Angepasste Preise
+![Überprüfen](assets/icon-check.png) Angepasste Preise
 
-![check](assets/icon-check.png) (Preisfindungsfunktionen für L2/L3 - nur USA)
+![Überprüfen](assets/icon-check.png) (Preisfindungsfunktionen für L2/L3 - nur USA)
 
-![check](assets/icon-check.png) Verfügbar in 37 Ländern. Australien, Belgien, Bulgarien, Deutschland, Estland, Finnland, Frankreich, Griechenland, Hongkong, Irland, Italien, Japan, Kanada, Lettland, Liechtenstein, Litauen, Luxemburg, Malta, Mexiko, Niederlande, Norwegen, Österreich, Polen, Portugal, Rumänien, Singapur, Slowakei, Slowenien, Spanien, Schweden, Vereinigtes Königreich, Tschechische Republik, Ungarn, Vereinigte Staaten, Zypern. **Verfügbare ausgehandelte Preise in den Vereinigten Staaten (USA), Kanada (CA), Australien (AU), Frankreich (FR), Großbritannien (GB), Italien (IT), Niederlande (NL), Deutschland (DE)**
+![Überprüfen](assets/icon-check.png) Verfügbar in 37 Ländern, darunter Australien, Belgien, Bulgarien, Deutschland, Kanada, China, Zypern, Dänemark, Estland, Finnland, Frankreich, Griechenland, Hongkong, Irland, Italien, Japan, Lettland, Liechtenstein, Litauen, Luxemburg, Malta, Mexiko, Niederlande, Norwegen, Österreich, Polen, Portugal, Rumänien, Singapur, Slowakei, Slowenien, Spanien, Schweden, Vereinigtes Königreich und Ungarn. **Verfügbare ausgehandelte Tarife in den Vereinigten Staaten (USA), Kanada (CA), Australien (AU), Frankreich (FR), Großbritannien (GB), Italien (IT), den Niederlanden (NL), Deutschland (DE)**
 
 [![Weitere Informationen](assets/learn-more-button.svg)](onboard.md)
 
 >[!ENDTABS]
 
-Weitere Informationen zu Versionen [&#x200B; Versionen &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-operations/release/planning/lifecycle-policy) versionsspezifischen Versionen finden Sie auf den [[!DNL Payment Services] Lebenszyklusrichtlinie](release-notes.md) und den Versionshinweisen .
+Weitere Informationen zu Versionen und versionsspezifischen Informationen finden Sie auf den Seiten [Lebenszyklusrichtlinie](https://experienceleague.adobe.com/de/docs/commerce-operations/release/planning/lifecycle-policy) und [[!DNL Payment Services] Versionshinweise](release-notes.md).
 
 Die vollständigen Anweisungen und den Start des Onboarding-Prozesses finden Sie unter [Erste Schritte mit [!DNL Payment Services]](onboard.md).
 
 ### Akzeptierte Kreditkarten und Währungen
 
-[!DNL Payment Services] akzeptiert die Währungen der Länder, in denen es verfügbar ist. Weitere Informationen [&#x200B; Einrichten von &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/site-store/currency/currency-configuration) finden Sie unter „Währungskonfiguration“.
+[!DNL Payment Services] akzeptiert die Währungen der Länder, in denen es verfügbar ist. Weitere Informationen zum Einrichten von Währungskursen finden Sie unter [Währungskonfiguration](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/site-store/currency/currency-configuration).
 
 Weitere Informationen zu den Währungen und Zahlungsmethoden, die mit PayPal-Produkten und -Services verfügbar sind, finden Sie auf den folgenden Seiten:
 

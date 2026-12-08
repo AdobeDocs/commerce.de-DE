@@ -8,8 +8,12 @@ TQID: 'https://experienceleague.adobe.com/U1zGAU6vYKjk2tc2KXnvyqnYdbA2HKTCNZSKhH
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: bd989d82-1e15-4534-88db-f1f51dd77ffa
     internal-label: Accounts
@@ -31,14 +35,14 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '393'
 ht-degree: 0%
 ---
 # Verbinden eines anderen PayPal-Kontos für eine Website
 
-Für Commerce-Instanzen mit **mehreren Websites** benötigen Sie möglicherweise **verschiedene PayPal-Händlerkonten**. [!DNL Payment Services] aktiviert **Website-** PayPal-Onboarding nach **global** Onboarding.
+Für Commerce-Instanzen mit **mehreren Websites** benötigen Sie möglicherweise **verschiedene PayPal-Händlerkonten**. [!DNL Payment Services] aktiviert das **Onboarding für Websites** von PayPal nach dem **globalen** Onboarding.
 
 >[!NOTE]
 >
@@ -48,7 +52,7 @@ Für Commerce-Instanzen mit **mehreren Websites** benötigen Sie möglicherweise
 
 Onboarding auf Website-Ebene ist nur verfügbar, wenn Ihr Store diese Anforderungen erfüllt:
 
-- [Commerce Services-Connector](https://experienceleague.adobe.com/de/docs/commerce/user-guides/integration-services/saas) Einrichtung ist abgeschlossen.
+- Die Einrichtung von [Commerce Services Connector](https://experienceleague.adobe.com/de/docs/commerce/user-guides/integration-services/saas) ist abgeschlossen.
 - Ein PayPal-Konto ist im globalen Umfang (Standardkonfiguration) verbunden.
 
 Sie können dies bestätigen, indem Sie überprüfen, ob die folgenden Felder im Standardbereich ausgefüllt sind:
@@ -57,27 +61,27 @@ Sie können dies bestätigen, indem Sie überprüfen, ob die folgenden Felder im
 - [!UICONTROL Payment Services Production ID]
 - [!UICONTROL PayPal Merchant ID]
 
-Wenn diese Felder leer sind, müssen Sie zunächst [globales Onboarding &#x200B;](configure-admin.md). Die Schaltfläche **[!UICONTROL Connect different account]** ist deaktiviert, bis Sie die Voraussetzungen erfüllt haben.
+Wenn diese Felder leer sind, müssen Sie zunächst das globale Onboarding [abschließen](configure-admin.md). Die Schaltfläche **[!UICONTROL Connect different account]** ist deaktiviert, bis Sie die Voraussetzungen erfüllt haben.
 
 ## Starten der Verbindung auf Website-Ebene
 
-1. Navigieren Sie in _Admin_-Seitenleiste zu **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Sales]**&#x200B;und wählen Sie **[!UICONTROL Payment Methods]**.
+1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Sales]**&#x200B;und wählen Sie **[!UICONTROL Payment Methods]**.
 1. Wechseln Sie in der Bereichsauswahl in der oberen linken Ecke von **[!UICONTROL Default Config]** zu der **[!UICONTROL Website]**, die Sie integrieren möchten.
 1. Klicken Sie auf **[!UICONTROL Connect different account]**.
 
-   Wenn die Schaltfläche deaktiviert ist, erfüllt Ihr Store die oben genannten [Voraussetzungen](#prerequisites-global-scope) nicht.
+   Wenn die Schaltfläche deaktiviert ist, erfüllt Ihr Store die [Voraussetzungen](#prerequisites-global-scope) oben nicht.
 
 ## Abschließen des Onboarding-Modals
 
 Ein Popup-Fenster wird geöffnet.
 
-1. Wählen Sie Ihre **[!UICONTROL Country]** aus dem Dropdown-Menü aus.
+1. Select Ihres **[!UICONTROL Country]** aus der Dropdown-Liste.
 1. Wählen Sie Ihren Onboarding-Typ aus: **[!UICONTROL Basic]** oder **[!UICONTROL Advanced]**.
 1. Klicken Sie auf **[!UICONTROL Next]**.
 
 >[!NOTE]
 >
-> Wenn Sie in Ungarn, Spanien oder Österreich Onboarding durchführen, müssen Sie zunächst den Link Allgemeine Geschäftsbedingungen öffnen und anzeigen, bevor Sie auf die Schaltfläche **[!UICONTROL I Accept]** klicken können. Die Schaltfläche ist deaktiviert, bis Sie die Nutzungsbedingungen öffnen.
+> Wenn Sie in Ungarn, Spanien oder Österreich ein Onboarding durchführen, müssen Sie zunächst den Link Allgemeine Geschäftsbedingungen öffnen und anzeigen, bevor Sie auf die Schaltfläche **[!UICONTROL I Accept]** klicken können. Die Schaltfläche ist deaktiviert, bis Sie die Nutzungsbedingungen öffnen.
 
 ## Bei PayPal anmelden
 
@@ -85,7 +89,7 @@ Nachdem Sie zum PayPal-Login weitergeleitet wurden, melden Sie sich an und führ
 
 >[!IMPORTANT]
 >
-> Wenn Sie auf **[!UICONTROL Confirm and Continue]** klicken, endet die Sitzung für den globalen Bereich und die Verbindung auf Website-Ebene beginnt. Wenn Sie versehentlich auf **[!UICONTROL Connect different account]** geklickt haben, können Sie den Vorgang abbrechen, indem Sie **[!UICONTROL Cancel]** auswählen oder auf das **X**-Symbol klicken, bevor Sie den Vorgang bestätigen.
+> Wenn Sie auf **[!UICONTROL Confirm and Continue]** klicken, endet Ihre Sitzung für den globalen Bereich und die Verbindung auf Website-Ebene beginnt. Wenn Sie versehentlich auf **[!UICONTROL Connect different account]** geklickt haben, können Sie den Vorgang abbrechen, indem Sie **[!UICONTROL Cancel]** auswählen oder auf das Symbol **X** klicken, bevor Sie den Vorgang bestätigen.
 
 ## Beenden und zum Administrator zurückkehren
 
@@ -97,7 +101,7 @@ Nachdem Sie zum PayPal-Login weitergeleitet wurden, melden Sie sich an und führ
 
 Nachdem die Seite aktualisiert wurde, überprüfen Sie die Konfigurationsseite des Website-Bereichs auf:
 
-- Eine aktualisierte **[!UICONTROL PayPal Merchant ID]** für diese Website.
+- Ein aktualisiertes **[!UICONTROL PayPal Merchant ID]** für diese Website.
 - Eine Statusbeschriftung, die das Ergebnis des Onboarding anzeigt:
 
 | Status | Bedeutung |
@@ -106,4 +110,4 @@ Nachdem die Seite aktualisiert wurde, überprüfen Sie die Konfigurationsseite d
 | `PENDING` | Onboarding wird noch verarbeitet |
 | `ERROR` | Onboarding wurde nicht erfolgreich abgeschlossen |
 
-Wenn ein `ERROR` angezeigt wird, wird eine Fehlermeldung angezeigt, in der das Problem erläutert wird. Sie können den Onboarding-Prozess erneut ausführen, indem Sie erneut auf **[!UICONTROL Connect different account]** klicken.
+Wenn der Status `ERROR` angezeigt wird, wird eine Fehlermeldung angezeigt, die das Problem erklärt. Sie können den Onboarding-Prozess erneut ausführen, indem Sie erneut auf **[!UICONTROL Connect different account]** klicken.
