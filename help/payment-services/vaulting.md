@@ -6,6 +6,12 @@ feature: Payments, Checkout, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,7 +28,7 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '578'
 ht-degree: 0%
@@ -33,23 +39,23 @@ Konvertieren Sie einmalige Kunden mithilfe von Kreditkartenabrechnungen in treue
 
 ## Vaulting aktivieren
 
-Händler können in den [!DNL Payment Services]Einstellungen[&#x200B; Kreditkartenabrechnungen für ihre Geschäfte &#x200B;](configure-admin.md#card-vaulting).
+Händler können in den [!DNL Payment Services] [Einstellungen](configure-admin.md#card-vaulting) eine Kreditkartenabhebung für ihre Stores aktivieren.
 
-1. Navigieren Sie in der _Admin_-Seitenleiste zu **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**.
+1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**.
 
 1. Klicken Sie auf **[!UICONTROL Settings]**.
 
-1. Schalten Sie die **[!UICONTROL Vault enabled]** ein. Weitere Informationen finden [&#x200B; unter  [!DNL Payment Services]](configure-admin.md#enable-payment-services)Aktivieren“.
+1. Schalten Sie die **[!UICONTROL Vault enabled]**-Auswahl um. Weitere Informationen finden Sie unter [Aktivieren [!DNL Payment Services]](configure-admin.md#enable-payment-services).
 
 ## Vaulting ohne Kauf
 
-Angemeldete Kunden können eine Zahlungsmethode im Dashboard „Mein Konto **wie folgt**:
+Angemeldete Kunden können eine Zahlungsmethode wie folgt im Dashboard **Mein Konto** tresoren:
 
-1. Melden Sie sich bei ihrem **Mein Konto** auf der Storefront an.
+1. Anmeldung bei ihrem **Mein Konto** in der Storefront.
 
-1. Navigieren Sie im linken Navigationsbereich zu **[!UICONTROL Stored Payment Methods]** , um alle darin gespeicherten Zahlungsmethoden anzuzeigen.
+1. Navigieren Sie zu **[!UICONTROL Stored Payment Methods]** im linken Navigationsbereich, um alle darin gespeicherten Zahlungsmethoden anzuzeigen.
 
-   Weitere Informationen finden [&#x200B; unter &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/payments/stored-payment-methods) Zahlungsmethoden.
+   Weitere Informationen finden Sie unter [Gespeicherte Zahlungsmethoden](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/payments/stored-payment-methods).
 
 1. Der Kunde klickt auf **[!UICONTROL Add New Card]**, um eine neue Karte zu speichern.
 
@@ -58,23 +64,23 @@ Angemeldete Kunden können eine Zahlungsmethode im Dashboard „Mein Konto **wie
    Der Kunde muss alle erforderlichen Details wie Karten- und Rechnungsinformationen angeben, um die Zahlungsmethode zu tresoren.
    Alle Vault-Zahlungsmethoden verwenden die Rechnungsadresse, die beim Vault der Karte festgelegt wurde und auf dem PayPal-Konto des Käufers gespeichert wird. Der Kunde sieht möglicherweise eine andere Rechnungsadresse als die in Commerce angezeigte.
 
-1. **[!UICONTROL Save New Card]** klicken
+1. Klicken **[!UICONTROL Save New Card]**
 
    ![Gespeicherte Zahlungsmethoden in meinem Konto](assets/stored-payment-methods.png){width="400" zoomable="yes"}
 
 Gespeicherte Karten können bei der Bestellung verwendet werden:
 
-![Verwendung gespeicherter Anmeldedaten für zukünftige Käufe](assets/use-stored-card.png){width="400" zoomable="yes"}
+![Gespeicherte Anmeldedaten für künftigen Kauf verwenden](assets/use-stored-card.png){width="400" zoomable="yes"}
 
 ### Löschen einer gespeicherten Zahlungsmethode
 
-Kunden können Tresor-Kreditkarten einfach aus den **gespeicherten Zahlungsmethoden** im **Mein Konto** löschen, indem sie für eine bestimmte Karte auf **Löschen** klicken.
+Kunden können Tresorkreditkarten einfach aus den **gespeicherten Zahlungsmethoden** im **Mein Konto** löschen, indem sie auf **Löschen** für eine bestimmte Karte klicken.
 
 ## Vaulting einer Zahlungsmethode beim Checkout
 
 Angemeldete Kunden können eine Kreditkarte während des Checkouts für spätere Käufe im aktuellen Geschäft oder anderen Geschäften innerhalb desselben Händlerkontos tresoren:
 
-![Die Kreditkarte für die spätere Verwendung aufheben](assets/save-card-for-later.png){width="400" zoomable="yes"}
+![Die Kreditkarte für die spätere Verwendung Vault erstellen](assets/save-card-for-later.png){width="400" zoomable="yes"}
 
 Commerce speichert ein Token, mit dem Kunden durch Abrufen ihrer gespeicherten Kreditkarteninformationen zukünftige Checkouts abschließen können. Eine Karte vom Kundenkonto oder während des Checkouts zu entfernen, führt zu unterschiedlichen Zahlungs-Token.
 
@@ -90,15 +96,15 @@ Sie können in Admin nur dann Vault-Karten verwenden, wenn der Kunde sowohl übe
 
 So erstellen Sie in der Admin eine Bestellung für einen Kunden mit seiner Tresor-Kreditkarte:
 
-1. [Bestellung erstellen und Produkte hinzufügen](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order).
-1. Wählen Sie _[!UICONTROL Payment & Shipping Information]_&#x200B;**[!UICONTROL Stored Cards]**&#x200B;als Zahlungsmethode aus.
-1. Wählen Sie die gewünschte Zahlungsmethode mit Vault-Kreditkarte aus.
-1. Nachdem Sie alle anderen erforderlichen Schritte für die Bestellung ausgeführt haben, [&#x200B; Sie sie &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order?lang=en#step-3%3A-submit-the-order).
+1. [Bestellung erstellen und Produkte hinzufügen](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order).
+1. Wählen Sie in _[!UICONTROL Payment & Shipping Information]_**[!UICONTROL Stored Cards]**als Zahlungsmethode aus.
+1. Select ist die gewünschte Zahlungsmethode mit Vault-Kreditkarte.
+1. Nachdem Sie alle anderen erforderlichen Schritte für die Bestellung ausgeführt haben, [senden Sie sie](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order?lang=en#step-3%3A-submit-the-order).
 
-   ![Verwenden Sie eine Vault-Kreditkarte in Admin für den Kunden](assets/admin-vaultedcard.png){width="600" zoomable="yes"}
+   ![Verwenden einer Vault-Kreditkarte in Admin für Kunden](assets/admin-vaultedcard.png){width="600" zoomable="yes"}
 
 ## Sicherheit
 
-Minimale Kreditkarteninformationen werden mit dem Käufer geteilt; er sieht nur die letzten vier Ziffern, das Ablaufdatum und die Marke seiner Vault-Kreditkarte. Kreditkartenangaben werden beim Zahlungsdienstleister gespeichert, um die [PCI](security.md#pci-compliance)-Compliance zu erfüllen.
+Minimale Kreditkarteninformationen werden mit dem Käufer geteilt; er sieht nur die letzten vier Ziffern, das Ablaufdatum und die Marke seiner Vault-Kreditkarte. Kreditkartenangaben werden beim Zahlungsdienstleister gespeichert, um [PCI](security.md#pci-compliance)-Compliance-Standards zu erfüllen.
 
-In [!DNL Payment Services] 2.17.0 oder höher können Kundinnen und Kunden, die mit einer gespeicherten Kreditkarte zahlen, aufgefordert werden, eine [3D Secure (3DS)-Authentifizierungsproblematik &#x200B;](security.md#3ds), die ihr Kartenaussteller verlangt. Das Speichern einer Karte umgeht die vom Aussteller erforderliche Authentifizierung nicht.
+In [!DNL Payment Services] 2.17.0 oder höher können Kundinnen und Kunden, die mit einer gespeicherten Kreditkarte zahlen, gebeten werden, eine von ihrem Kartenaussteller benötigte [3D Secure (3DS) Authentication Challenge](security.md#3ds) abzuschließen. Das Speichern einer Karte umgeht die vom Aussteller erforderliche Authentifizierung nicht.

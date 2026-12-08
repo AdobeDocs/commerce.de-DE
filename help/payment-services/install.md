@@ -1,13 +1,19 @@
 ---
-title: Installieren von [!DNL Payment Services]
+title: '[!DNL Payment Services] installieren'
 description: Installieren Sie die Erweiterung Zahlungsdienste .
 exl-id: babaa91a-9376-4acb-b934-a89f9df52016
 role: Admin
 feature: Payments, Checkout, Install, Upgrade, Paas
-badgePaas: label="Nur PaaS" type="Informative" url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."
+badgePaas: label="Nur PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,51 +28,51 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '640'
 ht-degree: 0%
 ---
-# Installieren von [!DNL Payment Services]
+# [!DNL Payment Services] installieren
 
-Um mit Payment Services für [!DNL Adobe Commerce] und [!DNL Magento Open Source] zu beginnen, müssen Sie einige Onboarding-Schritte ausführen.
+Um mit Zahlungs-Services für [!DNL Adobe Commerce] und [!DNL Magento Open Source] zu beginnen, müssen Sie einige Onboarding-Schritte ausführen.
 
 >[!INFO]
 >
-> Weitere Informationen finden [&#x200B; in  [!DNL Payment Services]  Video „Konfigurieren für &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-payment-services)&quot;.
+> Weitere Informationen finden Sie in unserem Video [Konfigurieren [!DNL Payment Services] für Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-payment-services).
 
-Das Herunterladen und Installieren der [!DNL Payment Services]-Erweiterung für [!DNL Adobe Commerce] und [!DNL Magento Open Source] ist ein erforderlicher Schritt für die Verwendung von [!DNL Payment Services].
+Das Herunterladen und Installieren der Erweiterung [!DNL Payment Services] für [!DNL Adobe Commerce] und [!DNL Magento Open Source] ist ein erforderlicher Schritt zur Verwendung von [!DNL Payment Services].
 
 ## Herunterladen der Erweiterung
 
-Sie müssen zuerst die Erweiterung von [Commerce Marketplace herunterladen](https://experienceleague.adobe.com/de/docs/commerce-admin/start/resources/commerce-marketplace) bevor Sie sie installieren können.
+Sie müssen die Erweiterung zuerst von [Commerce Marketplace](https://experienceleague.adobe.com/en/docs/commerce-admin/start/resources/commerce-marketplace) herunterladen, bevor Sie sie installieren können.
 
-1. Navigieren Sie zur [Payment Services-Erweiterung in der Commerce Marketplace](https://commercemarketplace.adobe.com/magento-payment-services.html).
-1. Um die Bearbeitung und Version auszuwählen, schalten Sie **[!UICONTROL Edition]** um und **[!UICONTROL Your store version]** Sie Ihre bevorzugte Auswahl an.
+1. Navigieren Sie zur Erweiterung [Payment Services in der Commerce Marketplace](https://commercemarketplace.adobe.com/magento-payment-services.html).
+1. Um die Bearbeitung und Version auszuwählen, schalten Sie **[!UICONTROL Edition]** und **[!UICONTROL Your store version]** zu Ihren bevorzugten Auswahlen um.
 1. Klicken Sie auf **[!UICONTROL Add to Cart]**.
 1. Checkout abschließen und auf **[!UICONTROL Place Order]** klicken.
 1. Überprüfen Sie die mit Ihrem Marketplace-Download verknüpfte E-Mail, um eine Bestellbestätigung und Details zu erhalten.
 
 >[!NOTE]
 >
-> Für Adobe Commerce Version 2.4.7 oder höher ist [!DNL Payment Services] vorkonfiguriert verfügbar.
+> Für Adobe Commerce ab Version 2.4.7 ist [!DNL Payment Services] vorkonfiguriert verfügbar.
 
 ## Installieren der Erweiterung
 
-Sie können die [!DNL Payment Services]-Erweiterung sowohl für [!DNL Adobe Commerce] in der Cloud-Infrastruktur als auch für lokale Instanzen installieren, die mit Ihrem im Anmeldeprozess bereitgestellten Commerce-[&#x200B; (](https://developer.adobe.com/commerce/marketplace/guides/sellers/profile-information#access-keys)) verknüpft sind.
-[!DNL Magento Open Source] Kunden verwenden die lokal installierten Anweisungen.
+Sie können die Erweiterung [!DNL Payment Services] sowohl für [!DNL Adobe Commerce] in der Cloud-Infrastruktur als auch für lokale Instanzen installieren, die mit Ihrem Commerce-Konto [mageid](https://developer.adobe.com/commerce/marketplace/guides/sellers/profile-information#access-keys) verknüpft sind, das im Anmeldeprozess angegeben ist.
+[!DNL Magento Open Source] -Kunden verwenden die lokalen Anweisungen.
 
-Composer verwendet diese Schlüssel bei der ersten Installation von [!DNL Adobe Commerce] oder in Situationen, in denen die Composer-Schlüssel zuvor nicht in der `auth.json`-Datei gespeichert wurden.
+Der Composer verwendet diese Schlüssel bei der Erstinstallation von [!DNL Adobe Commerce] oder in Situationen, in denen die Composer-Schlüssel zuvor nicht in der Datei `auth.json` gespeichert wurden.
 
-Weitere [&#x200B; zum Abrufen von Composer-Schlüsseln finden &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-operations/installation-guide/prerequisites/authentication-keys) unter „Abrufen von Authentifizierungsschlüsseln“.
+Weitere Informationen zum Abrufen von Composer-Schlüsseln finden Sie unter [Authentifizierungsschlüssel abrufen](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/prerequisites/authentication-keys).
 
-Weitere Informationen dazu[&#x200B; was vor dem Herunterladen und Installieren einer Erweiterung zu beachten &#x200B;](https://experienceleague.adobe.com/de/docs/commerce-operations/installation-guide/tutorials/extensions), finden Sie unter „Installieren einer Erweiterung“.
+Weitere Informationen dazu, was vor dem Herunterladen und Installieren einer Erweiterung zu beachten ist, finden Sie unter [Installieren einer Erweiterung](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/tutorials/extensions).
 
-### [!DNL Adobe Commerce] zur Cloud-Infrastruktur
+### [!DNL Adobe Commerce] in der Cloud-Infrastruktur
 
-Diese Methode wird zum Installieren der [!DNL Payment Services]-Erweiterung für eine Commerce Cloud-Instanz verwendet.
+Diese Methode wird für die Installation der Erweiterung [!DNL Payment Services] für eine Commerce Cloud-Instanz verwendet.
 
-1. Aktualisieren Sie Ihre `composer.json`:
+1. Aktualisieren der Datei `composer.json`:
 
    ```bash
    composer require magento/payment-services --no-update
@@ -78,13 +84,13 @@ Diese Methode wird zum Installieren der [!DNL Payment Services]-Erweiterung für
    composer update magento/payment-services --with-dependencies
    ```
 
-   Verwenden Sie den Befehl `composer update` , um alle Stammabhängigkeiten zu aktualisieren.
+   Verwenden Sie den Befehl `composer update`, um alle Stammabhängigkeiten zu aktualisieren.
 
 1. Übertragen und übertragen Sie Ihre Änderungen.
 
 ### On-Premise und andere Konfigurationen
 
-Diese Methode wird für die Installation der [!DNL Payment Services]-Erweiterung für eine lokale Instanz und [!DNL Magento Open Source] Kunden verwendet.
+Diese Methode wird für die Installation der Erweiterung [!DNL Payment Services] für eine lokale Instanz und [!DNL Magento Open Source] Kunden verwendet.
 
 1. Um die Erweiterung zu erhalten, führen Sie die folgenden Befehle aus:
 
@@ -98,7 +104,7 @@ Diese Methode wird für die Installation der [!DNL Payment Services]-Erweiterung
    composer update magento/payment-services --with-dependencies
    ```
 
-   Verwenden Sie den Befehl `composer update` , um alle Stammabhängigkeiten zu aktualisieren.
+   Verwenden Sie den Befehl `composer update`, um alle Stammabhängigkeiten zu aktualisieren.
 
 1. Aktualisieren Sie Ihre Instanz:
 
@@ -117,7 +123,11 @@ Diese Methode wird für die Installation der [!DNL Payment Services]-Erweiterung
 
 >[!NOTE]
 >
-> [!DNL Payment Services] 1.6.1 ist kompatibel mit PHP-Versionen 7.x. Es wird jedoch dringend empfohlen, auf die neueste [!DNL Payment Services] Version zu aktualisieren.
+> [!DNL Payment Services] 1.6.1 ist kompatibel mit PHP-Versionen 7.x. Es wird jedoch dringend empfohlen, auf die neueste Version [!DNL Payment Services] zu aktualisieren.
+
+## Hyvä-Kompatibilitätsmodule
+
+Wenn Ihr Geschäft Hyvä verwendet, finden Sie unter [Installieren [!DNL Payment Services] für Hyvä-Designs](hyva-themes.md) oder [Installieren [!DNL Payment Services] für Hyvä Checkout](hyva-checkout.md) Informationen zu den Kompatibilitätsmodulanforderungen und Installationsanweisungen.
 
 ## Aktualisieren der Erweiterung
 
@@ -129,7 +139,7 @@ Wenn eine neue Version von [!DNL Payment Services] veröffentlicht wird, können
    composer update magento/payment-services --with-dependencies
    ```
 
-   Verwenden Sie den Befehl `composer update` , um alle Stammabhängigkeiten zu aktualisieren.
+   Verwenden Sie den Befehl `composer update`, um alle Stammabhängigkeiten zu aktualisieren.
 
 1. Führen Sie nach dem Composer-Update Folgendes aus:
 
@@ -141,11 +151,11 @@ Wenn eine neue Version von [!DNL Payment Services] veröffentlicht wird, können
 
 ## Fehlerbehebung
 
-Beim Versuch, die [!DNL Payment Services]-Erweiterung zu installieren, werden möglicherweise Fehler angezeigt. Verwenden Sie die folgenden Methoden zur Fehlerbehebung, um die Fehler zu beheben.
+Beim Versuch, die Erweiterung [!DNL Payment Services] zu installieren, werden möglicherweise Fehler angezeigt. Verwenden Sie die folgenden Methoden zur Fehlerbehebung, um die Fehler zu beheben.
 
 ### Repository-Liste
 
-Stellen Sie sicher, dass `repo.magento.com` in der Liste der Repositorys vorhanden ist.
+Überprüfen, ob `repo.magento.com` in der Liste der Repositorys vorhanden ist.
 
 ### Falsche Composer-Schlüssel
 
@@ -159,19 +169,19 @@ Could not find a matching version of package magento/payment-services. Check the
 
 So sehen Sie, welche Composer-Schlüssel konfiguriert sind:
 
-1. Suchen Sie den Speicherort der `auth.json`:
+1. Suchen Sie den Speicherort der Datei `auth.json`:
 
    ```bash
    composer config --global home
    ```
 
-1. `auth.json` anzeigen:
+1. Datei `auth.json` anzeigen:
 
    ```bash
    cat /path/to/auth.json
    ```
 
-1. Siehe [Welche Schlüssel sind mit Ihrem Commerce-`MageID`](https://experienceleague.adobe.com/de/docs/commerce-operations/installation-guide/prerequisites/authentication-keys) verknüpft?
+1. Siehe [Welche Schlüssel sind mit Ihrem Commerce-Konto verknüpft `MageID`](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/prerequisites/authentication-keys)?
 
 ### Nicht genügend Speicher für PHP
 
@@ -181,7 +191,7 @@ Wenn der folgende Fehler darauf hinweist, dass nicht genügend Speicher für PHP
 Fatal error: Allowed memory size of 2146435072 bytes exhausted (tried to allocate 4096 bytes) in phar:///usr/local/bin/composer/src/Composer/DependencyResolver/RuleWatchGraph.php on line 52
 ```
 
-[Erhöhen Sie die Speicherbegrenzung](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/configure/app/php-settings#increase-php-memory-limit) für PHP in Ihrer Umgebung in `php.ini`.
+[Erhöhen Sie die Speicherbegrenzung](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/app/php-settings#increase-php-memory-limit) für PHP in Ihrer Umgebung in `php.ini`.
 
 Alternativ können Sie die Speicherbegrenzung mit diesem Befehl angeben: `php -d memory_limit=-1 [path to composer]/composer require magento/payment-services`.
 

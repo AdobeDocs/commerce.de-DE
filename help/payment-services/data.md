@@ -8,6 +8,12 @@ feature: Payments, Checkout, Data Import/Export, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -25,9 +31,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '167'
+source-wordcount: '166'
 ht-degree: 0%
 ---
 # Verfügbare Daten
@@ -38,13 +44,13 @@ Einige Auftrags- und Auszahlungsdaten stehen Ihnen zur Verfügung, damit Sie die
 
 Sie können Adobe Commerce Financial Reporting mit Ihrem Nicht-Adobe Enterprise Resource Planning (ERP)-System abstimmen, indem Sie die Inkrement-ID verwenden, die mit einer bestimmten Bestellung verknüpft ist.
 
-Wenn Payment Services die Commerce-Bestellung an PayPal sendet, wird die Inkrement-ID als `custom_id` _und_ in die `invoice_id` aufgenommen (die auch eine zufällige Zeichenfolge nach dem `increment_id` enthält).
+Wenn Payment Services die Commerce-Bestellung an PayPal sendet, wird die Inkrement-ID als `custom_id` _und_ in der `invoice_id` enthalten (die auch eine zufällige Zeichenfolge nach der `increment_id` enthält).
 
 Die IDs sind sowohl im Detail der Händleraktivität für eine Auszahlung als auch im PayPal-Webhook leicht zugänglich.
 
-Die `invoice_id` und `custom_id` werden unten in den Details zur Händleraktivität für eine Auszahlung angezeigt:
+Die `invoice_id` und `custom_id` werden unten im Detail der Händleraktivität für eine Auszahlung angezeigt:
 
-![`custom_id` Details zur Aktivität Händler](assets/merchant-activity-ids.png){width="600" zoomable="yes"}
+![`custom_id` in Details zur Händleraktivität](assets/merchant-activity-ids.png){width="600" zoomable="yes"}
 
 `custom_id` und `invoice_id` in den Details im Webhook von PayPal:
 
@@ -97,5 +103,5 @@ Die `invoice_id` und `custom_id` werden unten in den Details zur Händleraktivit
 
 Weitere Informationen finden Sie in der Dokumentation zu den REST-APIs von PayPal:
 
-* [`purchase_unit`, in dem sich `custom_id` und `invoice_id` befinden](https://developer.paypal.com/docs/api/orders/v2/#definition-purchase_unit)
-* [Bestelldetails anzeigen](https://developer.paypal.com/docs/api/orders/v2/#orders_get)
+* [`purchase_unit`, in dem sich `custom_id` und `invoice_id` befinden](https://developer.paypal.com/api/orders/v2/definitions/purchase_unit)
+* [Bestelldetails anzeigen](https://developer.paypal.com/api/orders/v2/orders-get)

@@ -1,5 +1,5 @@
 ---
-title: '[!DNL Payment Services]'
+title: Handbuch zu [!DNL Payment Services]
 description: Zielgruppe für diese Dokumentation zu [!DNL Payment Services] for [!DNL Adobe Commerce].
 seo-title: Adobe Commerce Payments Services Audience
 seo-description: Describes contents of the [!DNL Payment Services] for Adobe Commerce documentation
@@ -9,6 +9,12 @@ recommendations: noCatalog
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -25,37 +31,39 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '539'
+source-wordcount: '553'
 ht-degree: 1%
 ---
 
-# [!DNL Payment Services]
+# Handbuch zu [!DNL Payment Services]
 
 [!DNL Payment Services] für Adobe Commerce und Magento Open Source ist eine vollständig integrierte Zahlungslösung, mit der Sie Zahlungs- und Bestelldaten aus all Ihren Storefronts effizient an einem Ort überwachen können - in Ihrem Commerce-Dashboard.
 
-Mit einer einfachen Bereitstellung, automatischen Aktualisierungen und einer intuitiven Benutzeroberfläche war die Verwaltung von Zahlungen nie einfacher.  Dieses optimierte System reduziert nicht nur die betriebliche Komplexität, sondern verbessert auch das Kundenerlebnis, indem es schnelle, zuverlässige und sichere Zahlungsoptionen bietet. Durch die Nutzung von [!DNL Payment Services] können sich Händler auf das Wachstum ihres Geschäfts konzentrieren und ihren Kunden ein reibungsloses und vertrauenswürdiges Kauferlebnis bieten.
+Mit einer einfachen Bereitstellung, automatischen Aktualisierungen und einer intuitiven Benutzeroberfläche war die Verwaltung von Zahlungen nie einfacher.  Dieses optimierte System reduziert nicht nur die betriebliche Komplexität, sondern verbessert auch das Kundenerlebnis, indem es schnelle, zuverlässige und sichere Zahlungsoptionen bietet. Durch die Nutzung von [!DNL Payment Services] können sich Händler auf das Wachstum ihres Unternehmens konzentrieren und ihren Kunden ein reibungsloses und vertrauenswürdiges Kauferlebnis bieten.
 
 Dieses Handbuch bietet einen Überblick über die Funktionen und Vorteile von [!DNL Payment Services] sowie wichtige Onboarding- und Implementierungsinformationen, einschließlich detaillierter Anweisungen für die Konfiguration und Verwaltung der Services.
 
 Dieses Handbuch behandelt Folgendes:
 
-![Überprüfen](assets/icon-check.png) Überblick über den Zweck, die Vorteile und die wichtigsten Funktionen wie Reporting-Funktionen und die Einhaltung von Sicherheitsvorschriften.
+![Überprüfen](assets/icon-check.png) Sie den Zweck, die Vorteile und die wichtigsten Funktionen wie Reporting-Funktionen und die Einhaltung von Sicherheitsvorschriften.
 
-![check](assets/icon-check.png) Kompatibilität und Verfügbare Zahlungserlebnisoptionen (bestimmt nach Region) und unterstützte Zahlungsmethoden.
+![Kompatibilitätsüberprüfung](assets/icon-check.png) und Verfügbare Optionen für Zahlungserlebnisse (bestimmt nach Region) und Unterstützte Zahlungsmethoden.
 
-![Überprüfen](assets/icon-check.png) Schrittweise Dokumentation zu Onboarding, Konfigurationsoptionen, Sandbox-Einrichtung (zum Testen) und Produktionseinrichtung (zur Verarbeitung von Live-Zahlungen).
+![Sehen Sie sich die](assets/icon-check.png) Schritt-für-Schritt-Dokumentation zu Onboarding, Konfigurationsoptionen, Sandbox-Einrichtung (zum Testen) und Produktionseinrichtung (für die Verarbeitung von Live-Zahlungen) an.
 
-![check](assets/icon-check.png) Instrumente für die Verwaltung und Überwachung von Zahlungen, einschließlich Finanzberichterstattung, Erstattungsverarbeitung und Leerstellen.
+![Überprüfen](assets/icon-check.png) Tools zur Verwaltung und Überwachung von Zahlungen, einschließlich Finanzberichterstattung, Erstattungsverarbeitung und Leerstellen.
 
-![Überprüfen](assets/icon-check.png) Zusätzliche Ressourcen wie Best Practices, Support-Kanäle und Versionshinweise für laufende Aktualisierungen.
+![Überprüfen](assets/icon-check.png) Sie zusätzliche Ressourcen wie Best Practices, Support-Kanäle und Versionshinweise auf laufende Aktualisierungen.
 
-## [!DNL Payment Services] Dokumentation
+## Dokumentation zu [!DNL Payment Services] entdecken
 
-Wenn Sie neugierig sind, wie [!DNL Payment Services] Ihre Commerce-Vorgänge transformieren können, oder weitere technische Anleitungen zu [!DNL Payment Services] für Adobe Commerce und Magento Open Source benötigen, finden Sie in diesem Handbuch weitere Informationen.
+Wenn Sie neugierig sind, wie [!DNL Payment Services] Ihre Commerce-Vorgänge transformieren kann, oder weitere technische Anleitungen zu [!DNL Payment Services] für Adobe Commerce und Magento Open Source benötigen, werden Sie in diesem Handbuch behandelt.
 
-Einen Überblick über vordefinierte Zahlungslösungen, einschließlich Funktionen und Vorteile, erhalten Sie im Abschnitt &quot;[&#x200B; Vorteile](introduction.md). Eine schrittweise Anleitung zur Implementierung finden Sie unter [Onboarding](onboard.md).
+Einen Überblick über vordefinierte Zahlungslösungen, einschließlich Funktionen und Vorteile, erhalten Sie, wenn Sie mit [den wichtigsten Vorteilen](introduction.md) beginnen. Eine schrittweise Anleitung zur Implementierung finden Sie unter [Onboarding](onboard.md).
+
+Informationen zu Shops, die Hyvä verwenden, finden Sie in den Installationsanweisungen für [Hyvä-Designs](hyva-themes.md) und [Hyvä-Checkout](hyva-checkout.md).
 
 <table style="table-layout:fixed">
 <tr style="border: 0;">
@@ -63,11 +71,11 @@ Einen Überblick über vordefinierte Zahlungslösungen, einschließlich Funktion
    <div>
       <a href="introduction.md">
       <img alt="Zahlungsdienste" src="assets/benefits.jpg">
-      <strong >Wichtigste Vorteile</strong>
+      <strong >Wichtige Vorteile</strong>
       </a>
    </div>
    <p>
-      <em>Entdecken Sie, wie Payment Services Ihr Unternehmen transformieren kann. Erfahren Sie mehr über die wichtigsten Funktionen und Vorteile</em>
+      <em>Entdecken Sie, wie Payment Services Ihr Unternehmen transformieren kann. Weitere Informationen zu den wichtigsten Funktionen und Vorteilen</em>
    </p>
 </td>
 <td valign="top" style="text-align: center;">
@@ -78,7 +86,7 @@ Einen Überblick über vordefinierte Zahlungslösungen, einschließlich Funktion
       </a>
    </div>
    <p>
-      <em>Erkunden Sie die Marktverfügbarkeit, unterstützte Zahlungsmethoden und die Sicherheits- und Compliance-Standards von Adobe</em>
+      <em>Marktverfügbarkeit, unterstützte Zahlungsmethoden und die Sicherheits- und Compliance-Standards von Adobe prüfen</em>
    </p>
 </td>
 <td valign="top" style="text-align: center;">
@@ -112,7 +120,7 @@ Einen Überblick über vordefinierte Zahlungslösungen, einschließlich Funktion
       </a>
    </div>
    <p>
-      <em>Zugriff auf Berichte zur Verwaltung von Vorgängen und zur Leistungsüberwachung für alle Bestellungen und Zahlungsmethoden</em>
+      <em>Auf Berichte zugreifen, um Vorgänge zu verwalten und die Leistung aller Bestellungen und Zahlungsmethoden zu verfolgen</em>
    </p>
 </td>
 <td valign="top" style="text-align: center;">
@@ -123,23 +131,23 @@ Einen Überblick über vordefinierte Zahlungslösungen, einschließlich Funktion
       </a>
    </div>
    <p>
-      <em>Hier finden Sie hilfreiche Links, Video-Tutorials und Anweisungen für die Kontaktaufnahme mit dem Support</em>
+      <em>Hilfreiche Links, Video-Tutorials und Anweisungen zur Kontaktaufnahme mit dem Support</em>
    </p>
 </td>
 </table>
 
 >[!MORELIKETHIS]
 >
-> * [[!DNL Adobe Commerce] 2.4-Benutzerhandbuch](https://experienceleague.adobe.com/de/docs/commerce-admin/user-guides/home) - Händlerorientierte Dokumentation für [!DNL Adobe Commerce] und [!DNL Magento Open Source]
-> * [[!DNL Adobe Commerce] 2.4-Benutzerhandbuch](https://experienceleague.adobe.com/de/docs/commerce-admin/user-guides/home) - Entwicklerorientierte Dokumentation zum Erstellen und Anpassen von [!DNL Adobe Commerce] oder [!DNL Magento Open Source]
-> * [Versionshinweise](release-notes.md) - Erfahren Sie mehr über bevorstehende Versionen, Produktdetails und darüber, welche Adobe Commerce-Versionen die [!DNL Payment Services] unterstützen
-> * [Hilfezentrum](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/overview) - Suchen Sie in der Wissensdatenbank nach [!DNL Payment Services] Artikeln zur Fehlerbehebung
-> * [Support-Tickets](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) - Commerce-Kunden können ein Ticket einreichen, um zusätzliche Hilfe zu erhalten
+> * [[!DNL Adobe Commerce] 2.4 Benutzerhandbuch](https://experienceleague.adobe.com/en/docs/commerce-admin/user-guides/home) - Auf Händler ausgerichtete Dokumentation für [!DNL Adobe Commerce] und [!DNL Magento Open Source]
+> * [[!DNL Adobe Commerce] 2.4-Benutzerhandbuch](https://experienceleague.adobe.com/en/docs/commerce-admin/user-guides/home) - Entwicklerorientierte Dokumentation zum Erstellen und Anpassen von [!DNL Adobe Commerce] oder [!DNL Magento Open Source]
+> * [Versionshinweise](release-notes.md) - Erfahren Sie mehr über bevorstehende Versionen, Produktdetails und darüber, welche Adobe Commerce-Versionen die Erweiterung [!DNL Payment Services] unterstützen
+> * [Hilfezentrum](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/overview) - Suchen Sie in der Wissensdatenbank nach [!DNL Payment Services]-bezogenen Artikeln zur Fehlerbehebung
+> * [Support-Tickets](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case): Commerce-Kunden können ein Ticket einreichen, um zusätzliche Hilfe zu erhalten
 
 ## Support
 
-Wenn Sie Informationen zu [!DNL Payment Services] benötigen oder Fragen haben, die in diesem Handbuch nicht behandelt werden, wenden Sie sich an Ihren [!DNL Payment Services] Vertriebsmitarbeiter oder verwenden Sie die Ressourcen in Ihrem [!DNL Payment Services] Home:
+Wenn Sie Informationen benötigen oder Fragen haben, die in diesem Handbuch nicht zu [!DNL Payment Services] behandelt werden, wenden Sie sich an Ihren [!DNL Payment Services]-Vertriebsmitarbeiter oder verwenden Sie die in Ihrer [!DNL Payment Services]-Startseite verfügbaren Ressourcen:
 
->[!VIDEO](https://video.tv.adobe.com/v/3448236?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/3447836)
 
-Siehe [Welche [!DNL Payment Services] Option ist die richtige für Sie?](compatibility.md#which-payment-services-option-is-right-for-you) Thema, um zu prüfen, welche [!DNL Payment Services] am besten für Sie geeignet ist.
+Siehe [Welche [!DNL Payment Services] Option ist für Sie geeignet?](compatibility.md#which-payment-services-option-is-right-for-you) Zu überprüfendes Thema, welche Option [!DNL Payment Services] für Sie am besten geeignet ist.

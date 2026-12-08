@@ -8,6 +8,12 @@ feature: Payments, Checkout, Configuration, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -27,162 +33,166 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '2458'
+source-wordcount: '2455'
 ht-degree: 0%
 ---
 # Zahlungsoptionen
 
 Mit [!DNL Adobe Commerce] und [!DNL Magento Open Source] [!DNL Payment Services] stehen Ihnen mehrere Zahlungsoptionen zur Verfügung.
 
-Sie können diese Zahlungsoptionen in &quot;[&quot; oder &#x200B;](payments-home.md) [&#x200B; Store-Konfiguration](configure-admin.md) konfigurieren (empfohlen für ältere Zahlungsoptionen oder eine Multi-Store-Einrichtung).
+Sie können diese Zahlungsoptionen in den [Privateinstellungen](payments-home.md) oder der [Store-Konfiguration](configure-admin.md) konfigurieren (empfohlen für veraltete Zahlungsoptionen oder eine Multi-Store-Einrichtung).
 
 Es gibt verschiedene Verhaltensweisen für jede Zahlungsmethode, je nachdem, wo Sie sich im Checkout-Prozess befinden:
 
 * Produktseite - Die Produktseite für ein Element
 * Mini-Warenkorb - Erhältlich beim Klicken auf das Warenkorb-Symbol, wenn ein Produkt zum Warenkorb hinzugefügt wurde
-* Warenkorb - Verfügbar beim Klicken auf _Warenkorb anzeigen und bearbeiten_ aus dem Miniwarenkorb
-* Checkout-Ansicht - Verfügbar beim Klicken auf _Zum Checkout_ aus dem Mini-Warenkorb oder Warenkorb
+* Warenkorb - Verfügbar nach Klick auf _Warenkorb anzeigen und bearbeiten_ aus dem Mini-Warenkorb
+* Checkout-Ansicht - verfügbar nach Klick auf _Gehen Sie vom Mini-Warenkorb oder Warenkorb zum Checkout_
 
 >[!IMPORTANT]
 >
->[!DNL Payment Services] Onboarding muss abgeschlossen sein, bevor Zahlungen verarbeitet werden können.
+>Das Onboarding von [!DNL Payment Services] muss abgeschlossen sein, bevor Zahlungen verarbeitet werden können.
 
-## Erlebnis „Standard“ im Vergleich zu „Erweiterte Zahlungen“
+## Erlebnis „Standard“ versus „Erweiterte Zahlungen“
 
-[!DNL Payment Services] bietet **Erweitert** (vollständig unterstützt) und **Standard** (Express-Checkout) Zahlungsoptionen und Onboarding-Flüsse, je nach dem Land, in dem Sie tätig sind.
+[!DNL Payment Services] bietet **Zahlungsoptionen für Fortgeschrittene** (vollständig unterstützt) und **Standard** (Express-Checkout) sowie Onboarding-Flüsse, je nach dem Land, in dem Sie tätig sind.
 
-* **Erweitert** - Alle verfügbaren [Zahlungsoptionen](../payment-services/payments-options.md) sind für aktuelle ([&#x200B; Länder) &#x200B;](compatibility.md#standard-vs-advanced-payment-services-experience). Um Live-Zahlungen während des Onboardings zu aktivieren, wählen Sie die Option [Erweitertes Onboarding](../payment-services/production.md#advanced-onboarding) aus.
+* **Erweitert** - Alle verfügbaren [Zahlungsoptionen](../payment-services/payments-options.md) sind für aktuelle [vollständig unterstützte Länder](compatibility.md#standard-vs-advanced-payment-services-experience) verfügbar. Wählen Sie während des Onboardings die Option [Erweitertes Onboarding](../payment-services/production.md#advanced-onboarding) aus, um Live-Zahlungen zu aktivieren.
 
-* **Standard** - Eine Untergruppe von Zahlungsoptionen (Express Checkout) - PayPal-Kredit- und Debitkarten - ist für andere verfügbare unterstützte Länder verfügbar. [Kreditkartenfelder](#credit-card-fields) und [Apple Pay](#apple-pay-button) sind für diese Onboarding-Option nicht verfügbar. Wählen Sie während des Onboardings die Option [Standard-Onboarding](../payment-services/production.md#standard-onboarding) aus, um Live-Zahlungen zu aktivieren.
+* **Standard** - Eine Untergruppe von Zahlungsoptionen (Express Checkout) - PayPal-Kredit- und Debitkarten - ist für andere verfügbare unterstützte Länder verfügbar. [Kreditkartenfelder](#credit-card-fields) und [Apple Pay](#apple-pay-button) sind für diese Onboarding-Option nicht verfügbar. Wählen Sie beim Onboarding die Option [Standard-Onboarding](../payment-services/production.md#standard-onboarding) aus, um Live-Zahlungen zu aktivieren.
 
-Informationen [&#x200B; Abschluss des Erweiterten Onboardings und des standardmäßigen Onboarding finden Sie  [!DNL Payment Services]  „Aktivieren für &#x200B;](../payment-services/production.md#complete-merchant-onboarding)&quot;.
+Informationen zum Abschließen des Erweiterten und Standard-Onboarding finden Sie unter [Aktivieren [!DNL Payment Services]  für die Produktion](../payment-services/production.md#complete-merchant-onboarding).
 
 ## [!UICONTROL Credit Card Fields]
 
-[!UICONTROL Credit Card Fields] bieten einen einfachen und sicheren Checkout für Kreditkarten- oder Debitkartenzahlungsmethoden. Wenn ein Käufer mit Kreditkartenfeldern auscheckt, gibt er seinen Namen, seine Rechnungsadresse und Kreditkarteninformationen ein, um seine Bestellung aufzugeben. Ihre Kundeninformationen werden während der Kaufsitzung sicher verwendet, um sie nahtlos durch den Checkout-Ablauf zu führen.
+[!UICONTROL Credit Card Fields] bietet einen einfachen und sicheren Checkout für Kreditkarten- oder Debitkartenzahlungsmethoden. Wenn ein Käufer mit Kreditkartenfeldern auscheckt, gibt er seinen Namen, seine Rechnungsadresse und Kreditkarteninformationen ein, um seine Bestellung aufzugeben. Ihre Kundeninformationen werden während der Kaufsitzung sicher verwendet, um sie nahtlos durch den Checkout-Ablauf zu führen.
 
-![Kreditkartenfelder beim Checkout](assets/credit-card-fields.png){width="500" zoomable="yes"}
+![Kreditkartenfelder an der Kasse](assets/credit-card-fields.png){width="500" zoomable="yes"}
 
 ## [!UICONTROL Digital Wallets]
 
-### [!DNL Fastlane]
+### Schaltfläche [!DNL Fastlane]
 
-[!DNL Fastlane] bietet eine schnelle, sichere und unkomplizierte Möglichkeit, online zu bezahlen. Während eines **Gast-Checkouts** können Sie Ihre Karte und Versanddetails sicher speichern, um in Zukunft noch schnellere Käufe zu ermöglichen.
+[!DNL Fastlane] bietet eine schnelle, sichere und unkomplizierte Möglichkeit, online zu bezahlen. Während eines **Gast-Checkouts** können Sie Ihre Karten- und Versanddetails sicher speichern, um in Zukunft noch schnellere Käufe zu ermöglichen.
+
+>[!NOTE]
+>
+> Die [Hyvä-Designs](hyva-themes.md#availability-and-limitations) oder [Hyvä-Checkout](hyva-checkout.md#availability-and-limitations)-Kompatibilitätsmodule unterstützen Fastlane nicht.
 
 * **Sofortiger Zugriff für verifizierte Käufer**: Erkennen Sie Millionen wiederkehrender Kunden und ermöglichen Sie nahtlose Zahlungen in Sekunden.
-* **Umsatz steigern**: Steigern Sie Ihre Konversions- und Autorisierungsraten durch abgeschlossene Käufe.
-* **Checkout beschleunigen**: Reduzieren Sie Reibungsverluste durch eine sichere, passwortlose Anmeldung.
+* **Umsatz steigern**: Erhöhen Sie Konversions- und Autorisierungsraten durch abgeschlossene Käufe.
+* **Checkout beschleunigen**: Vereinfachen Sie den Checkout-Prozess mit einer sicheren, passwortlosen Anmeldung.
 
-Wenn [!DNL Fastlane] aktiviert ist, ist die Option [!UICONTROL Credit Card Fields] standardmäßig deaktiviert.
+Wenn [!DNL Fastlane] aktiviert ist, deaktiviert das System standardmäßig die Option [!UICONTROL Credit Card Fields].
 
 >[!NOTE]
 >
 > In Sandbox-Instanzen zeigen Fastlane-Transaktionen in der Ansicht Transaktionsaktivität nicht die Lieferadresse an.
 
-Weitere Informationen finden [&#x200B; unter „Fastlane &#x200B;](https://www.paypal.com/us/fastlane){target=_blank} PayPal“.
+Siehe Thema [Fastlane von PayPal](https://www.paypal.com/us/fastlane){target=_blank} für weitere Informationen.
 
-### [!DNL Apple Pay]
+### Schaltfläche [!DNL Apple Pay]
 
-Mit [!DNL Apple Pay] können Händler ein sicheres, optimiertes Checkout-Erlebnis (für bis zu 99 Domains pro Händlerkonto) bereitstellen, das Konversionen steigern kann.
+Mit [!DNL Apple Pay] können Händler ein sicheres, optimiertes Checkout-Erlebnis (für bis zu 99 Domains pro Händlerkonto) bereitstellen, wodurch Konversionen erhöht werden können.
 
-* **Safari (macOS und iOS)** - Mit der [!DNL Apple Pay]-Schaltfläche werden gespeicherte Zahlungs-, Kontakt- und Versanddetails direkt vom Apple-Gerät des Kunden ausgefüllt, sowohl zu Beginn des Checkouts (Express) als auch auf der endgültigen Checkout-Seite.
-* **Chrome, Firefox und Microsoft Edge** - Käufer können [!DNL Apple Pay] sowohl während des **Express-Checkouts** als auch beim **letzten Checkout-Schritt** verwenden. Auf dem Desktop wird ein **QR-Code** angezeigt, sodass der Käufer die Zahlung auf dem Apple-Zahlungsblatt auf einer **iPhone** (iOS 18 oder höher) mit der Kamera-App abschließt, um den Geldbörsenfluss zu öffnen.
+* **Safari (macOS und iOS)** - Mit der Schaltfläche [!DNL Apple Pay] werden gespeicherte Zahlungs-, Kontakt- und Versanddetails direkt vom Apple-Gerät des Kunden ausgefüllt, und zwar sowohl zu Beginn des Checkouts (Express) als auch auf der endgültigen Checkout-Seite.
+* **Chrome, Firefox und Microsoft Edge** - Käufer können [!DNL Apple Pay] sowohl während des **Express-Checkouts** als auch beim **endgültigen Checkout-Schritt** verwenden. Auf dem Desktop wird ein **QR-Code** angezeigt, sodass der Erstkäufer die Zahlung auf dem Apple-Zahlungsblatt auf einem **iPhone** (iOS 18 oder höher) mit der Kamera-App abschließt, um den Brieftaschenfluss zu öffnen.
 
-Unter [Neue Funktionen in Wallet und  [!DNL Apple Pay]](https://developer.apple.com/videos/play/wwdc2024/10108/?time=35){target=_blank} (Apple Developer, WWDC24) finden Sie eine Übersicht über diesen Vorgang in Apple.
+Einen Überblick über diesen Fluss in Apple finden Sie unter [Neue Funktionen in der digitalen Brieftasche und [!DNL Apple Pay]](https://developer.apple.com/videos/play/wwdc2024/10108/?time=35){target=_blank} (Apple Developer, WWDC24).
 
 ![Apple-Pay-Schaltfläche im Mini-Warenkorb](assets/applepay-button.png){width="500" zoomable="yes"}
 
-Wenn diese Option aktiviert ist, wird die Schaltfläche [!DNL Apple Pay] auf der Produktseite, im Mini-Warenkorb, im Warenkorb und in den Checkout-Ansichten angezeigt. Sie können [!DNL Apple Pay] in der Store-Konfiguration oder auf der Startseite der Erweiterung konfigurieren.
+Wenn diese Option aktiviert ist, ist die Schaltfläche [!DNL Apple Pay] in den Ansichten „Produkt“, „Mini-Warenkorb“, „Warenkorb“ und „Checkout“ sichtbar. Sie können [!DNL Apple Pay] in der Store-Konfiguration oder auf der Startseite der Erweiterung konfigurieren.
 
-Kunden können **einen einzelnen Warenkorb-Preisregel-(Coupon-)Code anwenden oder** der [!DNL Apple Pay] Express-Kasse entfernen.
+Kunden können während des [!DNL Apple Pay] Express-Checkouts **einen Code für eine einzelne Warenkorbpreisregel (Couponcode)** anwenden oder entfernen.
 
 >[!NOTE]
 >
-> Das Apple Pay Domain-Verifizierungszertifikat ist bereits im [!DNL Payment Services] enthalten. Vergewissern Sie sich, dass der Pfad `/.well-known/apple-developer-merchantid-domain-association` einen Antwort-Code 200 zurückgibt. Weitere [&#x200B; zum **Apple Pay Domain-Verifizierungszertifikat finden Sie in der &#x200B;](https://developer.paypal.com/docs/checkout/apm/apple-pay/#download-and-host-sandbox-domain-association-file)Entwicklerdokumentation zu PayPal für die Integration mit**.
+> Das Verifizierungszertifikat der Apple Pay-Domain ist bereits im Code [!DNL Payment Services] enthalten. Vergewissern Sie sich, dass der Pfad `/.well-known/apple-developer-merchantid-domain-association` den Antwort-Code 200 zurückgibt. Informationen zur Integration mit Apple Pay](https://developer.paypal.com/v5/apple-pay/integrate#download-and-host-sandbox-domain-association-file) finden Sie in der Entwicklerdokumentation zu [PayPal.
 
-Weitere Informationen finden [&#x200B; unter &#x200B;](configure-admin.md#apple-pay).
+Weitere Informationen zum Zertifikat **Apple Pay Domain-Überprüfung**.
+
+Weitere Informationen finden Sie unter [Einstellungen](configure-admin.md#apple-pay).
 
 #### Einschränkungen für [!DNL Apple Pay] Express
 
-**Werbe-Codes im [!DNL Apple Pay] Lohnbogen**
+**Werbe-Codes in der [!DNL Apple Pay]-Lohntabelle**
 
-* Die in der [!DNL Apple Pay] ausgewiesenen Werbungscodes gelten nur für den Eilzufluss. Sie werden nicht angewendet, wenn [!DNL Apple Pay] auf der standardmäßigen Kaufbestätigungsseite ausgewählt ist.
-* Pro [!DNL Apple Pay]-Lohnbogen kann nur **ein** Promotion-Code angewendet werden.
-* Es gibt keine [!DNL Apple Pay] Überprüfungsseite. Der Käufer schließt den Kauf direkt aus der Zahlungsliste ab.
-* Wenn der Käufer die [!DNL Apple Pay]-Lohntabelle schließt und erneut öffnet, wird der zuvor eingegebene Aktionscode nicht gespeichert. Nur der Rabattbetrag bleibt in den Summen erhalten.
+* Die in der Zahlungsliste [!DNL Apple Pay] angegebenen Werbe-Codes gelten nur für den Express-Fluss. Sie werden nicht angewendet, wenn [!DNL Apple Pay] auf der standardmäßigen Kaufbestätigungsseite ausgewählt ist.
+* Nur **ein** Aktionscode kann pro [!DNL Apple Pay] Lohnbogen angewendet werden.
+* Es gibt keine [!DNL Apple Pay]-Prüfungsseite. Der Käufer schließt den Kauf direkt aus der Zahlungsliste ab.
+* Wenn der Einkäufer die Zahlungsliste [!DNL Apple Pay] schließt und erneut öffnet, wird der zuvor eingegebene Aktionscode nicht gespeichert. Nur der Rabattbetrag bleibt in den Summen erhalten.
 
 **Nicht-Safari-Browser**
 
-* [!DNL Apple Pay] Schaltflächen werden auf Android-Geräten weder im Express- noch im standardmäßigen Checkout-Ablauf gerendert.
-* Bei **virtuellen Produkten** wird in der [!DNL Apple Pay] Zahlungsaufstellung weiterhin eine Lieferadresse angezeigt. Die Adresse wird als bestmögliche Schätzung der Rechnungsadresse für die Berechnung der Gesamtsummen verwendet, da Apple die Rechnungsadresse erst dann bereitstellt, wenn der Käufer die Zahlung autorisiert hat.
+* [!DNL Apple Pay] Schaltflächen werden auf Android-Geräten weder im Express- noch im Standard-Checkout-Fluss gerendert.
+* Für **virtuelle Produkte** werden auf dem Zahlungsbogen [!DNL Apple Pay] weiterhin Versandadressen angefordert. Die Adresse wird als bestmögliche Schätzung der Rechnungsadresse für die Berechnung der Gesamtsummen verwendet, da Apple die Rechnungsadresse erst dann bereitstellt, wenn der Käufer die Zahlung autorisiert hat.
 
-### [!DNL Google Pay]
+### Schaltfläche [!DNL Google Pay]
 
-Durch die Integration von [!DNL Google Pay] in Ihr Checkout-Erlebnis können Händler gespeicherte Zahlungs-, Kontakt- und Versandinformationen über das Google-Konto des Käufers erfassen und so einen bequemen, optimierten Checkout über unterstützte Browser und Apps hinweg bieten.
+Durch die Integration von [!DNL Google Pay] in Ihr Checkout-Erlebnis können Händler gespeicherte Zahlungs-, Kontakt- und Versandinformationen vom Google-Konto des Käufers erfassen und so einen bequemen, optimierten Checkout über unterstützte Browser und Apps hinweg bieten.
 
-[!DNL Google Pay] ist nur in bestimmten Ländern oder Regionen und auf bestimmten Geräten verfügbar. Weitere Informationen finden [[!DNL Google Pay]  unter &#x200B;](https://developer.paypal.com/docs/checkout/apm/google-pay/#link-googlepayintegration)Dokumentation).
+[!DNL Google Pay] ist nur in bestimmten Ländern oder Regionen und auf bestimmten Geräten verfügbar. Siehe [[!DNL Google Pay] Dokumentation](https://developer.paypal.com/v5/google-pay/integrate#link-googlepayintegration) für weitere Informationen.
 
 ![Google-Pay-Schaltfläche an der Kasse](assets/google-pay-button.png){width="500" zoomable="yes"}
 
-Wenn diese Option aktiviert ist, wird die Schaltfläche [!DNL Google Pay] auf der Produktseite, im Mini-Warenkorb, im Warenkorb und in den Checkout-Ansichten angezeigt. Weitere Informationen finden [&#x200B; unter &#x200B;](configure-admin.md).
+Wenn diese Option aktiviert ist, ist die Schaltfläche [!DNL Google Pay] in den Ansichten „Produkt“, „Mini-Warenkorb“, „Warenkorb“ und „Checkout“ sichtbar. Weitere Informationen finden Sie unter [Einstellungen](configure-admin.md).
 
-[!DNL Google Pay] **Express**-Checkout kann **Versandmethoden im Google-** anzeigen, einen optionalen **Überprüfungsschritt** (Konfigurieren **[Überprüfung überspringen](configure-admin.md#google-pay)**) unterstützen und während des Checkouts ein **Werbe-Code**-Feld einfügen.
+[!DNL Google Pay] **Der Express**-Checkout kann **Versandmethoden in der Google-Pay-Sheet** anzeigen, einen optionalen **Überprüfungsschritt** unterstützen (konfigurieren Sie **[Überprüfung überspringen](configure-admin.md#google-pay)**) und während des Checkouts ein **Werbe-Code**-Feld einfügen.
 
 >[!NOTE]
 >
-> Die [!DNL Google Pay]-API kann nur auf Websites in einem sicheren Kontext verwendet werden. Weitere Informationen finden [&#x200B; in &#x200B;](https://developers.google.com/pay/api/web/support/troubleshooting) Dokumentation zur Fehlerbehebung .
+> Die [!DNL Google Pay]-API kann nur auf Websites in einem sicheren Kontext verwendet werden. Weitere Informationen finden Sie in der Dokumentation zur Fehlerbehebung bei [](https://developers.google.com/pay/api/web/support/troubleshooting).
 
 #### Einschränkungen für [!DNL Google Pay] Express
 
-**Versand in der Lohnliste**
+**Versand im Lohnbogen**
 
-* Das **Shipping-in-Sheet**-Verhalten (Client-seitiger Versandrückruf) ist nur verfügbar, wenn **[!UICONTROL Skip Review]** in der [Google Pay-Konfiguration auf `Yes` gesetzt &#x200B;](configure-admin.md#google-pay).
+* Das **Verhalten beim Versand im Blatt** (Client-seitiger Versand-Callback) ist nur verfügbar, wenn **[!UICONTROL Skip Review]** in der [Google Pay-Konfiguration](configure-admin.md#google-pay) auf `Yes` festgelegt ist.
 
-**Werbe-Codes im [!DNL Google Pay] Lohnbogen**
+**Werbe-Codes in der [!DNL Google Pay]-Lohntabelle**
 
-* Die in der [!DNL Google Pay] ausgewiesenen Werbungscodes gelten nur für den Eilzufluss. Sie werden nicht angewendet, wenn [!DNL Google Pay] auf der standardmäßigen Kaufbestätigungsseite ausgewählt ist.
-* Nur **1**-Werbe-Code kann pro [!DNL Google Pay]-Lohnbogen angewendet werden, auch wenn Ihr Geschäft mehrere Coupons pro Bestellung zulässt. (Mehrere Coupons werden im Standardwarenkorb und im Checkout weiterhin unterstützt.)
+* Die in der Zahlungsliste [!DNL Google Pay] angegebenen Werbe-Codes gelten nur für den Express-Fluss. Sie werden nicht angewendet, wenn [!DNL Google Pay] auf der standardmäßigen Kaufbestätigungsseite ausgewählt ist.
+* Pro [!DNL Google Pay]-Zahlungsblatt kann nur ein **Promotion-Code angewendet werden, auch wenn Ihr Geschäft mehrere Coupons pro Bestellung zulässt.**(Mehrere Coupons werden im Standardwarenkorb und im Checkout weiterhin unterstützt.)
 * Werbecodes können nicht auf Geschenkkartenprodukte angewendet werden.
-* Das Feld Werbe-Code wird **auf Android-Geräten nicht unterstützt**.
-* Im [!DNL Google Pay]-Lohnbogen hinzugefügte Codes können nur aus dem Lohnbogen entfernt werden, nicht aber aus dem Commerce-Warenkorb.
-* Bei Adobe Commerce 2.4.4-2.4.6 kann es sein, dass die Rabattposition in der [!DNL Google Pay] aufgrund einer Plattformbeschränkung keinen Wert aufweist.
-* In Adobe Commerce 2.4.7 wird der Rabattwert möglicherweise aufgrund einer Plattformbegrenzung in der GraphQL-Antwort für einige Produkte (hauptsächlich herunterladbare Produkte) nicht in der [!DNL Google Pay]-Zahlungsliste angezeigt.
-* Wenn eine automatische [Warenkorb-Preisregel](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart) angewendet wird (z. B. „50 $ Rabatt bei Ausgaben über 200 $„), wird sie mit jedem Code kombiniert, den der Käufer in der Zahlungsliste anwendet. Die in der [!DNL Google Pay] ausgewiesenen Summen können daher von der Auftragszusammenfassung abweichen.
+* Das Feld für den Aktionscode wird auf Android-Geräten **nicht unterstützt.**
+* In der Zahlungsliste [!DNL Google Pay] hinzugefügte Codes können nur aus der Zahlungsliste entfernt werden, nicht aber aus der Commerce-Warenkorbseite.
+* In Adobe Commerce 2.4.4-2.4.6 zeigt die Rabattposition in der Zahlungsliste [!DNL Google Pay] aufgrund einer Plattformbegrenzung möglicherweise keinen Wert an.
+* In Adobe Commerce 2.4.7 wird der Rabattwert möglicherweise aufgrund einer Plattformbegrenzung in der GraphQL-Antwort für einige Produkte (hauptsächlich herunterladbare Produkte) nicht in der Zahlungsaufstellung von [!DNL Google Pay] angezeigt.
+* Wenn eine automatische [Warenkorb-Preisregel](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart) angewendet wird (z. B. &quot;$50 Rabatt bei Ausgaben über $200„), wird sie mit jedem Code kombiniert, den der Einkäufer in der Zahlungsliste anwendet. Die in der Zahlungsaufstellung [!DNL Google Pay] angezeigten Summen können daher von der Auftragszusammenfassung abweichen.
 
 ### [!DNL PayPal Payment Buttons]
 
-[!DNL PayPal payment buttons], die PayPal verwenden, um einen Kauf abzuschließen, speichert die Lieferadresse, Rechnungsadressen und Zahlungsdetails Ihres Käufers für die spätere Verwendung. Käufer können jede Zahlungsmethode verwenden, die zuvor von PayPal gespeichert oder angeboten wurde.
+Mit [!DNL PayPal payment buttons] können Kundinnen und Kunden über eine gespeicherte Zahlungsmethode oder eine andere Option PayPal-Angebote auschecken. PayPal kann seine Versand- und Rechnungsadressen sowie Zahlungsdetails für zukünftige Käufe speichern.
 
-![PayPal-Taste](assets/paypal-button.png){width="350" zoomable="yes"}
+![PayPal-Schaltfläche](assets/paypal-button.png){width="350" zoomable="yes"}
 
 Sie können [!UICONTROL PayPal payment buttons] in der Store-Konfiguration oder auf der [!DNL Payment Services]-Startseite konfigurieren.
 
-Erfahren Sie mehr über die Verfügbarkeit von Zahlungsmethoden nach Land in der [&#x200B; zu Zahlungsmethoden &#x200B;](https://developer.paypal.com/docs/checkout/payment-methods/).
+Erfahren Sie mehr über die Verfügbarkeit von Zahlungsmethoden nach Land in der [Dokumentation zu Zahlungsmethoden](https://developer.paypal.com/payment-methods) von PayPal.
 
-#### [!DNL PayPal]
+#### Schaltfläche [!DNL PayPal]
 
-Kunden können mit der PayPal-Schaltfläche bequem und sicher auschecken.
+Kunden können die PayPal-Schaltfläche verwenden, um mit Leichtigkeit und Sicherheit auszuchecken
 
-Die Schaltfläche &quot;[!DNL PayPal]&quot; ist auf der Produktseite sowie in den Ansichten „Mini-Warenkorb“, „Warenkorb“ und „Checkout“ sichtbar.
+Die Schaltfläche [!DNL PayPal] ist auf der Produktseite sowie in den Ansichten Mini-Warenkorb, Warenkorb und Checkout sichtbar.
 
 #### PayPal Express-Überprüfungsseite
 
-Ab [!DNL Payment Services] 2.17.0 können Händler eine optionale Händlerüberprüfungsseite für den PayPal Express-Checkout konfigurieren. Diese Seite ist vom PayPal-Zahlungsmodal getrennt und ermöglicht es Käufern, die endgültige Bestellsumme und die geltenden Bedingungen vor der Bestellung zu überprüfen.
+In [!DNL Payment Services] 2.17.0 oder höher können Händler eine optionale Händlerüberprüfungsseite für den PayPal Express-Checkout konfigurieren. Diese Seite ist vom PayPal-Zahlungsmodal getrennt und ermöglicht es Käufern, die endgültige Bestellsumme und die geltenden Bedingungen vor der Bestellung zu überprüfen.
 
-Verwenden Sie **[!UICONTROL Skip Review]** in [&#x200B; Konfiguration von PayPal-](configure-admin.md#paypal-payment-buttons), um diesen Schritt zu steuern:
+Verwenden Sie **[!UICONTROL Skip Review]** in der Konfiguration der [PayPal-Zahlungs-Schaltflächen](configure-admin.md#paypal-payment-buttons), um diesen Schritt zu steuern:
 
 * `No` - Der Käufer kehrt nach Abschluss des PayPal-Zahlungsmodals zur Händler-Überprüfungsseite zurück und bestätigt die Bestellung, bevor sie aufgegeben wird.
-* `Yes` - Die Seite für die Händlerüberprüfung wird übersprungen.
+* `Yes` - Die Seite mit der Händlerüberprüfung wird übersprungen.
 
-Die Einstellung der Überprüfungsseite ersetzt nicht die Verantwortung des Händlers, die geltenden gesetzlichen Anforderungen zu erfüllen. Die bestehende Einstellung für die Google-Pay-Review-Seite [&#128279;](configure-admin.md#google-pay) wird separat konfiguriert.
+Die Einstellung der Überprüfungsseite ersetzt nicht die Verantwortung des Händlers, die geltenden gesetzlichen Anforderungen zu erfüllen. Die bestehende Einstellung [Google Pay Review-Page](configure-admin.md#google-pay) wird separat konfiguriert.
 
-#### [!DNL Venmo]
+#### Schaltfläche [!DNL Venmo]
 
-Kunden können mit der Schaltfläche [Venmo](https://venmo.com/) auschecken.
-
-Die Schaltfläche &quot;[!DNL Venmo]&quot; ist auf der Produktseite sowie in den Ansichten „Mini-Warenkorb“, „Warenkorb“ und „Checkout“ sichtbar.
+Kunden können mit der Schaltfläche [Venmo](https://venmo.com/) auschecken, die auf der Produktseite, im Mini-Warenkorb, im Warenkorb und in der Checkout-Ansicht sichtbar ist.
 
 #### PayPal Debit- oder Kreditkarten-Button
 
@@ -192,31 +202,31 @@ Die Schaltfläche PayPal Debit oder Kreditkarte ist auf der Checkout-Seite sicht
 
 Diese Option kann verwendet werden, um Ihren Kunden eine Debit- oder Kreditkartenzahlungsoption mit einer PayPal-gehosteten Schaltfläche als Alternative zu einer Kreditkartenintegration anzuzeigen.
 
-#### [!DNL Pay Later]
+#### Schaltfläche [!DNL Pay Later]
 
-Bieten Sie Ihren Kunden kurzfristige, zinslose Zahlungen und andere Finanzierungsoptionen, damit sie jetzt kaufen und später mit der [!DNL Pay Later] bezahlen können.
+Bieten Sie Ihren Kunden kurzfristige, zinslose Zahlungen und andere Finanzierungsoptionen, damit sie jetzt kaufen und später mit der Schaltfläche [!DNL Pay Later] bezahlen können.
 
-Die Schaltfläche &quot;[!DNL Pay Later]&quot; ist auf der Produktseite sowie in den Ansichten „Mini-Warenkorb“, „Warenkorb“ und „Checkout“ sichtbar.
+Die Schaltfläche [!DNL Pay Later] ist auf der Produktseite sowie in den Ansichten Mini-Warenkorb, Warenkorb und Checkout sichtbar.
 
-Weitere Informationen zu den [Pay Later-Angeboten](https://developer.paypal.com/docs/checkout/pay-later/us/) finden Sie in der PayPal-Entwicklerdokumentation. Wählen Sie **Dropdown-Menü „Land** oder Region“ eine gewünschte Region aus.
+Weitere Informationen zu den Angeboten für [Pay Later](https://developer.paypal.com/pay-later/overview#us) finden Sie in der Dokumentation für PayPal-Entwickler. Wählen Sie über das Dropdown-Menü **Land oder Region** eine Region aus, die Sie interessieren könnte.
 
-Erfahren Sie, wie Sie [!DNL Pay Later]-Messaging deaktivieren oder aktivieren, indem Sie die Konfiguration [Einstellungen](configure-admin.md#paypal-payment-buttons) aktualisieren.
+Erfahren Sie, wie Sie die [!DNL Pay Later]-Nachrichten deaktivieren oder aktivieren, indem Sie die [Einstellungen](configure-admin.md#paypal-payment-buttons)-Konfiguration aktualisieren.
 
 ##### Optional. Konfigurieren von Pay Later Messaging
 
-**Messaging konfigurieren** für [Später bezahlen](configure-admin.md#paypal-payment-buttons) ermöglicht es Händlern, die Standardstile für diese Zahlungsoption zu ändern. Wenn Sie **[!UICONTROL Display Pay Later Message]** in Ihrer Konfiguration [Einstellungen](configure-admin.md#paypal-payment-buttons) auf `Yes` setzen, wird eine **[!UICONTROL Configure Messaging]** modale Schaltfläche angezeigt, über die Sie die Stile für die **[!UICONTROL PayPal Pay Later messaging]** festlegen können.
+**Nachrichten konfigurieren** für [Später bezahlen](configure-admin.md#paypal-payment-buttons) ermöglicht Händlern, die Standardstile für diese Zahlungsoption zu ändern. Wenn Sie **[!UICONTROL Display Pay Later Message]** in Ihrer [Einstellungen](configure-admin.md#paypal-payment-buttons)-Konfiguration auf `Yes` setzen, wird eine modale Schaltfläche **[!UICONTROL Configure Messaging]** angezeigt, damit Sie die Stile für die **[!UICONTROL PayPal Pay Later messaging]** festlegen können.
 
 ![Spätere Nachrichten bezahlen](assets/pay-later-messaging.png){width="500" zoomable="yes"}
 
 ### Server-seitige Versandrückrufe für PayPal-Zahlungsschaltflächen
 
-Die Zahlungsmethoden PayPal, Pay Later und Venmo verwenden einen [Server-seitigen Versandrückruf](https://developer.paypal.com/docs/multiparty/checkout/standard/customize/shipping-module/) mit dem PayPal direkt mit Ihrer Commerce-Instanz kommunizieren kann, um Versandoptionen abzurufen und Gesamtsummen in Echtzeit zu berechnen.
+Die Zahlungsmethoden PayPal, Pay Later und Venmo verwenden einen [Server-seitigen Versand-Callback](https://developer.paypal.com/platforms/checkout/standard/customize/shipping-module), der es PayPal ermöglicht, direkt mit Ihrer Commerce-Instanz zu kommunizieren, um Versandoptionen abzurufen und Gesamtsummen in Echtzeit zu berechnen.
 
-Da Versandkosten und Steuern dynamisch über Callbacks berechnet werden, sieht der Käufer aktualisierte Versandoptionen und -summen direkt im Zahlungsmodal PayPal oder Venmo. Für den PayPal Express-Checkout ist die optionale [Händler-Überprüfungsseite](#paypal-express-review-page) ein separater Schritt nach dem PayPal-Zahlungsmodal, das von **[!UICONTROL Skip Review]** gesteuert wird.
+Da Versandkosten und Steuern dynamisch über Callbacks berechnet werden, sieht der Käufer aktualisierte Versandoptionen und -summen direkt im Zahlungsmodal PayPal oder Venmo. Für den PayPal Express-Checkout ist die optionale Seite [Händlerbewertung](#paypal-express-review-page) ein separater Schritt nach dem PayPal-Zahlungsmodal, das von **[!UICONTROL Skip Review]** gesteuert wird.
 
 >[!NOTE]
 >
->Der Callback-Endpunkt muss öffentlich verfügbar sein und innerhalb von 5 Sekunden antworten. Wenn die Antwortzeit diese Grenze überschreitet, zeigt PayPal eine Fehlermeldung im Popup an. Informationen [&#x200B; Testen dieser Zahlungsmethoden vor Ort finden &#x200B;](test-validate.md#test-on-local-development-environments) unter „Testen lokaler Entwicklungsumgebungen“.
+>Der Callback-Endpunkt muss öffentlich verfügbar sein und innerhalb von 5 Sekunden antworten. Wenn die Antwortzeit diese Grenze überschreitet, zeigt PayPal eine Fehlermeldung im Popup an. Informationen zum lokalen Testen dieser Zahlungsmethoden finden Sie unter [Testen in lokalen Entwicklungsumgebungen](test-validate.md#test-on-local-development-environments).
 
 ### Nur PayPal-Zahlungs-Buttons verwenden
 
@@ -224,22 +234,22 @@ Um Ihren Shop schnell in den Produktionsmodus zu versetzen, können Sie _nur_ Pa
 
 Auf diese Weise können Sie:
 
-* Bieten Sie verschiedene Zahlungsoptionen für Ihre Kunden, einschließlich Venmo und PayPal-Zahlungsschaltflächen, mit der Option, PayPal-gehostete Kartenfelder zu deaktivieren und einen vorhandenen Kreditkartenanbieter zu verwenden.
+* Bieten Sie verschiedene Zahlungsoptionen, einschließlich Venmo und PayPal-Buttons, mit der Option, PayPal-gehostete Kartenfelder zu deaktivieren und einen vorhandenen Kreditkartenanbieter zu verwenden.
 * Nutzen Sie Ihren bestehenden Kreditkartenanbieter für Kreditkartenzahlungen und nutzen Sie gleichzeitig die anderen Zahlungsoptionen von PayPal.
 * Verwenden Sie die Zahlungs-Buttons von PayPal in Regionen, in denen PayPal keine Kreditkarten als Zahlungsoption unterstützt.
 
-So **Zahlungen mit _nur_ PayPal-Zahlungs-Schaltflächen (_nicht_ PayPal-Kreditkartenzahlungsoption) erfasst**:
+So erfassen Sie **Zahlungen nur mit _den_ PayPal-Zahlungs-Schaltflächen (_nicht_ die PayPal-Kreditkartenzahlungsoption)**:
 
-1. Stellen Sie sicher, dass sich Ihr Store [im Produktionsmodus) &#x200B;](configure-admin.md#general-configuration).
-1. [Konfigurieren Sie die gewünschten PayPal-Zahlungs-Schaltflächen](configure-admin.md#paypal-payment-buttons) in den Einstellungen.
-1. Deaktivieren __ die Option **[[!UICONTROL Show PayPal Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)** im Abschnitt _[!UICONTROL Payment buttons]_.
+1. Stellen Sie sicher, dass sich Ihr Store [ im Produktionsmodus befindet](configure-admin.md#general-configuration).
+1. [Konfigurieren Sie die gewünschten PayPal-Zahlungs-Buttons](configure-admin.md#paypal-payment-buttons) in den Einstellungen.
+1. _Deaktivieren_ der Option **[[!UICONTROL Show PayPal Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)** im Abschnitt _[!UICONTROL Payment buttons]_.
 
-So **Sie Zahlungen mit Ihrem vorhandenen Kreditkartenanbieter _und_ PayPal-Zahlungs-Schaltflächen**:
+So erfassen Sie **Zahlungen mit Ihrem vorhandenen Kreditkartenanbieter _und_ PayPal-Zahlungsschaltflächen**:
 
-1. Stellen Sie sicher, dass sich Ihr Store [im Produktionsmodus) &#x200B;](configure-admin.md#general-configuration).
-1. [Konfigurieren Sie die gewünschten PayPal-Zahlungsschaltflächen](configure-admin.md#paypal-payment-buttons).
-1. Deaktivieren __ die Option **[[!UICONTROL PayPal Show Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)** im Abschnitt _[!UICONTROL Payment buttons]_.
-1. Deaktivieren __ die Option **[[!UICONTROL Show on checkout page]](configure-admin.md#credit-card-fields)** im Abschnitt _[!UICONTROL Credit card fields]_&#x200B;und verwenden Sie Ihr [vorhandenes Kreditkartenkonto](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/payments/payments#payments).
+1. Stellen Sie sicher, dass sich Ihr Store [ im Produktionsmodus befindet](configure-admin.md#general-configuration).
+1. [Konfigurieren der gewünschten PayPal-Zahlungs-Buttons](configure-admin.md#paypal-payment-buttons).
+1. _Deaktivieren_ der Option **[[!UICONTROL PayPal Show Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)** im Abschnitt _[!UICONTROL Payment buttons]_.
+1. _Deaktivieren_ Sie die Option **[[!UICONTROL Show on checkout page]](configure-admin.md#credit-card-fields)** im Abschnitt _[!UICONTROL Credit card fields]_und verwenden Sie Ihr [vorhandenes Kreditkartenanbieter-Konto](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/payments/payments#payments).
 
 ## Lokale Zahlungsmethoden
 
@@ -258,7 +268,7 @@ Zu den verfügbaren LPMs gehören:
 
 LPMs werden Kunden basierend auf ihrer Rechnungsadresse und der Basiswährung ihrer Website angezeigt. Eine Zahlungsmethode wird nur angezeigt, wenn beide Bedingungen den Anforderungen der Zahlungsmethode entsprechen.
 
-Weitere [&#x200B; finden Sie unter &#x200B;](configure-admin.md#local-payment-methods) lokaler Zahlungsmethoden .
+Weitere Informationen finden Sie unter Konfiguration von [lokalen Zahlungsmethoden](configure-admin.md#local-payment-methods).
 
 ## Express-Checkout-Schaltflächen
 
@@ -268,7 +278,7 @@ Nach der Aktivierung werden die Express-Checkout-Schaltflächen zu Beginn des Ch
 
 Um die Express-Checkout-Schaltflächen zu aktivieren, konfigurieren Sie jede Zahlungsmethode einzeln:
 
-* **PayPal und Pay Later**: Aktivieren Sie **[!UICONTROL Show buttons at start of checkout]** in den [PayPal-](configure-admin.md#paypal-payment-buttons).
+* **PayPal und Später bezahlen**: Aktivieren Sie **[!UICONTROL Show buttons at start of checkout]** in den Einstellungen für [PayPal-Zahlungsschaltflächen](configure-admin.md#paypal-payment-buttons).
 
 * **Apple Pay**: Aktivieren Sie **[!UICONTROL Show Apple Pay at start of checkout]** in den Einstellungen für [Apple Pay](configure-admin.md#apple-pay).
 
@@ -276,11 +286,11 @@ Um die Express-Checkout-Schaltflächen zu aktivieren, konfigurieren Sie jede Zah
 
 >[!NOTE]
 >
->Die Verfügbarkeit der Zahlungsmethode hängt vom Standort des Käufers ab. Verwenden Sie für Sandbox-Tests [&#x200B; Konfiguration „Land des Käufers](sandbox.md#buyers-country), um verschiedene Regionen zu simulieren. Zum Beispiel ist Venmo nur in den USA verfügbar. Pay Later ist in den USA und Großbritannien verfügbar.
+>Die Verfügbarkeit der Zahlungsmethode hängt vom Standort des Käufers ab. Um verschiedene Regionen für Sandbox-Tests zu simulieren, verwenden Sie die Konfiguration [Land des Käufers](sandbox.md#buyers-country). Zum Beispiel ist Venmo nur in den USA verfügbar. Pay Later ist in den USA und Großbritannien verfügbar.
 
 ## Checkout-Optionen
 
-Mit [!DNL Payment Services] können Sie das Checkout-Erlebnis für Adobe Commerce so konfigurieren, dass es den Vorlieben und Verhaltensweisen Ihrer Kundinnen und Kunden am besten entspricht. Funktionen wie Kreditkarten [Vaulting](vaulting.md) und Autovermietung gewährleisten eine nahtlose, unkomplizierte Transaktion für Ihre Kunden.
+Konfigurieren Sie das Adobe Commerce-Kassenerlebnis mit [!DNL Payment Services], damit es mit der Zahlungsweise Ihrer Kunden übereinstimmt. Funktionen wie Kreditkarten-[Vault](vaulting.md) und automatische Bestellabwicklung gewährleisten eine nahtlose, unkomplizierte Transaktion für Ihre Kunden.
 
 Mit Adobe Commerce und Magento Open Source [!DNL Payment Services] stehen Ihnen mehrere Checkout-Erlebnisse zur Verfügung. Es gibt verschiedene Verhaltensweisen für jede Zahlungsmethode, je nachdem, wo Sie sich im Checkout-Prozess befinden:
 
@@ -290,14 +300,14 @@ Mit Adobe Commerce und Magento Open Source [!DNL Payment Services] stehen Ihnen 
 
 * Warenkorb - Verfügbar beim Klicken auf „Anzeigen“ und „Warenkorb bearbeiten“ im Mini-Warenkorb
 
-* Checkout-Ansicht - Verfügbar beim Klicken auf „Weiter zum Checkout“ aus dem Mini-Warenkorb oder Warenkorb
+* Checkout-Ansicht - Verfügbar nach Klick auf Zum Checkout aus dem Mini-Warenkorb oder Warenkorb
 
 ### Neuberechnung der Bestellung
 
-Wenn ein Kunde den PayPal-Checkout-Fluss über den Mini-Warenkorb, den Warenkorb oder die Produktseite aufruft, kann er die ausgewählte Lieferadresse im PayPal-Zahlungsmodal überprüfen. Nachdem der Kunde die Versandart ausgewählt hat, wird der Bestellbetrag neu berechnet und der Kunde kann die Versandkosten und -steuern sehen. Für den PayPal Express-Checkout können Kunden auf der optionalen [Händler-Überprüfungsseite](#paypal-express-review-page) die endgültigen Gesamtsummen und geltenden Geschäftsbedingungen überprüfen, bevor sie die Bestellung aufgeben.
+Wenn ein Kunde den PayPal-Checkout-Fluss über den Mini-Warenkorb, den Warenkorb oder die Produktseite aufruft, kann er die ausgewählte Lieferadresse im PayPal-Zahlungsmodal überprüfen. Nachdem der Kunde die Versandart ausgewählt hat, wird der Bestellbetrag neu berechnet und der Kunde kann die Versandkosten und -steuern sehen. Für den PayPal Express-Checkout können Kunden auf der optionalen [Händler-Überprüfungsseite](#paypal-express-review-page) den endgültigen Gesamtwert und die geltenden Geschäftsbedingungen überprüfen, bevor sie eine Bestellung aufgeben.
 
 Wenn ein Kunde den Checkout-Fluss über die Checkout-Seite betritt, ist das System bereits über die Lieferadresse und den endgültigen berechneten Betrag informiert und die Gesamtsummen werden entsprechend dargestellt.
 
-Steuerferien, Versandkosten und Umsatzsteuer können von Standort zu Standort stark variieren. Nachdem [!DNL Payment Services] die Lieferadresse und den Preis erhalten hat, berechnet es schnell alle anfallenden Kosten neu und zeigt sie in den letzten Phasen des Checkouts angemessen an.
+Steuerferien, Versandkosten und Umsatzsteuer können von Standort zu Standort stark variieren. Nachdem [!DNL Payment Services] die Versandadresse und den Preis erhalten hat, werden alle anwendbaren Kosten schnell neu berechnet und in den letzten Phasen des Checkouts angemessen angezeigt.
 
-Erfahren Sie mehr über die Verfügbarkeit von Zahlungsmethoden nach Land in [&#x200B; Dokumentation zu Zahlungsmethoden &#x200B;](https://developer.paypal.com/docs/checkout/payment-methods/){target=_blank} PayPal.
+Erfahren Sie mehr über die Verfügbarkeit von Zahlungsmethoden nach Land in der Dokumentation zu Zahlungsmethoden](https://developer.paypal.com/payment-methods){target=_blank} von [PayPal.
