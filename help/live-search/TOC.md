@@ -48,4 +48,4 @@ ht-degree: 7%
   - [Einstellungen](settings.md)
   - [Semantische Suche](semantic-search.md)
 - [Entwicklerdokumentation zu Storefront-Ereignissen](developer-documentation.md)
-- [Zurück zur Startseite von Commerce Services](https://experienceleague.adobe.com/en/docs/commerce/user-guides/home)
+- [Zurück zur Startseite von Commerce Services](https://experienceleague.adobe.com/de/docs/commerce/user-guides/home)
