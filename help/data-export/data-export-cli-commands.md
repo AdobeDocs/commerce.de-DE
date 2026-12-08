@@ -42,7 +42,7 @@ Mit dem CLI-Befehl `saas:resync` können Sie die Datensynchronisation für [!DNL
 Es wird von Adobe nicht empfohlen, den Befehl `saas:resync` regelmäßig zu verwenden. Typische Szenarien für die Verwendung des Befehls sind:
 
 - Erstsynchronisierung
-- Daten nach Änderung der [SaaS-Datenspeicher-ID](https://experienceleague.adobe.com/en/docs/commerce-admin/config/services/saas) mit einem neuen Datenbereich synchronisieren
+- Daten nach Änderung der [SaaS-Datenspeicher-ID](https://experienceleague.adobe.com/de/docs/commerce-admin/config/services/saas) mit einem neuen Datenbereich synchronisieren
 - Fehlerbehebung
 
 Überwachen von Synchronisierungsvorgängen in der Datei `var/log/saas-export.log`.
