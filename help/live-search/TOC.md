@@ -1,20 +1,18 @@
 ---
 user-guide-title: Handbuch zu [!DNL Live Search]
 breadcrumb-title: '[!DNL Live Search]'
-user-guide-description: Dieses Handbuch enthält detaillierte Anweisungen zur Verwendung von  [!DNL Live Search]  von Adobe Commerce.
+user-guide-description: Dieses Handbuch enthält detaillierte Anweisungen zur Verwendung von [!DNL Live Search] in Adobe Commerce.
 role: Admin
 feature: Services, Search
-source-git-commit: c09c161ca293b14918bd1ea3248978c12190584c
+source-git-commit: 70a28237d3c5b35e70f47002b7c1f3066f9c125d
 workflow-type: tm+mt
-source-wordcount: '105'
+source-wordcount: '104'
 ht-degree: 7%
-
 ---
-
 # [!DNL Live Search] für Commerce {#live-search}
 
-- [Was ist [!DNL Live Search]?](overview.md)
-- [Installieren von](install.md)
+- [Was ist  [!DNL Live Search]?](overview.md)
+- [Live Search installieren oder aktualisieren](install.md)
 - [Einrichten der Live-Suche](workspace.md)
 - [Grenzen und Beschränkungen](boundaries-limits.md)
 - [Best Practices](best-practice.md)
@@ -45,9 +43,9 @@ ht-degree: 7%
   - [Kategorie-Merchandising](category-merch.md)
   - [Verwalten von nicht vorrätigen Produkten](manage-out-of-stock-products.md)
   - [Indizierung](indexing.md)
-  - {hide-from-toc}[Suche nach Abgleich und Rangfolge](search-relevance-matching.md)
+  - {hide-from-toc}[Übereinstimmungen und Rangfolgen suchen](search-relevance-matching.md)
   - [GraphQL](graphql.md)
   - [Einstellungen](settings.md)
   - [Semantische Suche](semantic-search.md)
-- [Entwicklerhandbuch](https://developer.adobe.com/commerce/services/shared-services/storefront-events/)
-- [Zurück zur Startseite von Commerce Services](https://experienceleague.adobe.com/de/docs/commerce/user-guides/home)
+- [Entwicklerdokumentation zu Storefront-Ereignissen](developer-documentation.md)
+- [Zurück zur Startseite von Commerce Services](https://experienceleague.adobe.com/en/docs/commerce/user-guides/home)
