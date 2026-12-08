@@ -115,12 +115,12 @@ In der Berichtsansicht „Zahlungen“ können Sie die Datenquelle **[!UICONTROL
 
 ![Auswahl von Datenquellen](assets/datasource.png){width="300" zoomable="yes"}
 
-Wenn _[!UICONTROL Live]_die ausgewählte Datenquelle ist, können Berichtsinformationen für Stores im Produktionsmodus angezeigt werden. Wenn_[!UICONTROL Sandbox]_ die ausgewählte Datenquelle ist, können Sie die Berichtsinformationsspeicher im Sandbox-Modus sehen.
+Wenn _[!UICONTROL Live]_&#x200B;die ausgewählte Datenquelle ist, können Berichtsinformationen für Stores im Produktionsmodus angezeigt werden. Wenn&#x200B;_[!UICONTROL Sandbox]_ die ausgewählte Datenquelle ist, können Sie die Berichtsinformationsspeicher im Sandbox-Modus sehen.
 
 Die Auswahl von Datenquellen funktioniert wie folgt:
 
-* Wenn Sie keine Stores haben, die sich im Live-Modus befinden, ist für die Datenquellenauswahl standardmäßig _[!UICONTROL Sandbox]_eingestellt.
-* Wenn sich Stores (ein oder mehrere) im Live-Modus befinden, ist für die Datenquellenauswahl standardmäßig _[!UICONTROL Live]_eingestellt.
+* Wenn Sie keine Stores haben, die sich im Live-Modus befinden, ist für die Datenquellenauswahl standardmäßig _[!UICONTROL Sandbox]_&#x200B;eingestellt.
+* Wenn sich Stores (ein oder mehrere) im Live-Modus befinden, ist für die Datenquellenauswahl standardmäßig _[!UICONTROL Live]_&#x200B;eingestellt.
 * Berichtsexporte berücksichtigen immer die Auswahl der Datenquelle.
 
 So wählen Sie die Datenquelle für die Auswertung „Zahlungsstatus der Bestellung“ aus:

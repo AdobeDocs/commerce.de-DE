@@ -175,7 +175,7 @@ Die einzigen Daten, die zu Berichtszwecken exportiert und sortiert werden, sind 
 
 Obwohl die Neuindizierung standardmäßig im Modus `ON SAVE` erfolgt, wird empfohlen, die Indizierung im Modus `BY SCHEDULE` durchzuführen. Der `BY SCHEDULE`-Index wird nach einem Cron-Zeitplan von einer Minute ausgeführt, und alle geänderten Daten werden innerhalb von zwei Minuten nach einer Datenänderung in Ihrem Bestellstatusbericht angezeigt. Diese geplante Neuindizierung hilft Ihnen, die Belastung Ihres Geschäfts zu reduzieren, insbesondere wenn Sie eine große Menge an eingehenden Bestellungen haben, da sie nach einem Zeitplan erfolgt (nicht bei jeder Bestellung).
 
-Sie können den Indexmodus—`ON SAVE` oder `BY SCHEDULE`—[ im Administrator](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/index-management#change-the-index-mode) ändern.
+Sie können den Indexmodus—`ON SAVE` oder `BY SCHEDULE`—[&#x200B; im Administrator](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/index-management#change-the-index-mode) ändern.
 
 Informationen zum Konfigurieren des Datenexports finden Sie unter [Befehlszeilenkonfiguration](configure-cli.md#configure-data-export).
 
@@ -185,18 +185,18 @@ In der Berichtsansicht zum Status der Bestellzahlung können Sie die Datenquelle
 
 ![Auswahl von Datenquellen](assets/datasource.png){width="300" zoomable="yes"}
 
-Wenn _[!UICONTROL Live]_die ausgewählte Datenquelle ist, können Sie Berichtsinformationen für Ihre Stores anzeigen, die [!DNL Payment Services] im Produktionsmodus verwenden. Wenn_[!UICONTROL Sandbox]_ die ausgewählte Datenquelle ist, können Berichtsinformationen für den Sandbox-Modus angezeigt werden.
+Wenn _[!UICONTROL Live]_&#x200B;die ausgewählte Datenquelle ist, können Sie Berichtsinformationen für Ihre Stores anzeigen, die [!DNL Payment Services] im Produktionsmodus verwenden. Wenn&#x200B;_[!UICONTROL Sandbox]_ die ausgewählte Datenquelle ist, können Berichtsinformationen für den Sandbox-Modus angezeigt werden.
 
 Die Auswahl von Datenquellen funktioniert wie folgt:
 
-* Wenn Sie keine Stores haben, die [!DNL Payment Services] im Live-Modus verwenden, ist für die Datenquellenauswahl standardmäßig _[!UICONTROL Sandbox]_eingestellt.
-* Wenn Sie Stores (einen oder mehrere) haben, die [!DNL Payment Services] im Live-Modus verwenden, ist für die Datenquellenauswahl standardmäßig _[!UICONTROL Live]_eingestellt.
+* Wenn Sie keine Stores haben, die [!DNL Payment Services] im Live-Modus verwenden, ist für die Datenquellenauswahl standardmäßig _[!UICONTROL Sandbox]_&#x200B;eingestellt.
+* Wenn Sie Stores (einen oder mehrere) haben, die [!DNL Payment Services] im Live-Modus verwenden, ist für die Datenquellenauswahl standardmäßig _[!UICONTROL Live]_&#x200B;eingestellt.
 * Berichtsexporte berücksichtigen immer die Auswahl der Datenquelle.
 
 Datenquelle für Ihren Bericht [!UICONTROL Order Payment Status] auswählen:
 
 1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > **[!UICONTROL Orders]** > **[!UICONTROL View Report]**.
-1. Klicken Sie auf den Auswahlfilter _[!UICONTROL Data source]_und wählen Sie **[!UICONTROL Live]**oder **[!UICONTROL Sandbox]**aus.
+1. Klicken Sie auf den Auswahlfilter _[!UICONTROL Data source]_&#x200B;und wählen Sie **[!UICONTROL Live]**&#x200B;oder **[!UICONTROL Sandbox]**&#x200B;aus.
 
    Die Berichtsergebnisse werden basierend auf der ausgewählten Datenquelle neu generiert.
 
@@ -216,7 +216,7 @@ In der Berichtsansicht zum Status der Bestellzahlung können Sie die anzuzeigend
 1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Orders]_>**[!UICONTROL View Report]**.
 1. Klicken Sie auf die Auswahl **[!UICONTROL Filter]**.
 1. Schalten Sie die _Zahlungsstatus_-Optionen ein, um Berichtsergebnisse nur für ausgewählte Zahlungsstatus anzuzeigen.
-1. Berichtsergebnisse innerhalb eines Bereichs für Bestellbeträge anzeigen, indem Sie einen _[!UICONTROL Min Order Amount]_oder _[!UICONTROL Max Order Amount_] eingeben.
+1. Berichtsergebnisse innerhalb eines Bereichs für Bestellbeträge anzeigen, indem Sie einen _[!UICONTROL Min Order Amount]_&#x200B;oder _[!UICONTROL Max Order Amount_] eingeben.
 1. Klicken Sie auf **[!UICONTROL Hide filters]**, um den Filter auszublenden.
 
 ### Spalten ein- und ausblenden
@@ -249,7 +249,7 @@ Die Spalte Erstattungsstatus zeigt den aktuellen Status für jede Erstattung an.
 
 ### Berichtsdaten aktualisieren
 
-Die Berichtsansicht zum Status der Bestellzahlung zeigt einen Zeitstempel _[!UICONTROL Last updated]_an, der das letzte Mal anzeigt, dass die Berichtsinformationen aktualisiert wurden. Standardmäßig werden die Berichtsdaten zum Status der Bestellzahlung alle drei Stunden automatisch aktualisiert.
+Die Berichtsansicht zum Status der Bestellzahlung zeigt einen Zeitstempel _[!UICONTROL Last updated]_&#x200B;an, der das letzte Mal anzeigt, dass die Berichtsinformationen aktualisiert wurden. Standardmäßig werden die Berichtsdaten zum Status der Bestellzahlung alle drei Stunden automatisch aktualisiert.
 
 Sie können auch manuell eine Aktualisierung der Berichtsdaten zum Status der Bestellzahlung erzwingen, um die aktuellsten Berichtsinformationen anzuzeigen.
 

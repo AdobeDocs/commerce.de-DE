@@ -66,7 +66,7 @@ Siehe [Was ist IC++?](https://www.paypal.com/us/brc/article/what-is-interchange-
 
 Um sich für die Verarbeitung auf Stufe 2 oder Stufe 3 zu qualifizieren, müssen die Händler die vorherigen Informationen übermitteln, obwohl es die Kartennetzwerke sind, die letztendlich bestimmen, für welche Stufe eine Transaktion bei der Verarbeitung qualifiziert ist.
 
-Weitere Informationen finden Sie in der Entwicklerdokumentation zu PayPal in den häufig gestellten Fragen zur Zahlungsabwicklung [](https://www.paypal.com/us/cshelp/article/ts2278?_ga=1.131773126.875104296.1712843492){target=_blank}.
+Weitere Informationen finden Sie in der Entwicklerdokumentation zu PayPal in den häufig gestellten Fragen zur Zahlungsabwicklung [&#128279;](https://www.paypal.com/us/cshelp/article/ts2278?_ga=1.131773126.875104296.1712843492){target=_blank}.
 
 Die Verarbeitung der Ebenen 2 und 3 ist für [!DNL Payment Services] Händler auf Store-Ebene standardmäßig deaktiviert.
 

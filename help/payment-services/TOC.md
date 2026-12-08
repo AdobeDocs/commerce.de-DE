@@ -21,7 +21,7 @@ ht-degree: 2%
 - [Versionshinweise](release-notes.md)
 - Onboarding [!DNL Payment Services] {#get-started}
   - [Onboarding - Übersicht](onboard.md)
-  - [ [!DNL Payment Services] -Erweiterung installieren](install.md)
+  - [&#x200B; [!DNL Payment Services] -Erweiterung installieren](install.md)
   - [Instanz verbinden](connect.md)
   - [Test-Sandbox einrichten](sandbox.md)
   - Hyvä-Implementierung {#hyva-implementation}

@@ -63,7 +63,7 @@ Sie können den Transaktionsbericht im CSV-Dateiformat herunterladen, um ihn in 
 
 Die Berichtsansicht „Transaktionen“ ist in der Ansicht „Transaktionen“ von Payment Services verfügbar. Es enthält alle verfügbaren Informationen über Transaktionen für Ihren Shop/Ihre Geschäfte.
 
-Wechseln Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Transactions]_>**[!UICONTROL View Report]**, um die detaillierte Berichtsansicht für tabellarische Transaktionen anzuzeigen. Von **[!UICONTROL Home]**können Sie auch **[!UICONTROL View Report]**unter **[!UICONTROL Transactions]**in [!DNL Adobe Commerce as a Cloud Service] und [!DNL Adobe Commerce Optimizer] auswählen.
+Wechseln Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Transactions]_>**[!UICONTROL View Report]**, um die detaillierte Berichtsansicht für tabellarische Transaktionen anzuzeigen. Von **[!UICONTROL Home]**&#x200B;können Sie auch **[!UICONTROL View Report]**&#x200B;unter **[!UICONTROL Transactions]**&#x200B;in [!DNL Adobe Commerce as a Cloud Service] und [!DNL Adobe Commerce Optimizer] auswählen.
 
 >[!BEGINTABS]
 
@@ -101,12 +101,12 @@ In der Berichtsansicht „Transaktionen“ können Sie die Datenquelle **[!UICON
 
 ![Auswahl von Datenquellen](assets/datasource.png){width="300" zoomable="yes"}
 
-Wenn _[!UICONTROL Live]_die ausgewählte Datenquelle ist, können Sie Berichtsinformationen für Ihre Stores anzeigen, die [!DNL Payment Services] im Produktionsmodus verwenden. Wenn_[!UICONTROL Sandbox]_ die ausgewählte Datenquelle ist, können Berichtsinformationen für Ihren Sandbox-Modus angezeigt werden.
+Wenn _[!UICONTROL Live]_&#x200B;die ausgewählte Datenquelle ist, können Sie Berichtsinformationen für Ihre Stores anzeigen, die [!DNL Payment Services] im Produktionsmodus verwenden. Wenn&#x200B;_[!UICONTROL Sandbox]_ die ausgewählte Datenquelle ist, können Berichtsinformationen für Ihren Sandbox-Modus angezeigt werden.
 
 Die Auswahl von Datenquellen funktioniert wie folgt:
 
-* Wenn Sie keine Stores haben, die [!DNL Payment Services] im Produktionsmodus verwenden, ist für die Datenquellenauswahl standardmäßig _[!UICONTROL Sandbox]_eingestellt.
-* Wenn Sie über Stores (einen oder mehrere) verfügen, die [!DNL Payment Services] im Produktionsmodus verwenden, ist für die Datenquellenauswahl standardmäßig _[!UICONTROL Live]_festgelegt.
+* Wenn Sie keine Stores haben, die [!DNL Payment Services] im Produktionsmodus verwenden, ist für die Datenquellenauswahl standardmäßig _[!UICONTROL Sandbox]_&#x200B;eingestellt.
+* Wenn Sie über Stores (einen oder mehrere) verfügen, die [!DNL Payment Services] im Produktionsmodus verwenden, ist für die Datenquellenauswahl standardmäßig _[!UICONTROL Live]_&#x200B;festgelegt.
 * Berichtsexporte berücksichtigen immer die Auswahl der Datenquelle.
 
 Datenquelle für Ihren Bericht [!UICONTROL Transactions] auswählen:
@@ -131,14 +131,14 @@ In der Berichtsansicht Transaktionen können Sie die anzuzeigenden Statusergebni
 
 1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Transactions]_>**[!UICONTROL View Report]**.
 1. Klicken Sie auf die Auswahl **[!UICONTROL Filter]**.
-1. Schalten Sie die _[!UICONTROL Transaction Result]_Optionen ein, um Berichtsergebnisse nur für ausgewählte Auftragstransaktionen anzuzeigen.
+1. Schalten Sie die _[!UICONTROL Transaction Result]_&#x200B;Optionen ein, um Berichtsergebnisse nur für ausgewählte Auftragstransaktionen anzuzeigen.
 1. Schalten Sie die _[!UICONTROL Payment Method]_-Optionen ein, um Berichtsergebnisse für den für die Transaktion verwendeten Zahlungstyp anzuzeigen.
 1. Schalten Sie die _[!UICONTROL Payment Detail]_-Optionen um, um zusätzliche Informationen für die verwendete Zahlungsart anzuzeigen, sofern verfügbar.
 1. Geben Sie einen _Min. Bestellbetrag_ oder _Max. Bestellbetrag_ ein, um die Berichtsergebnisse innerhalb dieses Bestellbetragsbereichs anzuzeigen.
-1. Eine _[!UICONTROL Order ID]_eingeben, um nach einer bestimmten Transaktion zu suchen.
+1. Eine _[!UICONTROL Order ID]_&#x200B;eingeben, um nach einer bestimmten Transaktion zu suchen.
 1. Einführung in _[!UICONTROL Card Last Four]_, um nach einer bestimmten Kredit- oder Debitkarte zu suchen.
-1. Geben Sie eine _[!UICONTROL Customer ID]_ein, um alle Transaktionen eines bestimmten Kunden anzuzeigen.
-1. Geben Sie _[!UICONTROL Customer Email]_ein, um Transaktionen für diese E-Mail zu filtern.
+1. Geben Sie eine _[!UICONTROL Customer ID]_&#x200B;ein, um alle Transaktionen eines bestimmten Kunden anzuzeigen.
+1. Geben Sie _[!UICONTROL Customer Email]_&#x200B;ein, um Transaktionen für diese E-Mail zu filtern.
 1. Klicken Sie auf **[!UICONTROL Hide filters]**, um den Filter auszublenden.
 
 ### Spalten ein- und ausblenden
@@ -153,7 +153,7 @@ Der Transaktionsbericht zeigt standardmäßig alle verfügbaren Informationsspal
 
 ### Berichtsdaten aktualisieren
 
-Die Berichtsansicht Transaktionen zeigt einen Zeitstempel _[!UICONTROL Last updated]_an, der das letzte Mal anzeigt, dass die Berichtsinformationen aktualisiert wurden. Standardmäßig werden die Daten des Transaktionsberichts alle drei Stunden automatisch aktualisiert.
+Die Berichtsansicht Transaktionen zeigt einen Zeitstempel _[!UICONTROL Last updated]_&#x200B;an, der das letzte Mal anzeigt, dass die Berichtsinformationen aktualisiert wurden. Standardmäßig werden die Daten des Transaktionsberichts alle drei Stunden automatisch aktualisiert.
 
 Sie können auch manuell eine Aktualisierung der Berichtsdaten erzwingen, um die aktuellsten Berichtsinformationen anzuzeigen.
 
@@ -186,7 +186,7 @@ Transaktionsberichte enthalten die folgenden Informationen.
 | [!UICONTROL Payment Detail] | Enthält zusätzliche Informationen zur Art der Zahlung, die für die Transaktion verwendet wird, sofern verfügbar. |
 | [!UICONTROL Card Last Four] | Letzte vier Stellen der für die Transaktion verwendeten Kredit- oder Debitkarten |
 | [!UICONTROL Result] | Das Ergebnis der Transaktion—*[!UICONTROL OK]* (erfolgreiche Transaktion), *[!UICONTROL Rejected by Payment Provider]* (von PayPal abgelehnt), *[!UICONTROL Rejected by Bank]* (von der Bank, die die Karte ausgegeben hat, abgelehnt) |
-| [!UICONTROL Response Code] | Fehler-Code, der den Ablehnungsgrund vom Zahlungsanbieter oder von der Bank angibt. Siehe Liste möglicher Antwort-Codes und Beschreibungen für den Status [`Rejected by Bank` ](https://developer.paypal.com/api/orders/v2/definitions/processor_response) und den Status [`Rejected by Payment Provider`](https://developer.paypal.com/api/orders/v2/error-messages). |
+| [!UICONTROL Response Code] | Fehler-Code, der den Ablehnungsgrund vom Zahlungsanbieter oder von der Bank angibt. Siehe Liste möglicher Antwort-Codes und Beschreibungen für den Status [`Rejected by Bank` &#x200B;](https://developer.paypal.com/api/orders/v2/definitions/processor_response) und den Status [`Rejected by Payment Provider`](https://developer.paypal.com/api/orders/v2/error-messages). |
 | [!UICONTROL AVS Code] | Adressverifizierungs-Service-Code; die Antwortinformationen des Prozessors für Zahlungsanfragen. Siehe [Liste möglicher Codes und Beschreibungen](https://developer.paypal.com/api/orders/v2/definitions/processor_response) für weitere Informationen. |
 | [!UICONTROL CVV Code] | Kartenprüfwert-Code für Kredit- und Debitkarten; siehe [Liste möglicher Codes und Beschreibungen](https://developer.paypal.com/api/orders/v2/definitions/processor_response) für weitere Informationen. |
 | [!UICONTROL Amount] | Bestellbetrag der Transaktion |

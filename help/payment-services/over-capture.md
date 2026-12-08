@@ -44,7 +44,7 @@ Vor der Aktivierung der Übererfassung:
 1. Erweitern Sie im linken Bereich **[!UICONTROL Sales]** und wählen Sie **[!UICONTROL Payment Methods]**.
 1. Select stellt die Website bereit, die mit der Store-Bereichsauswahl konfiguriert werden soll.
 1. Erweitern Sie den Abschnitt _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
-1. Erweitern Sie im Abschnitt _[!UICONTROL Payment Services]_den Abschnitt_[!UICONTROL General Configuration]_.
+1. Erweitern Sie im Abschnitt _[!UICONTROL Payment Services]_&#x200B;den Abschnitt&#x200B;_[!UICONTROL General Configuration]_.
 1. **[!UICONTROL Over Capture Enabled]** auf `Yes` setzen.
 1. Klicken Sie auf **[!UICONTROL Save Config]**, um Ihre Änderungen zu speichern.
 1. Navigieren Sie zu **[!UICONTROL System]** > **[!UICONTROL Cache Management]** und klicken Sie dann auf **[!UICONTROL Flush Cache]**, um alle ungültigen Caches zu aktualisieren.

@@ -65,7 +65,7 @@ Wenn diese Felder leer sind, müssen Sie zunächst das globale Onboarding [absch
 
 ## Starten der Verbindung auf Website-Ebene
 
-1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Sales]**und wählen Sie **[!UICONTROL Payment Methods]**.
+1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Sales]**&#x200B;und wählen Sie **[!UICONTROL Payment Methods]**.
 1. Wechseln Sie in der Bereichsauswahl in der oberen linken Ecke von **[!UICONTROL Default Config]** zu der **[!UICONTROL Website]**, die Sie integrieren möchten.
 1. Klicken Sie auf **[!UICONTROL Connect different account]**.
 

@@ -110,7 +110,7 @@ Kunden können während des [!DNL Apple Pay] Express-Checkouts **einen Code für
 
 >[!NOTE]
 >
-> Das Verifizierungszertifikat der Apple Pay-Domain ist bereits im Code [!DNL Payment Services] enthalten. Vergewissern Sie sich, dass der Pfad `/.well-known/apple-developer-merchantid-domain-association` den Antwort-Code 200 zurückgibt. Informationen zur Integration mit Apple Pay](https://developer.paypal.com/v5/apple-pay/integrate#download-and-host-sandbox-domain-association-file) finden Sie in der Entwicklerdokumentation zu [PayPal.
+> Das Verifizierungszertifikat der Apple Pay-Domain ist bereits im Code [!DNL Payment Services] enthalten. Vergewissern Sie sich, dass der Pfad `/.well-known/apple-developer-merchantid-domain-association` den Antwort-Code 200 zurückgibt. Informationen zur Integration mit Apple Pay[&#128279;](https://developer.paypal.com/v5/apple-pay/integrate#download-and-host-sandbox-domain-association-file) finden Sie in der Entwicklerdokumentation zu PayPal.
 
 Weitere Informationen zum Zertifikat **Apple Pay Domain-Überprüfung**.
 
@@ -144,7 +144,7 @@ Wenn diese Option aktiviert ist, ist die Schaltfläche [!DNL Google Pay] in den 
 
 >[!NOTE]
 >
-> Die [!DNL Google Pay]-API kann nur auf Websites in einem sicheren Kontext verwendet werden. Weitere Informationen finden Sie in der Dokumentation zur Fehlerbehebung bei [](https://developers.google.com/pay/api/web/support/troubleshooting).
+> Die [!DNL Google Pay]-API kann nur auf Websites in einem sicheren Kontext verwendet werden. Weitere Informationen finden Sie in der Dokumentation zur Fehlerbehebung bei [&#128279;](https://developers.google.com/pay/api/web/support/troubleshooting).
 
 #### Einschränkungen für [!DNL Google Pay] Express
 
@@ -240,16 +240,16 @@ Auf diese Weise können Sie:
 
 So erfassen Sie **Zahlungen nur mit _den_ PayPal-Zahlungs-Schaltflächen (_nicht_ die PayPal-Kreditkartenzahlungsoption)**:
 
-1. Stellen Sie sicher, dass sich Ihr Store [ im Produktionsmodus befindet](configure-admin.md#general-configuration).
+1. Stellen Sie sicher, dass sich Ihr Store [&#x200B; im Produktionsmodus befindet](configure-admin.md#general-configuration).
 1. [Konfigurieren Sie die gewünschten PayPal-Zahlungs-Buttons](configure-admin.md#paypal-payment-buttons) in den Einstellungen.
 1. _Deaktivieren_ der Option **[[!UICONTROL Show PayPal Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)** im Abschnitt _[!UICONTROL Payment buttons]_.
 
 So erfassen Sie **Zahlungen mit Ihrem vorhandenen Kreditkartenanbieter _und_ PayPal-Zahlungsschaltflächen**:
 
-1. Stellen Sie sicher, dass sich Ihr Store [ im Produktionsmodus befindet](configure-admin.md#general-configuration).
+1. Stellen Sie sicher, dass sich Ihr Store [&#x200B; im Produktionsmodus befindet](configure-admin.md#general-configuration).
 1. [Konfigurieren der gewünschten PayPal-Zahlungs-Buttons](configure-admin.md#paypal-payment-buttons).
 1. _Deaktivieren_ der Option **[[!UICONTROL PayPal Show Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)** im Abschnitt _[!UICONTROL Payment buttons]_.
-1. _Deaktivieren_ Sie die Option **[[!UICONTROL Show on checkout page]](configure-admin.md#credit-card-fields)** im Abschnitt _[!UICONTROL Credit card fields]_und verwenden Sie Ihr [vorhandenes Kreditkartenanbieter-Konto](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/payments/payments#payments).
+1. _Deaktivieren_ Sie die Option **[[!UICONTROL Show on checkout page]](configure-admin.md#credit-card-fields)** im Abschnitt _[!UICONTROL Credit card fields]_&#x200B;und verwenden Sie Ihr [vorhandenes Kreditkartenanbieter-Konto](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/payments/payments#payments).
 
 ## Lokale Zahlungsmethoden
 
@@ -310,4 +310,4 @@ Wenn ein Kunde den Checkout-Fluss über die Checkout-Seite betritt, ist das Syst
 
 Steuerferien, Versandkosten und Umsatzsteuer können von Standort zu Standort stark variieren. Nachdem [!DNL Payment Services] die Versandadresse und den Preis erhalten hat, werden alle anwendbaren Kosten schnell neu berechnet und in den letzten Phasen des Checkouts angemessen angezeigt.
 
-Erfahren Sie mehr über die Verfügbarkeit von Zahlungsmethoden nach Land in der Dokumentation zu Zahlungsmethoden](https://developer.paypal.com/payment-methods){target=_blank} von [PayPal.
+Erfahren Sie mehr über die Verfügbarkeit von Zahlungsmethoden nach Land in der Dokumentation zu Zahlungsmethoden[&#128279;](https://developer.paypal.com/payment-methods){target=_blank} von PayPal.

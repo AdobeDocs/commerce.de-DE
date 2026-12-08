@@ -73,16 +73,16 @@ Da Signifyd einige Aktionen bei Ihren Bestellungen durchführt, muss die Erweite
 
 Diese Konfigurationsoptionen sind nicht mit den Zahlungsdiensten und der Signified-Integration kompatibel:
 
-* Wenn [!DNL Payment Services] mit der Zahlungsaktion _`Authorize` konfiguriert ist und_ Signifyd sich im Modus `PostAuth` befindet, wobei die Option _[!UICONTROL Decline Guarantees]_auf **gesetzt ist: Gutschrift erstellen**.
+* Wenn [!DNL Payment Services] mit der Zahlungsaktion _`Authorize` konfiguriert ist und_ Signifyd sich im Modus `PostAuth` befindet, wobei die Option _[!UICONTROL Decline Guarantees]_&#x200B;auf **gesetzt ist: Gutschrift erstellen**.
 
   Grund: [!DNL Payment Services] erstellt eine Autorisierungstransaktion, die Signifyd dann versucht, zurückzuerstatten.
 
 
-* [!DNL Payment Services] ist für die `Authorize and Capture` Zahlungsaktion _konfiguriert und_ Signifyd befindet sich im Modus `PostAuth`, wobei die Option _[!UICONTROL Decline Guarantees]_auf **gesetzt ist, um die Bestellung zu stornieren**.
+* [!DNL Payment Services] ist für die `Authorize and Capture` Zahlungsaktion _konfiguriert und_ Signifyd befindet sich im Modus `PostAuth`, wobei die Option _[!UICONTROL Decline Guarantees]_&#x200B;auf **gesetzt ist, um die Bestellung zu stornieren**.
 
   Grund: [!DNL Payment Services] erstellt eine Erfassungstransaktion, die Signifyd dann zu annullieren versucht.
 
 
 Weitere Informationen zum [Konfigurieren der Erweiterung](https://community.signifyd.com/support/s/article/magento-2-extension-install-guide?language=en_US#configuringmagento2extension) finden Sie in der SignifyID-Dokumentation.
 
-Weitere Informationen zu den Auftrags-Workflows ](https://community.signifyd.com/support/s/article/magento-2-extension-install-guide?language=en_US#howmagento2works) finden Sie in der SignifyID-Dokumentation [.
+Weitere Informationen zu den Auftrags-Workflows [&#128279;](https://community.signifyd.com/support/s/article/magento-2-extension-install-guide?language=en_US#howmagento2works) finden Sie in der SignifyID-Dokumentation .

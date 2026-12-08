@@ -279,7 +279,7 @@ _18. September 2025_
 
 [!BADGE Unterstützt]{type=Informative tooltip="Unterstützt"} Adobe Commerce-Versionen 2.4.4 und neuer
 
-![Problem behoben](../assets/fix.svg)<!-- PAY-6164 --> Jetzt verwendet [!DNL Payment Services] die Basiswährung für die verfügbaren Versandmethoden im Server-seitigen Versandrückruf (SSSC) ](https://developer.paypal.com/platforms/checkout/standard/customize/shipping-module) von [PayPal.
+![Problem behoben](../assets/fix.svg)<!-- PAY-6164 --> Jetzt verwendet [!DNL Payment Services] die Basiswährung für die verfügbaren Versandmethoden im Server-seitigen Versandrückruf (SSSC) [&#128279;](https://developer.paypal.com/platforms/checkout/standard/customize/shipping-module) von PayPal.
 
 ![Problem behoben](../assets/fix.svg)<!-- PAY-6267 --> Der Block **Versand an** ist auf der Kaufbestätigungsseite ausgeblendet, wenn **In-Store-Abholung (ISPU)** ausgewählt ist.
 
@@ -408,7 +408,7 @@ _13. September 2024_
 
 [!BADGE Unterstützt]{type=Informative tooltip="Unterstützt"} Adobe Commerce-Versionen 2.4.4 und neuer
 
-![Es wurde ein Problem mit dem Cache von SDK-Parametern bei der Verwendung mehrerer Bereiche in [!DNL Payment Services] behoben. ](../assets/fix.svg)<!-- PAY-5644 -->Die SDK-Konfiguration wird jetzt für jeden Bereich separat zwischengespeichert, anstatt unter einem einzigen Schlüssel. Dadurch wird sichergestellt, dass der Cache jedes Bereichs unabhängig invalidiert wird, was die Zuverlässigkeit bei der Verwaltung mehrerer Bereiche verbessert.
+![Es wurde ein Problem mit dem Cache von SDK-Parametern bei der Verwendung mehrerer Bereiche in [!DNL Payment Services] behoben. &#x200B;](../assets/fix.svg)<!-- PAY-5644 -->Die SDK-Konfiguration wird jetzt für jeden Bereich separat zwischengespeichert, anstatt unter einem einzigen Schlüssel. Dadurch wird sichergestellt, dass der Cache jedes Bereichs unabhängig invalidiert wird, was die Zuverlässigkeit bei der Verwaltung mehrerer Bereiche verbessert.
 
 ## v2.8.0
 
@@ -416,7 +416,7 @@ _13. September 2024_
 
 [!BADGE Unterstützt]{type=Informative tooltip="Unterstützt"} Adobe Commerce-Versionen 2.4.4 und neuer
 
-![Neu](../assets/new.svg)<!-- PAY-5499 --> [!DNL Payment Services] unterstützt jetzt das Senden von Tracking-Nummer-Informationen an PayPal, wenn eine [Tracking-Nummer ](track-shipment.md) in Adobe Commerce eingegeben wird.
+![Neu](../assets/new.svg)<!-- PAY-5499 --> [!DNL Payment Services] unterstützt jetzt das Senden von Tracking-Nummer-Informationen an PayPal, wenn eine [Tracking-Nummer &#x200B;](track-shipment.md) in Adobe Commerce eingegeben wird.
 
 ![Fehlerbehebung](../assets/fix.svg)<!-- PAY-5626 --> [!DNL Payment Services] hat den Anfrageprozess für die Händlerregistrierung optimiert, wenn Kundinnen und Kunden die Commerce-Kaufbestätigungsseite besuchen. Zuvor wurden für jede Zahlungsmethode separate Anfragen gestellt (gehostete Felder, Google Pay, Apple Pay und Smart Buttons). Diese Verbesserung reduziert die Anzahl der Aufrufe und verbessert die Leistung und Effizienz während des Checkout-Prozesses.
 
@@ -608,7 +608,7 @@ _10. März 2023_
 
 ![Fehlerkorrektur](../assets/fix.svg)<!-- Issue PAY-4205 --> Es wurde ein Problem behoben, das dazu führte, dass der angegebene Status der Versandadresse beim Checkout mit der Option [PayPal](payments-options.md#paypal-payment-buttons) durch den Status in den Standardsteuereinstellungen ersetzt wurde. Jetzt können Kunden ihre Bestellungen in einen anderen als den in den Steuereinstellungen des Händlers als Standard konfigurierten Status senden lassen.
 
-![Es wurde ein Problem behoben](../assets/fix.svg)<!-- Issue PAY-4202 -->, das Kundinnen und Kunden daran hinderte, mithilfe von Kartenvaulting einen Kauf abzuschließen oder eine Vault-Zahlungsmethode für einen Store [ mithilfe der Zahlungsaktion `Authorize and Capture` zu löschen](production.md#set-payment-services-as-payment-method). Zuvor trat der Fehler „Provider Vault ID nicht gefunden“ auf, wenn der Kunde versuchte, seine Vault-Kreditkarten zu verwenden oder zu ändern.
+![Es wurde ein Problem behoben](../assets/fix.svg)<!-- Issue PAY-4202 -->, das Kundinnen und Kunden daran hinderte, mithilfe von Kartenvaulting einen Kauf abzuschließen oder eine Vault-Zahlungsmethode für einen Store [&#x200B; mithilfe der Zahlungsaktion `Authorize and Capture` zu löschen](production.md#set-payment-services-as-payment-method). Zuvor trat der Fehler „Provider Vault ID nicht gefunden“ auf, wenn der Kunde versuchte, seine Vault-Kreditkarten zu verwenden oder zu ändern.
 
 ## v1.6.0
 
@@ -746,11 +746,11 @@ _31. März 2022_
 
 ![Problem behoben](../assets/fix.svg)<!-- Issue PAY-2742 --> Sie können jetzt verfügbare Zahlungsmethoden wie Venmo auf Store-Ansichtsebene aktivieren und deaktivieren. Zuvor konnten Sie nur Zahlungsmethoden pro Website konfigurieren.
 
-![Problem behoben](../assets/fix.svg)<!-- Issue PAY-2277 --> Sie können jetzt einzelne PayPal-Zahlungsschaltflächen [ selektiv aktivieren oder deaktivieren](configure-admin.md#paypal-payment-buttons).
+![Problem behoben](../assets/fix.svg)<!-- Issue PAY-2277 --> Sie können jetzt einzelne PayPal-Zahlungsschaltflächen [&#x200B; selektiv aktivieren oder deaktivieren](configure-admin.md#paypal-payment-buttons).
 
 ![Problem behoben](../assets/fix.svg)<!-- Issue PAY-2561 --> Zuvor entfernte Produkte werden nicht im Warenkorb auf der Seite _Prüfungsauftrag_ angezeigt.
 
-![Bekanntes Problem](../assets/bug.svg)<!-- Issue PAY-2842 --> Testen von Kreditkartentransaktionen [ kann bei der Verarbeitung von Zahlungen in einer Sandbox-Umgebung mit PayPal](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26825) fehlschlagen.
+![Bekanntes Problem](../assets/bug.svg)<!-- Issue PAY-2842 --> Testen von Kreditkartentransaktionen [&#x200B; kann bei der Verarbeitung von Zahlungen in einer Sandbox-Umgebung mit PayPal](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-26825) fehlschlagen.
 
 ## v1.0.0
 
@@ -758,7 +758,7 @@ _29. November 2021_
 
 [!BADGE Unterstützt]{type=Informative tooltip="Unterstützt"} Adobe Commerce-Versionen 2.4.0 und neuer
 
-![Neue ](../assets/new.svg)<!-- Issue PAY-2127 --> allgemeine Verfügbarkeitsversion—[[!DNL Payment Services]](https://commercemarketplace.adobe.com/magento-payment-services.html) wird jetzt von [!DNL Adobe Commerce] und [!DNL Magento Open Source] Versionen 2.4.0 bis 2.4.3-p1 unterstützt.
+![Neue &#x200B;](../assets/new.svg)<!-- Issue PAY-2127 --> allgemeine Verfügbarkeitsversion—[[!DNL Payment Services]](https://commercemarketplace.adobe.com/magento-payment-services.html) wird jetzt von [!DNL Adobe Commerce] und [!DNL Magento Open Source] Versionen 2.4.0 bis 2.4.3-p1 unterstützt.
 
 ![Neu](../assets/new.svg)<!-- Issue PAY-124 --> Die [!DNL Payment Services]-Erweiterung für [!DNL Adobe Commerce] und [!DNL Magento Open Source] kann entweder für [[!DNL Adobe Commerce] Cloud-Infrastrukturen](install.md#adobe-commerce-on-cloud-infrastructure) oder für [On-Premise](install.md#on-premises-and-other-configurations)-Instanzen installiert werden. Diese Methoden erfordern die Verwendung einer Befehlszeilenschnittstelle.
 

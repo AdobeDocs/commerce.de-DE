@@ -48,7 +48,7 @@ Diese Informationen sind für den Kundendienst, die Auftragsverwaltung und die o
 
 1. Erweitern Sie den Abschnitt _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
 
-1. Erweitern Sie im Abschnitt _[!UICONTROL Payment Services]_den Abschnitt_[!UICONTROL Line Items]_.
+1. Erweitern Sie im Abschnitt _[!UICONTROL Payment Services]_&#x200B;den Abschnitt&#x200B;_[!UICONTROL Line Items]_.
 
 1. Wählen Sie für **[!UICONTROL Line Items Enabled]** `Yes` aus, um (Standard) zu aktivieren, oder `No`, um Zeilenelemente zu deaktivieren.
 

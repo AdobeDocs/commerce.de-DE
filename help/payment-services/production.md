@@ -56,8 +56,8 @@ Nachdem Sie [Ihre Commerce-Services konfiguriert](connect.md#configure-commerce-
 
    Sie werden zum Bereich „Einstellungen“ in der Startansicht weitergeleitet, in dem die entsprechenden Optionen erweitert sind (**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Settings]_). Dort können Sie die [!DNL Payment Services] Optionen als [Zahlungsmethode](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods){target="_blank"} aktivieren.
 
-1. Legen Sie in _[!UICONTROL General Configuration]_**[!UICONTROL Enable]**auf `Yes` fest.
-1. Legen Sie **[!UICONTROL Payment Action]** sowohl für _[!UICONTROL Credit Card Fields]_als auch für_[!UICONTROL PayPal payment buttons]_ auf einen der folgenden Werte fest:
+1. Legen Sie in _[!UICONTROL General Configuration]_&#x200B;**[!UICONTROL Enable]**&#x200B;auf `Yes` fest.
+1. Legen Sie **[!UICONTROL Payment Action]** sowohl für _[!UICONTROL Credit Card Fields]_&#x200B;als auch für&#x200B;_[!UICONTROL PayPal payment buttons]_ auf einen der folgenden Werte fest:
 
    | Einstellung | Beschreibung |
    |---|---|
@@ -101,7 +101,7 @@ Payment Services bietet [**erweiterte** (vollständig unterstützt) und **Standa
 
 ### Erweitertes Onboarding
 
-Dieser Onboarding-Fluss ist für Händler in [ vollständig unterstützten Ländern](compatibility.md#accepted-credit-cards-and-currencies) verfügbar.
+Dieser Onboarding-Fluss ist für Händler in [&#x200B; vollständig unterstützten Ländern](compatibility.md#accepted-credit-cards-and-currencies) verfügbar.
 
 Nachdem das Land ausgewählt wurde:
 
@@ -134,7 +134,7 @@ Nachdem das Land ausgewählt wurde:
 
 1. Navigieren Sie in der Admin-Seitenleiste zu **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**
 
-   Die Schaltfläche _[!UICONTROL Live onboarding]_ist nicht mehr sichtbar, und es wird ein Textfeld &quot;[!UICONTROL Live payments pending]&quot; angezeigt.
+   Die Schaltfläche _[!UICONTROL Live onboarding]_&#x200B;ist nicht mehr sichtbar, und es wird ein Textfeld &quot;[!UICONTROL Live payments pending]&quot; angezeigt.
 
    In diesem Textfeld werden Sie möglicherweise auch aufgefordert, Ihre E-Mail-Adresse mit PayPal zu bestätigen, um das Onboarding abzuschließen.
 
@@ -184,7 +184,7 @@ Live-Zahlungen aktivieren:
 
 1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**.
 1. Klicken Sie auf der Startseite oben rechts auf der Seite auf **[!UICONTROL Settings]**. Weitere Informationen finden Sie unter [Startseite](payments-home.md).
-1. Legen Sie im Abschnitt _[!UICONTROL General Configuration]_**[!UICONTROL Payment mode]**auf `Production` fest.
+1. Legen Sie im Abschnitt _[!UICONTROL General Configuration]_&#x200B;**[!UICONTROL Payment mode]**&#x200B;auf `Production` fest.
 1. Klicken Sie auf **[!UICONTROL Save]**.
 1. [Cache löschen](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/cache-management){target="_blank"}.
 

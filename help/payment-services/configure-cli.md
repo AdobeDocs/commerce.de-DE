@@ -41,13 +41,13 @@ ht-degree: 0%
 ---
 # Befehlszeilenkonfiguration
 
-Nach der Installation von [!DNL Payment Services] können Sie es einfach über [ auf der Startseite](payments-home.md) oder über die Befehlszeilenschnittstelle (Command Line Interface, CLI) konfigurieren.
+Nach der Installation von [!DNL Payment Services] können Sie es einfach über [&#x200B; auf der Startseite](payments-home.md) oder über die Befehlszeilenschnittstelle (Command Line Interface, CLI) konfigurieren.
 
 ## Konfigurieren des Datenexports
 
 [!DNL Payment Services] kombiniert aus [!DNL Magento Open Source] und [!DNL Adobe Commerce] exportierte Bestelldaten mit aggregierten Zahlungsdaten von Zahlungsdienstleistern, um nützliche Berichte zu erstellen. Die Erweiterung [!DNL Payment Services] verwendet Indexer, um alle erforderlichen Daten für die Berichte effizient zu erfassen.
 
-Weitere Informationen zu den im Reporting zu [!DNL Payment Services] verwendeten Daten finden Sie unter Bericht zum Zahlungsstatus der Bestellung[2}.](order-payment-status.md#data-used-in-the-report)
+Weitere Informationen zu den im Reporting zu [!DNL Payment Services] verwendeten Daten finden Sie unter Bericht zum Zahlungsstatus der Bestellung[2&rbrace;.](order-payment-status.md#data-used-in-the-report)
 
 ### Cron für [!DNL Magento Open Source] konfigurieren
 
