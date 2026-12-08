@@ -73,7 +73,7 @@ Kompatibilitätsmodule sind für Hyvä Themes und Hyvä Checkout auf [!DNL Adobe
 
 ### Welche Option [!DNL Payment Services] ist die richtige für Sie?
 
->[!VIDEO](https://video.tv.adobe.com/v/3447811)
+>[!VIDEO](https://video.tv.adobe.com/v/3447927?captions=ger)
 
 Weitere Informationen zum Einrichten der Erweiterung [!DNL Payment Services] finden Sie unter [Verbinden](connect.md).
 
