@@ -26,14 +26,14 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: a473907b3ccb585c862f395021501b5215b7be8d
+source-git-commit: 69371fbfb89e5ac26d4d75275df4ec5fb511b828
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '833'
 ht-degree: 0%
 ---
 # Synchronisieren von Feeds mit der Commerce-CLI
 
-Mit dem `saas:resync` CLI-Befehl können Sie die Datensynchronisation für [!DNL Adobe Commerce] SaaS-Services verwalten.
+Mit dem CLI-Befehl `saas:resync` können Sie die Datensynchronisation für [!DNL Adobe Commerce] SaaS-Services verwalten.
 
 >[!NOTE]
 >
@@ -42,10 +42,10 @@ Mit dem `saas:resync` CLI-Befehl können Sie die Datensynchronisation für [!DNL
 Es wird von Adobe nicht empfohlen, den Befehl `saas:resync` regelmäßig zu verwenden. Typische Szenarien für die Verwendung des Befehls sind:
 
 - Erstsynchronisierung
-- Synchronisieren von Daten mit einem neuen Datenraum nach Änderung der [SaaS-Datenraum-ID](https://experienceleague.adobe.com/de/docs/commerce-admin/config/services/saas)
+- Daten nach Änderung der [SaaS-Datenspeicher-ID](https://experienceleague.adobe.com/en/docs/commerce-admin/config/services/saas) mit einem neuen Datenbereich synchronisieren
 - Fehlerbehebung
 
-Überwachen von Synchronisierungsvorgängen in der `var/log/saas-export.log`.
+Überwachen von Synchronisierungsvorgängen in der Datei `var/log/saas-export.log`.
 
 ## Erstsynchronisierung
 
@@ -53,9 +53,9 @@ Es wird von Adobe nicht empfohlen, den Befehl `saas:resync` regelmäßig zu verw
 >
 >Die Erstsynchronisierung wird automatisch ausgeführt, wenn die Live Search oder die Produktempfehlungen aktiviert sind. Manuelle Befehle werden nicht benötigt.
 >
->Bei [!DNL Adobe Commerce Optimizer Connector] Bereitstellungen plant der Befehl `aco:config:init` die anfängliche vollständige Synchronisierung, indem alle Connector-Feed-Indexer ungültig gemacht werden. Siehe [Aktivieren der  [!DNL Commerce Optimizer] -Integration](../aco-connector/get-started.md#enable-the-adobe-commerce-optimizer-integration) und [Verwalten der Synchronisierung mit [!DNL Commerce Optimizer]](../aco-connector/data-sync-status.md).
+>Für [!DNL Adobe Commerce Optimizer Connector]-Bereitstellungen plant der Befehl `aco:config:init` die anfängliche vollständige Synchronisierung, indem er alle Connector-Feed-Indexer ungültig macht. Siehe [Integration aktivieren](../aco-connector/get-started.md#enable-the-adobe-commerce-optimizer-integration) und [Synchronisierung mit [!DNL Commerce Optimizer]](../aco-connector/data-sync-status.md) verwalten. [!DNL Commerce Optimizer] 
 
-Beim Trigger eines `saas:resync` über die Befehlszeile kann es je nach Kataloggröße einige Minuten bis einige Stunden dauern, bis die Daten aktualisiert werden.
+Beim Trigger einer `saas:resync` über die Befehlszeile kann es je nach Kataloggröße einige Minuten bis einige Stunden dauern, bis die Daten aktualisiert werden.
 
 Die Feed-Synchronisierung kann in beliebiger Reihenfolge ausgeführt werden. Es gibt keine festen Abhängigkeiten zwischen ihnen. Die folgende Sequenz beginnt mit den Bereichsdaten , was ein logischer Ausgangspunkt ist, da Bereiche die Speicheransichten definieren, auf die andere Feeds verweisen.
 
@@ -76,7 +76,7 @@ bin/magento saas:resync --feed productoverrides
 
 ## Befehlsoptionen
 
-Der `saas:resync`-Befehl unterstützt verschiedene Synchronisierungsvorgänge:
+Der Befehl `saas:resync` unterstützt verschiedene Synchronisierungsvorgänge:
 
 - Teilweise Synchronisierung nach SKU
 - Unterbrochene Synchronisationen fortsetzen
@@ -98,11 +98,11 @@ In den folgenden Abschnitten finden Sie Optionsbeschreibungen mit Beispielen.
 
 Erforderlich. Gibt die Feed-Entität an, die neu synchronisiert werden soll.
 
-`bin/magento saas:resync --help` von Dokumenten - Befehlsoptionen und Flags. Es werden nicht alle in Ihrer Umgebung verfügbaren Feeds aufgelistet. Die vollständige Feed-Liste mit CLI-Feed-Namen, Indexer-IDs und Feed-Tabellen finden Sie unter [Unterstützte Feeds](reference/feed-table-reference.md#supported-feeds).
+Befehlsoptionen und Flags für `bin/magento saas:resync --help` Dokumente. Es werden nicht alle in Ihrer Umgebung verfügbaren Feeds aufgelistet. Die vollständige Liste der CLI-Feeds mit Namen, Indexer-IDs und Feed-Tabellen finden Sie unter [Unterstützte Feeds](reference/feed-table-reference.md#supported-feeds).
 
 >[!NOTE]
 >
->Installierte Module bestimmen, welche Feeds neu synchronisiert werden können. `productOverrides` erfordert beispielsweise [!DNL Adobe Commerce] in der Cloud, On-Premise oder Commerce as a Cloud Service und `orders` das Modul „Kundenaufträge“.
+>Installierte Module bestimmen, welche Feeds neu synchronisiert werden können. Beispiel: `productOverrides` erfordert [!DNL Adobe Commerce] in der Cloud, lokal oder in Commerce as a Cloud Service und `orders` erfordert das Modul „Kundenaufträge“.
 
 >[!NOTE]
 >
@@ -116,9 +116,9 @@ bin/magento saas:resync --feed products
 
 ## `--by-ids`
 
-Bestimmte Entitäten anhand ihrer IDs teilweise neu synchronisieren. Unterstützt `products`-, `productAttributes`-, `productOverrides`-, `prices`-, `variants`- und `categoryPermissions`.
+Bestimmte Entitäten anhand ihrer IDs teilweise neu synchronisieren. Unterstützt `products`-, `productAttributes`-, `productOverrides`-, `prices`-, `variants`- und `categoryPermissions`-Feeds.
 
-Wenn Sie die Option &quot;`--by-ids`&quot; verwenden, geben Sie Werte standardmäßig mithilfe von Produkt-SKU-Werten an. Um stattdessen Produkt-IDs zu verwenden, fügen Sie die Option `--id-type=productId` hinzu.
+Wenn Sie die Option `--by-ids` verwenden, geben Sie Werte standardmäßig mithilfe von Produkt-SKU-Werten an. Um stattdessen Produkt-IDs zu verwenden, fügen Sie die Option `--id-type=productId` hinzu.
 
 >[!NOTE]
 >
@@ -140,7 +140,7 @@ Bei Verwendung mit der Option `--dry-run` führt der Vorgang einen Probelauf-Res
 
 >[!WARNING]
 >
->Wenn Sie den Befehl resynchronisieren mit der Option `cleanup-feed` verwenden, wird der Status des lokalen Feed-Exports gelöscht und die Synchronisierung kann unvollständig sein. Zum Beispiel werden Entitätslöschungen in [!DNL Adobe Commerce] möglicherweise nicht in den verbundenen Commerce Services angezeigt oder veraltete Entitäten verbleiben möglicherweise in den Remote-Commerce Services-Indizes, auch wenn sie in [!DNL Adobe Commerce] gelöscht oder aktualisiert wurden. Verwenden Sie diese Option nur für vollständige Neuaufbauten der Umgebung, z. B. nach einer SaaS-Datenspeicherbereinigung.
+>Die Verwendung des Befehls zum erneuten Synchronisieren mit der Option `cleanup-feed` löscht den lokalen Feed-Exportstatus und kann zu unvollständiger Synchronisierung führen. Zum Beispiel werden Entitätslöschungen in [!DNL Adobe Commerce] möglicherweise nicht in verbundenen Commerce Services angezeigt oder veraltete Entitäten verbleiben möglicherweise in den Remote-Commerce Services-Indizes, auch wenn sie in [!DNL Adobe Commerce] gelöscht oder aktualisiert wurden. Verwenden Sie diese Option nur für vollständige Neuaufbauten der Umgebung, z. B. nach einer SaaS-Datenspeicherbereinigung.
 
 **Beispiel:**
 
@@ -150,7 +150,13 @@ bin/magento saas:resync --feed products --cleanup-feed
 
 ## `--continue-resync`
 
-Setzt einen unterbrochenen Resynchronisierungsvorgang fort. Wird nur für `products`-, `productAttributes`- und `productOverrides`-Feeds unterstützt.
+Setzt einen unterbrochenen Resynchronisierungsvorgang fort. Wird nur für die Feeds `products`, `productAttributes` und `productOverrides` unterstützt.
+
+Der Befehl hat keinen Checkpoint. Er wird fortgesetzt, nachdem die höchste Entitäts-ID bereits in der Feed-Tabelle vorhanden ist, sodass er nur in einem begrenzten Fall zuverlässig ist.
+
+>[!WARNING]
+>
+>Diese Option ist für die anfängliche Resynchronisation vorgesehen, wenn im Hintergrund keine Entitätsaktualisierungen stattfinden (z. B. durch Cron-Aufträge). Der Feed-Tabelle wird eine aktualisierte Entität mit einer höheren ID hinzugefügt, und der Befehl überspringt alle nicht synchronisierten Entitäten unter dieser ID. In anderen Fällen führen Sie eine vollständige Neusynchronisierung erneut aus.
 
 **Beispiel:**
 
@@ -172,7 +178,7 @@ EXPORTER_EXTENDED_LOG=1 bin/magento saas:resync --feed products --dry-run
 
 ### Testen spezifischer Feed-Elemente
 
-Testen Sie bestimmte Feed-Elemente, indem Sie die Option `--by-ids` mit der erweiterten Protokollsammlung hinzufügen, um die generierte Payload in der `var/log/saas-export.log`-Datei anzuzeigen.
+Testen Sie bestimmte Feed-Elemente, indem Sie die Option `--by-ids` mit der erweiterten Protokollsammlung hinzufügen, um die generierte Payload in der Datei `var/log/saas-export.log` zu sehen.
 
 **Beispiel:**
 
@@ -182,7 +188,7 @@ EXPORTER_EXTENDED_LOG=1 bin/magento saas:resync --feed products --dry-run --by-i
 
 ### Alle Feed-Elemente testen
 
-Standardmäßig enthält der während eines `resync --dry-run` gesendete Feed nur neue Elemente oder Elemente, die zuvor nicht exportiert werden konnten. Um alle Elemente in den zu verarbeitenden Feed einzubeziehen, verwenden Sie die Option `--cleanup-feed` .
+Standardmäßig enthält der während eines `resync --dry-run`-Vorgangs gesendete Feed nur neue Elemente oder Elemente, die zuvor nicht exportiert werden konnten. Um alle Elemente in den zu verarbeitenden Feed einzubeziehen, verwenden Sie die Option `--cleanup-feed`.
 
 **Beispiel:**
 
@@ -206,9 +212,9 @@ bin/magento saas:resync --feed products --force
 
 ## `--no-reindex`
 
-Sendet vorhandene Katalogdaten ohne Neuindizierung erneut an [!DNL Commerce Services]. Wird für produktbezogene Feeds nicht unterstützt.
+Übermittelt vorhandene Katalogdaten erneut an [!DNL Commerce Services] ohne Neuindizierung. Wird für produktbezogene Feeds nicht unterstützt.
 
-Das Verhalten variiert je [Exportmodus](sync-overview.md#synchronization-modes):
+Das Verhalten variiert je nach [Exportmodus](sync-overview.md#synchronization-modes):
 
 - Legacy-Modus: Setzt alle Daten erneut ab, ohne sie zu kürzen.
 - Sofortiger Modus: Option wird ignoriert, nur Aktualisierungen/Fehler werden synchronisiert.
@@ -221,6 +227,6 @@ bin/magento saas:resync --feed productAttributes --no-reindex
 
 >[!MORELIKETHIS]
 >
-> - [Überprüfen von Protokollen und Fehlerbehebung](troubleshooting/logging.md) - Diagnostizieren von Datenexport- und SaaS-Exportfehlern.
+> - [Protokolle überprüfen und Fehler beheben](troubleshooting/logging.md) — Diagnose von Datenexport- und SaaS-Exportfehlern.
 > - [Fehlerbehebungsszenarien](troubleshooting/troubleshooting-scenarios.md) — Beheben Sie Konfigurationsfehler und unerwartete Synchronisierungsergebnisse.
 > - [Funktionsweise der Synchronisierung](sync-overview.md) — Erfahren Sie mehr über Synchronisierungsmodi und das Verhalten bei erneuten Zustellversuchen.
