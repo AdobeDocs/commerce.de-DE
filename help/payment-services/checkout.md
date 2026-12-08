@@ -48,7 +48,7 @@ Auf der Kaufbestätigungsseite wird eine Fehlermeldung für den Käufer angezeig
 
 ![Fehler beim Überprüfen](assets/user-checkout-error.png "Fehler beim Auschecken"){width="600" zoomable="yes"}
 
-Ein Kommentar zur stornierten Bestellung wird auch im Admin für eine bestimmte [Bestellung](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders?lang=en) angezeigt.
+Ein Kommentar zur stornierten Bestellung wird auch im Admin für eine bestimmte [Bestellung](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/orders/orders?lang=en) angezeigt.
 
 ![Kommentar für stornierte Bestellung in Admin für Bestellung](assets/admin-checkout-error.png "Kommentar für stornierte Bestellung in Admin für Bestellung"){width="600" zoomable="yes"}
 

@@ -35,7 +35,7 @@ ht-degree: 0%
 
 [!DNL Payment Services] ermöglicht es Händlern, die Tracking-Informationen für eine Sendung in ihrem PayPal-Händler-Dashboard anzuzeigen.
 
-Weitere Informationen zum Versandraster für Adobe Commerce finden Sie unter [Sendungen](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/shipments){target=_blank}.
+Weitere Informationen zum Versandraster für Adobe Commerce finden Sie unter [Sendungen](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/shipments){target=_blank}.
 
 ## Funktionsweise der Sendungsverfolgung
 

@@ -161,7 +161,7 @@ Wenn diese Option aktiviert ist, ist die Schaltfläche [!DNL Google Pay] in den 
 * In der Zahlungsliste [!DNL Google Pay] hinzugefügte Codes können nur aus der Zahlungsliste entfernt werden, nicht aber aus der Commerce-Warenkorbseite.
 * In Adobe Commerce 2.4.4-2.4.6 zeigt die Rabattposition in der Zahlungsliste [!DNL Google Pay] aufgrund einer Plattformbegrenzung möglicherweise keinen Wert an.
 * In Adobe Commerce 2.4.7 wird der Rabattwert möglicherweise aufgrund einer Plattformbegrenzung in der GraphQL-Antwort für einige Produkte (hauptsächlich herunterladbare Produkte) nicht in der Zahlungsaufstellung von [!DNL Google Pay] angezeigt.
-* Wenn eine automatische [Warenkorb-Preisregel](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart) angewendet wird (z. B. &quot;$50 Rabatt bei Ausgaben über $200„), wird sie mit jedem Code kombiniert, den der Einkäufer in der Zahlungsliste anwendet. Die in der Zahlungsaufstellung [!DNL Google Pay] angezeigten Summen können daher von der Auftragszusammenfassung abweichen.
+* Wenn eine automatische [Warenkorb-Preisregel](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart) angewendet wird (z. B. &quot;$50 Rabatt bei Ausgaben über $200„), wird sie mit jedem Code kombiniert, den der Einkäufer in der Zahlungsliste anwendet. Die in der Zahlungsaufstellung [!DNL Google Pay] angezeigten Summen können daher von der Auftragszusammenfassung abweichen.
 
 ### [!DNL PayPal Payment Buttons]
 
@@ -249,7 +249,7 @@ So erfassen Sie **Zahlungen mit Ihrem vorhandenen Kreditkartenanbieter _und_ Pay
 1. Stellen Sie sicher, dass sich Ihr Store [&#x200B; im Produktionsmodus befindet](configure-admin.md#general-configuration).
 1. [Konfigurieren der gewünschten PayPal-Zahlungs-Buttons](configure-admin.md#paypal-payment-buttons).
 1. _Deaktivieren_ der Option **[[!UICONTROL PayPal Show Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)** im Abschnitt _[!UICONTROL Payment buttons]_.
-1. _Deaktivieren_ Sie die Option **[[!UICONTROL Show on checkout page]](configure-admin.md#credit-card-fields)** im Abschnitt _[!UICONTROL Credit card fields]_&#x200B;und verwenden Sie Ihr [vorhandenes Kreditkartenanbieter-Konto](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/payments/payments#payments).
+1. _Deaktivieren_ Sie die Option **[[!UICONTROL Show on checkout page]](configure-admin.md#credit-card-fields)** im Abschnitt _[!UICONTROL Credit card fields]_&#x200B;und verwenden Sie Ihr [vorhandenes Kreditkartenanbieter-Konto](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/payments/payments#payments).
 
 ## Lokale Zahlungsmethoden
 

@@ -55,7 +55,7 @@ Angemeldete Kunden können eine Zahlungsmethode wie folgt im Dashboard **Mein Ko
 
 1. Navigieren Sie zu **[!UICONTROL Stored Payment Methods]** im linken Navigationsbereich, um alle darin gespeicherten Zahlungsmethoden anzuzeigen.
 
-   Weitere Informationen finden Sie unter [Gespeicherte Zahlungsmethoden](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/payments/stored-payment-methods).
+   Weitere Informationen finden Sie unter [Gespeicherte Zahlungsmethoden](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/payments/stored-payment-methods).
 
 1. Der Kunde klickt auf **[!UICONTROL Add New Card]**, um eine neue Karte zu speichern.
 
@@ -96,10 +96,10 @@ Sie können in Admin nur dann Vault-Karten verwenden, wenn der Kunde sowohl übe
 
 So erstellen Sie in der Admin eine Bestellung für einen Kunden mit seiner Tresor-Kreditkarte:
 
-1. [Bestellung erstellen und Produkte hinzufügen](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order).
+1. [Bestellung erstellen und Produkte hinzufügen](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order).
 1. Wählen Sie in _[!UICONTROL Payment & Shipping Information]_&#x200B;**[!UICONTROL Stored Cards]**&#x200B;als Zahlungsmethode aus.
 1. Select ist die gewünschte Zahlungsmethode mit Vault-Kreditkarte.
-1. Nachdem Sie alle anderen erforderlichen Schritte für die Bestellung ausgeführt haben, [senden Sie sie](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order?lang=en#step-3%3A-submit-the-order).
+1. Nachdem Sie alle anderen erforderlichen Schritte für die Bestellung ausgeführt haben, [senden Sie sie](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order?lang=en#step-3%3A-submit-the-order).
 
    ![Verwenden einer Vault-Kreditkarte in Admin für Kunden](assets/admin-vaultedcard.png){width="600" zoomable="yes"}
 

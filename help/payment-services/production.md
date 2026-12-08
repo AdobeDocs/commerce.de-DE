@@ -54,7 +54,7 @@ Nachdem Sie [Ihre Commerce-Services konfiguriert](connect.md#configure-commerce-
 
    Diese Option ist sichtbar, wenn Sie [!DNL Payment Services] noch nicht als Zahlungsmethode für eine oder mehrere Ihrer Websites konfiguriert haben.
 
-   Sie werden zum Bereich „Einstellungen“ in der Startansicht weitergeleitet, in dem die entsprechenden Optionen erweitert sind (**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Settings]_). Dort können Sie die [!DNL Payment Services] Optionen als [Zahlungsmethode](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods){target="_blank"} aktivieren.
+   Sie werden zum Bereich „Einstellungen“ in der Startansicht weitergeleitet, in dem die entsprechenden Optionen erweitert sind (**[!UICONTROL Sales]** > **[!UICONTROL Payment Services]** > _[!UICONTROL Settings]_). Dort können Sie die [!DNL Payment Services] Optionen als [Zahlungsmethode](https://experienceleague.adobe.com/de/docs/commerce-admin/config/sales/payment-methods/payment-methods){target="_blank"} aktivieren.
 
 1. Legen Sie in _[!UICONTROL General Configuration]_&#x200B;**[!UICONTROL Enable]**&#x200B;auf `Yes` fest.
 1. Legen Sie **[!UICONTROL Payment Action]** sowohl für _[!UICONTROL Credit Card Fields]_&#x200B;als auch für&#x200B;_[!UICONTROL PayPal payment buttons]_ auf einen der folgenden Werte fest:
@@ -72,7 +72,7 @@ Nachdem Sie [Ihre Commerce-Services konfiguriert](connect.md#configure-commerce-
 
 1. Klicken Sie auf **[!UICONTROL Save]**.
 1. Klicken Sie auf **[!UICONTROL Go to Payment Services]**, um zur Startseite von [!DNL Payment Services] zurückzukehren.
-1. [Cache löschen](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/cache-management).
+1. [Cache löschen](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/tools/cache-management).
 
    Das Löschen sollte nach jeder Konfigurationsänderung erfolgen.
 
@@ -160,7 +160,7 @@ Damit Ihre Stores live gehen können, fordern Sie Zahlungsansprüche von Adobe a
 1. Füllen Sie das Formular aus.
 1. Ein Mitglied des Vertriebsteams wird sich mit Ihnen in Verbindung setzen.
 
-Alternativ können Sie unter [business.adobe.com](https://business.adobe.com/resources/payment-services.html) Zahlungsberechtigungen von Adobe anfordern.
+Alternativ können Sie unter [business.adobe.com](https://business.adobe.com/de/resources/payment-services.html) Zahlungsberechtigungen von Adobe anfordern.
 
 >[!IMPORTANT]
 >
@@ -186,7 +186,7 @@ Live-Zahlungen aktivieren:
 1. Klicken Sie auf der Startseite oben rechts auf der Seite auf **[!UICONTROL Settings]**. Weitere Informationen finden Sie unter [Startseite](payments-home.md).
 1. Legen Sie im Abschnitt _[!UICONTROL General Configuration]_&#x200B;**[!UICONTROL Payment mode]**&#x200B;auf `Production` fest.
 1. Klicken Sie auf **[!UICONTROL Save]**.
-1. [Cache löschen](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/cache-management){target="_blank"}.
+1. [Cache löschen](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/tools/cache-management){target="_blank"}.
 
    >[!IMPORTANT]
    >

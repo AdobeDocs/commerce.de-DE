@@ -26,7 +26,7 @@ PayPal bestimmt für jedes Händlerkonto das Limit für die Übererfassung. Durc
 
 >[!NOTE]
 >
->In diesem Thema wird die Übererfassung in der Erweiterung [!DNL Payment Services] beschrieben. Für [!DNL Adobe Commerce as a Cloud Service] finden Sie unter [Benutzerdefinierte Erfassungsbeträge](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#custom-capture-amounts) die separaten Verfügbarkeits- und Aktivierungsanforderungen.
+>In diesem Thema wird die Übererfassung in der Erweiterung [!DNL Payment Services] beschrieben. Für [!DNL Adobe Commerce as a Cloud Service] finden Sie unter [Benutzerdefinierte Erfassungsbeträge](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/invoices#custom-capture-amounts) die separaten Verfügbarkeits- und Aktivierungsanforderungen.
 
 ## Voraussetzungen
 
@@ -51,7 +51,7 @@ Vor der Aktivierung der Übererfassung:
 
 ## Erfasst eine autorisierte Zahlung
 
-Die Übererfassung erfolgt bei der Rechnungsstellung im Admin. Der angeforderte Erfassungsbetrag muss innerhalb des von PayPal für Ihr Händlerkonto genehmigten Limits liegen. Siehe [Rechnung erstellen](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice) für den Standard-Abrechnungs-Workflow.
+Die Übererfassung erfolgt bei der Rechnungsstellung im Admin. Der angeforderte Erfassungsbetrag muss innerhalb des von PayPal für Ihr Händlerkonto genehmigten Limits liegen. Siehe [Rechnung erstellen](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice) für den Standard-Abrechnungs-Workflow.
 
 1. Navigieren Sie in der Seitenleiste _Admin_ zu **[!UICONTROL Sales]** > **[!UICONTROL Orders]**.
 1. Öffnen Sie eine Bestellung mit einer autorisierten Zahlung, die noch nicht erfasst wurde.

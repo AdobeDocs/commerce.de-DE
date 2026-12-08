@@ -53,7 +53,7 @@ Sie können [Auszahlungstransaktionen](#download-transactions) im .csv-Dateiform
 
 >[!NOTE]
 >
->Auszahlungsberichte zeigen nur Bestellungen an, die erfasst (Zahlungsaktion ist auf [`Authorize and Capture`](production.md#set-payment-services-as-payment-method) eingestellt) - oder [als `Invoiced`](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice) markiert sind.
+>Auszahlungsberichte zeigen nur Bestellungen an, die erfasst (Zahlungsaktion ist auf [`Authorize and Capture`](production.md#set-payment-services-as-payment-method) eingestellt) - oder [als `Invoiced`](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice) markiert sind.
 
 ## Datenvisualisierungsansicht für Auszahlungen
 
@@ -181,7 +181,7 @@ Auszahlungsberichte enthalten die folgenden Informationen.
 | [!UICONTROL Code] | Transaktionscode, der entweder „Guthaben“ (*CR*) oder „Soll“ (*DR*) angibt |
 | [!UICONTROL Reference ID] | Ursprüngliche Transaktions-ID, mit der dieses Ereignis verknüpft ist |
 | [!UICONTROL Invoice] | Rechnungskennung (eine pro Bestellung) der Transaktion |
-| [!UICONTROL Commerce order] | Commerce-Auftrags-ID <br> <br>Klicken Sie auf die ID, um die zugehörigen [Bestellinformationen](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders) anzuzeigen. |
+| [!UICONTROL Commerce order] | Commerce-Auftrags-ID <br> <br>Klicken Sie auf die ID, um die zugehörigen [Bestellinformationen](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/orders/orders) anzuzeigen. |
 | [!UICONTROL Commerce trans] | Commerce Transaktions-ID |
 | [!UICONTROL Pay method] | Kreditkartenart—*[!UICONTROL BANK]*, *[!UICONTROL PAYPAL]*, *[!UICONTROL CREDIT_CARD]*— und verbundener Kartenanbieter (z. B. *Visa* oder *MasterCard*) |
 | [!UICONTROL TRANS AMT] | Transaktionsbetrag |

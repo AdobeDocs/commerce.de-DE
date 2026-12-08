@@ -37,14 +37,14 @@ ht-degree: 0%
 
 [!DNL Payment Services] unterstützt die in Commerce vorhandenen Funktionen zum Annullieren von Transaktionen. Eine Stornierung gibt Geld auf einem Kredit- oder Debitkartenkonto frei, das von einer Autorisierung für den Kaufbetrag gehalten wird. Transaktionen können nur storniert werden, wenn die Zahlung noch nicht erfasst wurde.
 
-* Wenn Ihr Store [so konfiguriert ist](https://experienceleague.adobe.com/en/docs/commerce-admin/config/sales/payment-methods/payment-methods#payment-actions){target="_blank"}, dass nur (nicht erfasste) Mittel am Point-of-Sale autorisiert werden, führt ein Kauf in Ihrem Store zu einer Bestellung mit dem Status `Processing` in der Commerce-Admin.
+* Wenn Ihr Store [so konfiguriert ist](https://experienceleague.adobe.com/de/docs/commerce-admin/config/sales/payment-methods/payment-methods#payment-actions){target="_blank"}, dass nur (nicht erfasste) Mittel am Point-of-Sale autorisiert werden, führt ein Kauf in Ihrem Store zu einer Bestellung mit dem Status `Processing` in der Commerce-Admin.
 
-* Sie können auch [eine Bestellung](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order){target="_blank"} stornieren, die nicht in Rechnung gestellt wurde. Nicht erfasste Berechtigungen werden im Rahmen dieses Abbruchs ebenfalls ungültig gemacht.
+* Sie können auch [eine Bestellung](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order){target="_blank"} stornieren, die nicht in Rechnung gestellt wurde. Nicht erfasste Berechtigungen werden im Rahmen dieses Abbruchs ebenfalls ungültig gemacht.
 
 >[!NOTE]
 >
 >Die Stornierung einer Bestellung führt auch zur Stornierung, aber die Stornierung einer Bestellung führt nicht zu einem Trigger der Stornierung.
 
-Weitere Informationen zu den grundlegenden Schritten, die eine Bestellung durchläuft, finden Sie unter [Workflow für Bestellungen](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/order-processing){target="_blank"} im Kern-Benutzerhandbuch.
+Weitere Informationen zu den grundlegenden Schritten, die eine Bestellung durchläuft, finden Sie unter [Workflow für Bestellungen](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/orders/order-processing){target="_blank"} im Kern-Benutzerhandbuch.
 
-Weitere Informationen zur Funktion zum Annullieren und zum Annullieren einer Bestelltransaktion finden Sie unter [Verarbeitung einer Bestellung](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/order-processing#process-an-order){target="_blank"} im Core-Benutzerhandbuch.
+Weitere Informationen zur Funktion zum Annullieren und zum Annullieren einer Bestelltransaktion finden Sie unter [Verarbeitung einer Bestellung](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/orders/order-processing#process-an-order){target="_blank"} im Core-Benutzerhandbuch.

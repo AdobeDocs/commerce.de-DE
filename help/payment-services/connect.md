@@ -3,7 +3,7 @@ title: Instanz verbinden
 description: Verbinden Sie Ihre Commerce-Instanz mit einem API-Schlüssel und einem privaten Schlüssel und geben Sie den Datenspeicher in der Konfiguration an.
 exl-id: 5038fd31-bac5-419e-a172-66919a9b5272
 feature: Payments, Checkout, Configuration, Paas
-badgePaas: label="Nur PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."
+badgePaas: label="Nur PaaS" type="Informative" url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -43,7 +43,7 @@ Sie verbinden Ihre Commerce-Instanz mithilfe eines API-Schlüssels und eines pri
 
 >[!INFO]
 >
-> Weitere Informationen finden Sie in unserem Video zum [[!DNL Adobe Commerce] Services-Connector](https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector).
+> Weitere Informationen finden Sie in unserem Video zum [[!DNL Adobe Commerce] Services-Connector](https://experienceleague.adobe.com/de/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector).
 
 * Wenn Sie *bereits eine Verbindung mit Ihrer Instanz hergestellt haben*, indem Sie Ihre API-Anmeldeinformationen abrufen und verwenden und Commerce Services konfigurieren, können Sie [mit dem Einrichten Ihrer Test-Sandbox](sandbox.md) fortfahren.
 * Wenn Sie weiterhin *Ihre Instanz verbinden müssen*, lesen Sie die Informationen in diesem Thema über [Abrufen von API-Anmeldeinformationen](#obtain-api-credentials) und [Konfigurieren von Commerce Services](#configure-commerce-services).
@@ -55,11 +55,11 @@ Sie verbinden Ihre Commerce-Instanz mithilfe eines API-Schlüssels und eines pri
 
 ## Abrufen von API-Anmeldeinformationen
 
-Um einen Commerce SaaS-Service zu nutzen, müssen Sie die API-Schlüssel Ihrer Instanz (einen öffentlichen Commerce-API-Schlüssel und einen privaten Schlüssel) sowohl für die Sandbox als auch für die Produktion verwenden, die in Ihrem [Dashboard meines Kontos](https://account.magento.com/customer/account/login) erstellt und verwaltet werden. [Das Schlüsselpaar](https://experienceleague.adobe.com/en/docs/commerce-admin/config/services/saas) kann für ein Commerce-Konto erstellt werden - eines für Sandbox und eines für die Produktion. Es kann jedoch jeweils nur ein Schlüsselpaar aktiv verwendet werden.
+Um einen Commerce SaaS-Service zu nutzen, müssen Sie die API-Schlüssel Ihrer Instanz (einen öffentlichen Commerce-API-Schlüssel und einen privaten Schlüssel) sowohl für die Sandbox als auch für die Produktion verwenden, die in Ihrem [Dashboard meines Kontos](https://account.magento.com/customer/account/login) erstellt und verwaltet werden. [Das Schlüsselpaar](https://experienceleague.adobe.com/de/docs/commerce-admin/config/services/saas) kann für ein Commerce-Konto erstellt werden - eines für Sandbox und eines für die Produktion. Es kann jedoch jeweils nur ein Schlüsselpaar aktiv verwendet werden.
 
 >[!NOTE]
 >
->Benötigen Sie Hilfe beim Zugriff auf Ihr [!UICONTROL My Account]-Dashboard? Siehe [Commerce-Konto erstellen](https://experienceleague.adobe.com/en/docs/commerce-admin/start/commerce-account/commerce-account-create).
+>Benötigen Sie Hilfe beim Zugriff auf Ihr [!UICONTROL My Account]-Dashboard? Siehe [Commerce-Konto erstellen](https://experienceleague.adobe.com/de/docs/commerce-admin/start/commerce-account/commerce-account-create).
 
 Nach der Erstellung ist ein öffentlicher API-Schlüssel immer in Ihrem My Account Dashboard verfügbar. Sie kann bei Bedarf kopiert oder gelöscht werden. Der private API-Schlüssel wird sichtbar, wenn Sie einen öffentlichen API-Schlüssel für die Sandbox oder die Produktion erstellen. Er steht nur zum Kopieren oder Speichern im daraufhin angezeigten Dialogfeld zur Verfügung und kann später nicht mehr aufgerufen werden.
 
@@ -96,7 +96,7 @@ Nachdem Sie Ihre Anmeldedaten erhalten haben, können Sie Ihr SaaS-Projekt und I
 
    >[!INFO]
    >
-   > Weitere Informationen finden Sie in unserem Video zum [[!DNL Adobe Commerce] Services-Connector](https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector#configuration-faqs).
+   > Weitere Informationen finden Sie in unserem Video zum [[!DNL Adobe Commerce] Services-Connector](https://experienceleague.adobe.com/de/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector#configuration-faqs).
 
 ## Endpunkt
 

@@ -144,7 +144,7 @@ Asynchrone Überwachung aktivieren: nur [!BADGE PaaS]{type=Informative tooltip="
    bin/magento config:set payment/payment_services/async_status_updates 1
    ```
 
-1. Aktivieren und planen Sie den Cron-Auftrag `sync_order_payment_status`, damit Statusaktualisierungen automatisch abgerufen werden. Siehe [Cron-Aufträge konfigurieren](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs).
+1. Aktivieren und planen Sie den Cron-Auftrag `sync_order_payment_status`, damit Statusaktualisierungen automatisch abgerufen werden. Siehe [Cron-Aufträge konfigurieren](https://experienceleague.adobe.com/de/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs).
 
 Sobald die Einstellung und der Cron-Auftrag aktiviert sind, wird der Cron-Auftrag alle 10 Minuten ausgeführt, um Aktualisierungen für Bestellungen mit dem Status `Payment Review` abzurufen. Nach der Einrichtung ist im Normalbetrieb keine weitere Aktion des Händlers erforderlich.
 
@@ -155,11 +155,11 @@ Händler können den aktualisierten Zahlungsstatus über die Berichtsansicht „
 
 [!DNL Payment Services] verwendet Bestelldaten und kombiniert sie mit aggregierten Zahlungsdaten aus anderen Quellen (einschließlich PayPal), um aussagekräftige und äußerst nützliche Berichte bereitzustellen.
 
-Bestelldaten werden exportiert und im Zahlungsdienst gespeichert. Wenn Sie [den Bestellstatus ändern oder hinzufügen](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/order-status#custom-order-status) oder [eine Store-Ansicht bearbeiten](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/store-views#edit-a-store-view), [store](https://experienceleague.adobe.com/en/docs/commerce-admin/start/setup/store-details#store-information) oder den Website-Namen, werden diese Daten mit Zahlungsdaten kombiniert und der Bericht zum Status der Bestellzahlung wird mit den kombinierten Informationen ausgefüllt.
+Bestelldaten werden exportiert und im Zahlungsdienst gespeichert. Wenn Sie [den Bestellstatus ändern oder hinzufügen](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/orders/order-status#custom-order-status) oder [eine Store-Ansicht bearbeiten](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/site-store/store-views#edit-a-store-view), [store](https://experienceleague.adobe.com/de/docs/commerce-admin/start/setup/store-details#store-information) oder den Website-Namen, werden diese Daten mit Zahlungsdaten kombiniert und der Bericht zum Status der Bestellzahlung wird mit den kombinierten Informationen ausgefüllt.
 
 Dieser Prozess umfasst zwei Schritte:
 
-1. Der Index wird für die Daten entweder `ON SAVE` (jedes Mal, wenn Bestellinformationen oder Speicherinformationen geändert werden) oder `BY SCHEDULE` (nach einem vorkonfigurierten Cron-Zeitplan) geändert, je nachdem, wie er in der [Indexverwaltung](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/index-management) in der Admin konfiguriert ist.
+1. Der Index wird für die Daten entweder `ON SAVE` (jedes Mal, wenn Bestellinformationen oder Speicherinformationen geändert werden) oder `BY SCHEDULE` (nach einem vorkonfigurierten Cron-Zeitplan) geändert, je nachdem, wie er in der [Indexverwaltung](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/tools/index-management) in der Admin konfiguriert ist.
 
    Standardmäßig erfolgt die Datenindizierung `ON SAVE`. Das bedeutet, dass der Neuindizierungsprozess sofort ausgeführt wird, wenn sich etwas in der Bestellung, im Bestellstatus, in der Store-Ansicht, im Store oder auf der Website ändert.
 
@@ -175,7 +175,7 @@ Die einzigen Daten, die zu Berichtszwecken exportiert und sortiert werden, sind 
 
 Obwohl die Neuindizierung standardmäßig im Modus `ON SAVE` erfolgt, wird empfohlen, die Indizierung im Modus `BY SCHEDULE` durchzuführen. Der `BY SCHEDULE`-Index wird nach einem Cron-Zeitplan von einer Minute ausgeführt, und alle geänderten Daten werden innerhalb von zwei Minuten nach einer Datenänderung in Ihrem Bestellstatusbericht angezeigt. Diese geplante Neuindizierung hilft Ihnen, die Belastung Ihres Geschäfts zu reduzieren, insbesondere wenn Sie eine große Menge an eingehenden Bestellungen haben, da sie nach einem Zeitplan erfolgt (nicht bei jeder Bestellung).
 
-Sie können den Indexmodus—`ON SAVE` oder `BY SCHEDULE`—[&#x200B; im Administrator](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/index-management#change-the-index-mode) ändern.
+Sie können den Indexmodus—`ON SAVE` oder `BY SCHEDULE`—[&#x200B; im Administrator](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/tools/index-management#change-the-index-mode) ändern.
 
 Informationen zum Konfigurieren des Datenexports finden Sie unter [Befehlszeilenkonfiguration](configure-cli.md#configure-data-export).
 
@@ -286,10 +286,10 @@ Die Berichte zum Status der Bestellzahlung enthalten die folgenden Informationen
 
 | Spalte | Beschreibung |
 | ------------ | -------------------- |
-| [!UICONTROL Order ID] | Commerce-Auftrags-ID<br> <br>Klicken Sie auf die ID, um die zugehörigen [Bestellinformationen](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders){target="_blank"} anzuzeigen. |
+| [!UICONTROL Order ID] | Commerce-Auftrags-ID<br> <br>Klicken Sie auf die ID, um die zugehörigen [Bestellinformationen](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/orders/orders){target="_blank"} anzuzeigen. |
 | [!UICONTROL Order Date] | Zeitstempel des Bestelldatums |
 | [!UICONTROL Authorized Date] | Datum/Zeitstempel der Zahlungsermächtigung |
-| [!UICONTROL Order Status] | Aktueller Commerce-[Bestellstatus](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/order-status){target="_blank"} |
+| [!UICONTROL Order Status] | Aktueller Commerce-[Bestellstatus](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/order-management/orders/order-status){target="_blank"} |
 | [!UICONTROL Invoiced] | Rechnungsstatus der Bestellung-*[!UICONTROL No]*, *[!UICONTROL Partial]* oder *[!UICONTROL Yes]* |
 | [!UICONTROL Shipped] | Versandstatus der Bestellung—*[!UICONTROL No]*, *[!UICONTROL Partial]* oder *[!UICONTROL Yes]* |
 | [!UICONTROL Order Amt] | Gesamtbetrag der Bestellung |

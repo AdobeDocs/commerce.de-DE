@@ -35,7 +35,7 @@ ht-degree: 0%
 ---
 # Bestellung mit [!DNL Payment Services] erstellen
 
-Mit [!DNL Payment Services] für [!DNL Adobe Commerce] und [!DNL Magento Open Source] können Sie eine Bestellung von einem Händler direkt bei der Admin für deren Kunden ausführen, die Hilfe benötigen. Das Formular **[!UICONTROL Create New Order]** enthält alle Informationen, die zum Abschließen des normalen Checkout-Prozesses erforderlich sind, einschließlich gehosteter Felder mit Kreditkarteninformationen. Detaillierte Informationen zu den erforderlichen Schritten finden Sie unter [Erstellen einer Bestellung](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order){target="_blank"}.
+Mit [!DNL Payment Services] für [!DNL Adobe Commerce] und [!DNL Magento Open Source] können Sie eine Bestellung von einem Händler direkt bei der Admin für deren Kunden ausführen, die Hilfe benötigen. Das Formular **[!UICONTROL Create New Order]** enthält alle Informationen, die zum Abschließen des normalen Checkout-Prozesses erforderlich sind, einschließlich gehosteter Felder mit Kreditkarteninformationen. Detaillierte Informationen zu den erforderlichen Schritten finden Sie unter [Erstellen einer Bestellung](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order){target="_blank"}.
 
 ## Felder für gehostete Kreditkarten
 
@@ -43,6 +43,6 @@ Mit [!DNL Payment Services] für [!DNL Adobe Commerce] und [!DNL Magento Open So
 
 1. Erweitern Sie in der Seitenleiste _Admin_ **[!UICONTROL Sales]** und wählen Sie **[!UICONTROL Orders]**.
 1. Klicken Sie auf **[!UICONTROL Create New Order]**.
-1. Füllen Sie Abschnitte wie für die Bestellung erforderlich aus (Details werden unter [Erstellen einer Bestellung](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order){target="_blank"} beschrieben).
+1. Füllen Sie Abschnitte wie für die Bestellung erforderlich aus (Details werden unter [Erstellen einer Bestellung](https://experienceleague.adobe.com/de/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order){target="_blank"} beschrieben).
 1. Im Abschnitt _[!UICONTROL Payment Method]_&#x200B;sollten Sie Ihre [!DNL Payment Services] als Zahlungsmethode verwenden können.
 1. Klicken Sie auf **[!UICONTROL Submit Order]**.
