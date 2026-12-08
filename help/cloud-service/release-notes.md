@@ -96,7 +96,7 @@ Die folgenden Elemente werden am 8. Dezember 2026 in Produktionsumgebungen verö
 
 Der [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) REST-Endpunkt akzeptiert jetzt ein optionales `attachments`-Array, mit dem Sie Dateien wie eine Rückgabekennzeichnung mit einer E-Mail senden können. <!-- ACCS-2224 -->
 
-1. Laden Sie die Datei mit den [ vordefinierten Upload-Endpunkten](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads) hoch, wobei Sie `mediaResourceType` auf `CUSTOM_EMAIL_ATTACHMENT` festlegen.
+1. Laden Sie die Datei mit den [&#x200B; vordefinierten Upload-Endpunkten](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads) hoch, wobei Sie `mediaResourceType` auf `CUSTOM_EMAIL_ATTACHMENT` festlegen.
 1. Senden Sie die vom Upload zurückgegebene `key` im Array `attachments` mit einer optionalen `filename`, die dem Empfänger angezeigt werden soll.
 
 ### Ausgewählte Bestellungen stornieren
@@ -1214,7 +1214,7 @@ Die folgenden ausgewählten Verbesserungen, Optimierungen und Fehlerbehebungen s
 
 * Fehlerkorrektur - Die Validierung der Importdatei kann jetzt fehlschlagen. <!-- CCSAAS-4364 -->
 
-* Die Konfiguration **[!UICONTROL Recently Viewed/Compared Products]** wurde aus dem Abschnitt **[!UICONTROL Catalog]** in **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**entfernt, da sie in der Admin [!DNL Adobe Commerce as a Cloud Service] nicht unterstützt wird. <!-- ACCS-793 -->
+* Die Konfiguration **[!UICONTROL Recently Viewed/Compared Products]** wurde aus dem Abschnitt **[!UICONTROL Catalog]** in **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;entfernt, da sie in der Admin [!DNL Adobe Commerce as a Cloud Service] nicht unterstützt wird. <!-- ACCS-793 -->
 
 >[!ENDSHADEBOX]
 
