@@ -308,7 +308,7 @@ Es wurde Unterstützung für zusätzliche Produktattribute hinzugefügt, um Steu
 
 _18. August 2025_
 
-![Es wurde ein Problem behoben, bei dem für einige dynamisch erstellte Attribute der falsche Typ (`text` statt `OBJECT`) zurückgegeben wurde. ](../assets/fix.svg)Jetzt werden durchgängig die richtigen Typinformationen zurückgegeben, sodass keine manuellen Neusynchronisierungen oder Problemumgehungen mehr erforderlich sind.<!--MDEE-1131-->
+![Es wurde ein Problem behoben, bei dem für einige dynamisch erstellte Attribute der falsche Typ (`text` statt `OBJECT`) zurückgegeben wurde. &#x200B;](../assets/fix.svg)Jetzt werden durchgängig die richtigen Typinformationen zurückgegeben, sodass keine manuellen Neusynchronisierungen oder Problemumgehungen mehr erforderlich sind.<!--MDEE-1131-->
 
 ![Fehlerkorrektur](../assets/fix.svg) Es wurde ein Problem behoben, bei dem die Erfassung von Produktdaten während partieller Synchronisierungen aufgrund von Fehlern im Lagerplatzanbieter fehlschlagen konnte. Diese Fehlerbehebung stellt sicher, dass Produktdaten zuverlässig exportiert werden und keine Produkt-IDs aufgrund von Fehlern im Zusammenhang mit LowStock übersprungen werden.<!--MDEE-1132-->
 
@@ -344,7 +344,7 @@ _20. Juni 2025_
 
 ![Fehlerbehebung](../assets/fix.svg) Exportieren Sie herunterladbare Adobe Commerce-Produktdaten mithilfe des Attributs `ac_downloadable` zur Verwendung mit Adobe Commerce Optimizer. <!--MDEE-1043-->
 
-![Fehlerbehebung bei kritischen Installationsfehlern in ](../assets/fix.svg) für Adobe Commerce Version 2.4.4. <!--MDEE-1074-->
+![Fehlerbehebung bei kritischen Installationsfehlern in &#x200B;](../assets/fix.svg) für Adobe Commerce Version 2.4.4. <!--MDEE-1074-->
 
 ### Version 103.4.5
 
