@@ -180,7 +180,7 @@ Befolgen Sie diese Anweisungen, wenn Sie [!DNL Live Search] auf einer bestehende
 
    >[!IMPORTANT]
    >
-   >`Magento_LiveSearchAdapter` wurde in dieser Phase aktiviert, obwohl es [ seit [!DNL Live Search] 4.0.0 ](release-notes.md#live-search-400) nicht mehr unterstützt wird. `Magento\Search\Model\EngineResolver` hängt davon ab, dass dieses Modul aktiviert ist. Wenn es deaktiviert wird, wird die vorhandene Storefront-Suche mit einem `500`-Fehler unterbrochen. `Magento_LiveSearchAdapter` kann auch nicht deaktiviert werden, während `Magento_LiveSearchMetrics` aktiviert ist, da der `composer.json` des `Magento_LiveSearchMetrics`-Moduls eine Abhängigkeit von `Magento_LiveSearchAdapter` deklariert. `Magento_LiveSearchMetrics` muss für diesen Workflow nicht deaktiviert werden.
+   >`Magento_LiveSearchAdapter` wurde in dieser Phase aktiviert, obwohl es [&#x200B; seit [!DNL Live Search] 4.0.0 &#x200B;](release-notes.md#live-search-400) nicht mehr unterstützt wird. `Magento\Search\Model\EngineResolver` hängt davon ab, dass dieses Modul aktiviert ist. Wenn es deaktiviert wird, wird die vorhandene Storefront-Suche mit einem `500`-Fehler unterbrochen. `Magento_LiveSearchAdapter` kann auch nicht deaktiviert werden, während `Magento_LiveSearchMetrics` aktiviert ist, da der `composer.json` des `Magento_LiveSearchMetrics`-Moduls eine Abhängigkeit von `Magento_LiveSearchAdapter` deklariert. `Magento_LiveSearchMetrics` muss für diesen Workflow nicht deaktiviert werden.
 
 1. Installieren Sie die Updates.
 
@@ -293,7 +293,7 @@ Bei der Installation von [!DNL Live Search] 4.0.0+ aktiviert das System standard
 
 Wenn Sie eine [!DNL Live Search]-Version älter als 4.0.0 haben, müssen Sie das Produktlisten-Widget manuell aktivieren.
 
-1. Vom *Administrator*, zu **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**gehen.
+1. Vom *Administrator*, zu **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;gehen.
 1. Wählen Sie unter **[!UICONTROL Live Search]** **[!UICONTROL Storefront Features]** aus.
 1. **[!UICONTROL Enable Product Listing Widgets]** auf `Yes` setzen.
 
