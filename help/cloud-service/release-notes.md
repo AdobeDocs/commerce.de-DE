@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 51684cdeb0f1e9f82c3dc5eee935510ddcf169f1
+source-git-commit: e3aef9c6f07c6ebda67dbadd8f7f5e202b8537fe
 workflow-type: tm+mt
-source-wordcount: '11751'
+source-wordcount: '11715'
 ht-degree: 0%
 ---
 # Versionshinweise
@@ -84,24 +84,24 @@ Weitere Informationen finden Sie unter [Commerce-Admin in Adobe Unified Experien
 
 ## Dezember 2026 - #2 {#latest}
 
-[!BADGE Sandbox]{type=Caution tooltip="Die aufgelisteten Elemente sind derzeit nur in Sandbox-Umgebungen verfügbar. Adobe stellt neue Versionen zunächst in Sandbox-Umgebungen zur Verfügung, um Zeit zum Testen bevorstehender Änderungen zu haben, bevor die Version in Produktionsumgebungen verfügbar ist."}
+<!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
-<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+[!BADGE Produktion]{type=Neutral tooltip="Die aufgelisteten Elemente sind derzeit in Produktionsumgebungen verfügbar."}
 
-Die folgenden Elemente werden am 8. Dezember 2026 in Produktionsumgebungen veröffentlicht.
+Die folgenden Elemente wurden am 8. Dezember 2026 in Produktionsumgebungen veröffentlicht.
 
 >[!BEGINSHADEBOX]
 
 ### Anhängen von PDF-Dateien an benutzerdefinierte E-Mails
 
-Der [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) REST-Endpunkt akzeptiert jetzt ein optionales `attachments`-Array, mit dem Sie Dateien wie eine Rückgabekennzeichnung mit einer E-Mail senden können. <!-- ACCS-2224 -->
+Der [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email#attach-files-to-an-email) REST-Endpunkt akzeptiert jetzt ein optionales `attachments`-Array, mit dem Sie Dateien wie eine Rückgabekennzeichnung mit einer E-Mail senden können. <!-- ACCS-2224 -->
 
 1. Laden Sie die Datei mit den [&#x200B; vordefinierten Upload-Endpunkten](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads) hoch, wobei Sie `mediaResourceType` auf `CUSTOM_EMAIL_ATTACHMENT` festlegen.
 1. Senden Sie die vom Upload zurückgegebene `key` im Array `attachments` mit einer optionalen `filename`, die dem Empfänger angezeigt werden soll.
 
 ### Ausgewählte Bestellungen stornieren
 
-Der neue `POST /V1/orders/:orderId/cancel-items` REST-Endpunkt bricht ausgewählte Bestellelemente ab, ohne den Rest der Bestellung zu beeinflussen.<!-- ACCS-2379, ACCS-2380 -->
+Der neue REST-Endpunkt [`POST /V1/orders/:orderId/cancel-items`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/order-management#cancel-selected-order-items) bricht ausgewählte Bestellelemente ab, ohne den Rest der Bestellung zu beeinflussen. <!-- ACCS-2379, ACCS-2380 -->
 
 Durch Stornieren ausgewählter Artikel werden Zahlungen oder Webhooks für die Stornierung ganzer Bestellungen des Triggers nicht ungültig.
 
@@ -113,12 +113,6 @@ Die Webhooks für die prozessexternen Gesamterfassung und Steuererhebung verwend
 * Produktzeilen in `oopQuote.items` der Webhook-Payload für den Steuereinzug enthalten die `line_key` des entsprechenden Warenkorbelements. <!-- CEXT-7102, ACCS-2275 -->
 * Verweisen Sie in den Artikelpreis- und Rabattantworten auf ein nicht gespeichertes Element, indem Sie auf `line_key` verweisen. Verwenden Sie `line_key` anstelle von `item_id` in einem `price_updates`-Eintrag oder Listenzeilenschlüssel in `discount_item_id_array`.
 * Warenkorbelemente in den Webhook-Payloads für nicht verarbeitete Gesamtsummen enthalten jetzt `is_virtual`, d. h. Elemente, die nicht gespeichert werden. <!-- ACCS-2383 -->
-
-### Auflisten der Bestell-Bearbeitungsketten eines Kunden
-
-Das neue GraphQL `Customer.order_chains`-Objekt listet die Bestellungsbearbeitungsketten eines Kunden, eine Originalbestellung und jede daraus bearbeitete Bestellung für die aktuelle Shop-Ansicht auf. Die Ketten mit der letzten Aktivität werden zuerst aufgeführt. <!-- ACCS-2226, ACCS-2248 -->
-
-Wenden Sie sich zur Aktivierung dieser Funktion an Ihren Adobe Commerce Customer Success Manager oder erstellen Sie ein Support-Ticket.
 
 ### Versandraten als nicht verfügbar markieren
 
@@ -132,7 +126,7 @@ Der neue synchrone Webhook `plugin.magento.out_of_process_payment_methods.api.re
 
 ### Abrufen vergleichbarer Produkte für die Erstellung von Admin-Aufträgen
 
-Neue Admin-REST-Endpunkte geben die verglichenen Produkte eines Kunden zurück, sodass eine benutzerdefinierte Seite „Bestellung erstellen“, die mit [!DNL Admin UI SDK] erstellt wurde, diese zum Warenkorb hinzufügen kann.
+Neue [Admin-REST-Endpunkte](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/customer-compare-lists) geben die verglichenen Produkte eines Kunden zurück, sodass eine benutzerdefinierte Seite „Auftrag erstellen“, die mit [!DNL Admin UI SDK] erstellt wurde, diese zum Warenkorb hinzufügen kann.
 
 * `GET /V1/customers/:customerId/compare-list/items` gibt die Produkte in der Vergleichsliste des Kunden zurück. <!-- ACCS-2331 -->
 
@@ -147,7 +141,7 @@ Für diese Funktion müssen [Berichte aktiviert werden](https://experienceleague
 
 ### Festlegen des Ablaufdatums für einzelne Gutscheine
 
-Warenkorbpreisregeln, die einen bestimmten Coupon verwenden, können jetzt für jeden Couponcode ein Ablaufdatum festlegen. <!-- CCSAAS-5883 -->
+Regeln zum Warenkorbpreis, die einen bestimmten Coupon verwenden, können jetzt für jeden Couponcode ein Ablaufdatum von [&#x200B; festlegen](https://experienceleague.adobe.com/de/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#coupon-expiration-dates). <!-- CCSAAS-5883 -->
 
 Um die Couponablaufdaten zu verwenden, aktivieren Sie **[!UICONTROL Use individual coupon expiration dates]** in der Warenkorbpreisregel. Diese Option ist für [!UICONTROL Specific Coupon]-Regeln verfügbar, die keine Gutscheincodes automatisch generieren.
 
