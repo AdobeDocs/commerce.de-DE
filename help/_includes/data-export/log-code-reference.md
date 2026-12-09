@@ -1,16 +1,16 @@
 ---
-source-git-commit: 12108447a29bb96f0d41d30176d8ef17b559b7a2
+source-git-commit: c4928783a89b338e057738d33a0b2a09ba155ce4
 workflow-type: tm+mt
-source-wordcount: '507'
+source-wordcount: '510'
 ht-degree: 0%
 ---
 # MDEE-Protokollcodes - Referenz
 
-Log-Code-Format: `CDE<group_id>-<log_id>` (z. B. `CDE01-02`)
+Protokollcodeformat: `CDE<group_id>-<log_id>` (z. B. `CDE01-02`)
 
 Quellen: `commerce-data-export`, `commerce-data-export-ee`, `saas-export`
 
-Codes werden nur Protokollmeldungen auf `error`-, `warning`- und `critical` zugewiesen. Nachrichten auf `info`-, `notice`- und `debug`-Ebene sind ausgeschlossen.
+Die Codes werden nur den Protokollmeldungen der Ebenen `error`, `warning` und `critical` zugewiesen. Nachrichten der Ebenen `info`, `notice` und `debug` sind ausgeschlossen.
 
 ## Gruppe 01: Datenerfassungsphase
 
@@ -105,6 +105,7 @@ Protokollcodes zu Fehlern oder Warnungen, die beim Planen oder Auslösen der Syn
 | CDE03-27 | Fehler | `CDE03-27 Failed to invalidate indexers after config "{config_section}" change. Error: {error_message}` |
 | CDE03-28 | Warnung | `CDE03-28 StagedCategoryUrlKeyChangeDetector: catalog category staging schema is not present; skipping staged url_key change detection.` |
 | CDE03-29 | Warnung | `CDE03-29 Product sync scheduling error on review summary change` |
+| CDE03-30 | Fehler | `CDE03-30 Product sync scheduling error on stock "{stock_id}" assignment change. Run resync. Error: {error_message}` |
 
 ## Gruppe 04: Allgemeine Fehler bei der Indizierung oder Konfiguration
 
