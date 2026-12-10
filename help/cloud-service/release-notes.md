@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: e3aef9c6f07c6ebda67dbadd8f7f5e202b8537fe
+source-git-commit: 6ccccc38ed86267d53fd616c7d6642d349f196bb
 workflow-type: tm+mt
-source-wordcount: '11715'
+source-wordcount: '11742'
 ht-degree: 0%
 ---
 # Versionshinweise
@@ -107,7 +107,7 @@ Durch Stornieren ausgewählter Artikel werden Zahlungen oder Webhooks für die S
 
 ### Identifizieren nicht gespeicherter Artikel im Warenkorb in Webhooks
 
-Die Webhooks für die prozessexternen Gesamterfassung und Steuererhebung verwenden jetzt die in [Adobe Commerce Webhooks 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes) hinzugefügten Schlüssel für den Warenkorb, sodass Apps mit Artikeln des Warenkorbs arbeiten können, bevor sie gespeichert werden:
+Die Webhooks [Gesamtsummen-Sammler](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/totals-collector-development-considerations#identify-cart-items) und [Steuererhebung](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/tax-use-cases#identify-cart-items) für prozessfremde Vorgänge verwenden jetzt die in [Adobe Commerce Webhooks 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes) hinzugefügten Zeilenschlüssel des Warenkorbs, sodass Apps mit Artikeln des Warenkorbs arbeiten können, bevor sie gespeichert werden:
 
 * Die Gesamt-Webhook-Payloads für Sammler (Rabatte, benutzerdefinierte Gebühren und Artikelpreise) enthalten `line_key` und `parent_line_key` jedes Warenkorbartikels.
 * Produktzeilen in `oopQuote.items` der Webhook-Payload für den Steuereinzug enthalten die `line_key` des entsprechenden Warenkorbelements. <!-- CEXT-7102, ACCS-2275 -->

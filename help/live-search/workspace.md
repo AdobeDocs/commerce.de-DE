@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 95022b175b70240714e2fee79f08c149907beabf
+source-git-commit: a962370edc2bb3d4632f87098c4dcbd39254e111
 workflow-type: tm+mt
-source-wordcount: '2389'
+source-wordcount: '2400'
 ht-degree: 0%
 ---
 # Einrichten der Live-Suche
@@ -196,7 +196,7 @@ Im folgenden Abschnitt werden die unterstützten und nicht unterstützten Commer
 | Stores > Konfiguration > Katalog > Katalog > Katalogsuche > Minimale Abfragelänge | Die bei einer Katalogsuche zulässige Mindestanzahl von Zeichen. | Ja | Ja |
 | Stores > Konfiguration > Katalog > Katalog > Katalogsuche > Produkte pro Seite für zulässige Rasterwerte | Bestimmt die Anzahl der in der Rasteransicht angezeigten Produkte. | Ja | Ja |
 | Stores > Konfiguration > Katalog > Katalog > Katalogsuche > Produkte pro Seite im Raster Standardwert | Bestimmt die Anzahl der Produkte, die standardmäßig in der Rasteransicht pro Seite angezeigt werden. | Ja. Max. 100 Produkte | Ja. Max. 100 Produkte |
-| Stores > Konfiguration > Katalog > Inventar > Nicht vorrätige Produkte anzeigen | Zeigt nicht vorrätige Produkte an. | Ja | Ja |
+| Stores > Konfiguration > Katalog > Inventar > Nicht vorrätige Produkte anzeigen | Zeigt nicht vorrätige Produkte an. In der [!DNL Adobe Commerce as a Cloud Service]-Admin nicht verfügbar. Siehe [Verwalten von nicht vorrätigen Produkten](manage-out-of-stock-products.md#api-filter). | Ja | Ja |
 | Stores > Konfiguration > Währung > Standardanzeigewährung | Die primäre Währung zur Anzeige von Preisen. | Ja | Ja |
 | Filialen > Konfiguration > Allgemein > Währungseinstellungen > Währungsoptionen > Basiswährung | Die primäre Währung, die für alle Online-Zahlungsvorgänge verwendet wird. | Ja | Ja |
 

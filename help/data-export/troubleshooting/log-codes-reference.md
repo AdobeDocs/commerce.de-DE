@@ -1,10 +1,10 @@
 ---
-title: '[ !Data Export] Protokollcodes-Referenz'
+title: '[ !Data Export]-Log-Codes-Referenz'
 description: Referenzliste für Datenexport-Log-Codes, Meldungen und Schweregrade, um Synchronisierungsprobleme zu beheben und zu entscheiden, wann eine teilweise oder vollständige Neusynchronisierung erforderlich ist.
 autotag-review: '2026-06-17T15:08:59.000Z'
 feature: Services
 exl-id: c1341863-1ec4-4d67-8ff2-821ef0a61f33
-last-update: 2026-10-26
+last-update: 2026-12-09
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -31,16 +31,16 @@ topic_v2:
     internal-label: Data management
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 92bcd22d78ab1d900161ae687bd354fea31d0233
+source-git-commit: 456efb7550c162085c10c9ead624af5e1f34e5aa
 workflow-type: tm+mt
 source-wordcount: '95'
 ht-degree: 0%
 ---
-# Referenz [!DNL Data Export] Protokollcodes
+# Referenz zu [!DNL Data Export] Protokollcodes
 
-Auf dieser Seite finden Sie eine Referenz für Datenexport-Protokollmeldungen, die Ihnen helfen, Synchronisierungsprobleme zu beheben und zu bestimmen, wann eine teilweise oder vollständige Neusynchronisierung erforderlich ist. Sie enthält nur Fehler-, Warnungs- und kritische Protokoll-Codes, die von der [!DNL Data Export]-Erweiterung ausgegeben werden.
+Auf dieser Seite finden Sie eine Referenz für Datenexport-Protokollmeldungen, die Ihnen helfen, Synchronisierungsprobleme zu beheben und zu bestimmen, wann eine teilweise oder vollständige Neusynchronisierung erforderlich ist. Sie enthält nur Fehler-, Warnungs- und kritische Log-Codes, die von der Erweiterung [!DNL Data Export] ausgegeben werden.
 
-Informationen [&#x200B; Protokolldateien und Anleitungen zur Fehlerbehebung finden Sie &#x200B;](logging.md) „Überprüfen von Protokollen und Fehlerbehebung“.
+Informationen zu Protokolldateien und Anleitungen zur Fehlerbehebung finden Sie unter [Protokolle überprüfen und Fehlerbehebung](logging.md).
 
 ## Details zum Log-Code
 
@@ -50,6 +50,6 @@ Informationen [&#x200B; Protokolldateien und Anleitungen zur Fehlerbehebung find
 
 >[!MORELIKETHIS]
 >
-> - [Überprüfen Sie die Protokolle und führen Sie eine Fehlerbehebung durch](logging.md)
+> - [Protokolle überprüfen und Fehler beheben](logging.md)
 > - [Fehlerbehebungsszenarien](troubleshooting-scenarios.md)
 > - [Feed-Tabellenschema](../reference/feed-table-reference.md)
