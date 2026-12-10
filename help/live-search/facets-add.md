@@ -81,7 +81,7 @@ Die Facette wird der Liste *Dynamische Facetten* hinzugefügt, die alphabetisch 
 | Feld | Beschreibung |
 |--- |--- |
 | Label | ([Nur Headless](facets-type.md)) Die [Facettenbeschriftung](facets-type.md), die in der Storefront sichtbar ist, kann aus Konsistenzgründen mit Ihrer Marke bearbeitet werden. |
-| Sortierungstyp | Die Methode, die zum [Sortieren von ](facets-type.md) Facetten verwendet wird. Alle [!DNL Commerce] Storefronts sortieren Facetten nur alphabetisch. Headless-Implementierungen können auch nach `Count` sortieren. Optionen:<br />Alphabetisch - Sortiert Facetten alphabetisch.<br />Anzahl - (nur Headless) Sortiert Facetten nach der Anzahl der gefundenen Übereinstimmungen. |
+| Sortierungstyp | Die Methode, die zum [Sortieren von &#x200B;](facets-type.md) Facetten verwendet wird. Alle [!DNL Commerce] Storefronts sortieren Facetten nur alphabetisch. Headless-Implementierungen können auch nach `Count` sortieren. Optionen:<br />Alphabetisch - Sortiert Facetten alphabetisch.<br />Anzahl - (nur Headless) Sortiert Facetten nach der Anzahl der gefundenen Übereinstimmungen. |
 | Maximaler Wert | Die maximale Anzahl von Werten, die für jede Facette in der Storefront angezeigt werden können. Facetten, die einen Wertebereich darstellen, sind gleichmäßig verteilt. Gültige Einträge: 0 - 100; Standard: 8 |
 
 ### Kontrollen
@@ -89,5 +89,5 @@ Die Facette wird der Liste *Dynamische Facetten* hinzugefügt, die alphabetisch 
 | Kontrolle | Beschreibung |
 |--- |--- |
 | ![Pin-Auswahl](assets/btn-pin-blue.png) | Fixiert oder hebt die Fixierung einer Facette an den Anfang der Liste *Filter* auf. |
-| ![Auswahl für weitere ](assets/btn-more.png) | Zeigt ein Menü mit weiteren Aktionen an, die auf die ausgewählte Facette angewendet werden können. Optionen: Bearbeiten, Löschen |
+| ![Auswahl für weitere &#x200B;](assets/btn-more.png) | Zeigt ein Menü mit weiteren Aktionen an, die auf die ausgewählte Facette angewendet werden können. Optionen: Bearbeiten, Löschen |
 | ![Auswahl verschieben](assets/btn-move.png) | Verwenden Sie das Symbol *Verschieben*, um eine fixierte Facette an eine andere Stelle im Abschnitt *Facetten fixieren* zu ziehen. |

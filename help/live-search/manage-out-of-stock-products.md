@@ -48,7 +48,7 @@ Verwenden Sie die Inventarkonfiguration, um nicht vorrätige Produkte aus Storef
 >
 >Die Einstellung **[!UICONTROL Display Out of Stock Products]** ist nur in [!DNL Adobe Commerce] in der Cloud-Infrastruktur und lokal verfügbar. Sie ist in der [!DNL Adobe Commerce as a Cloud Service]-Admin nicht verfügbar. Verwenden Sie für [!DNL Adobe Commerce as a Cloud Service] stattdessen den [API-Filter](#api-filter).
 
-1. Vom *Administrator*, zu **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**gehen.
+1. Vom *Administrator*, zu **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**&#x200B;gehen.
 
 1. **[!UICONTROL Display Out of Stock Products]** auf **[!UICONTROL No]** setzen.
 

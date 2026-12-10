@@ -24,7 +24,7 @@ Facetten gibt es in verschiedenen Typen, und sie werden nur dann in der Liste *F
 
 ## Facettenbeschriftungen
 
-Facettenbeschriftungen können im Facettenarbeitsbereich [ bearbeitet werden.](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/facets/workspace)
+Facettenbeschriftungen können im Facettenarbeitsbereich [&#x200B; bearbeitet werden.](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/facets/workspace)
 
 ## Sortiertyp
 
