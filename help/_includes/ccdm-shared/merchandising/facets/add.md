@@ -1,12 +1,12 @@
 ---
-source-git-commit: 06042742e80262e45d6f0ccd11036d48a861f267
+source-git-commit: 2dfbe2a0e2f608fd7ba24e88673c97cc581c2292
 workflow-type: tm+mt
-source-wordcount: '443'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.de-DE/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
+https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -72,7 +72,7 @@ Die Nadel ändert sich, wenn sie angeklickt wird, und wird verwendet, um die Fac
 1. Klicken Sie auf **Löschen**.
 1. Klicken Sie nach Aufforderung zur Bestätigung auf **Facette löschen**.
 
-   Die gelöschte Facette verschwindet sofort aus nicht zwischengespeicherten Storefront-Anfragen. Zwischengespeicherte Anfragen können ihn bis zu 15 Minuten lang anzeigen.
+   Die gelöschte Facette verschwindet sofort aus der Storefront.
 
 ## Weitere Informationen
 
