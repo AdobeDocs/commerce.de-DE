@@ -150,7 +150,7 @@ Weitere Informationen zu Suchregeln:
 
 ### Verwenden von Produktmetadaten
 
-Stellen Sie sicher, dass [ genaue und detaillierte Produktattribute als durchsuchbar eingerichtet sind](workspace.md#set-attributes-as-searchable). Beachten Sie, dass die Attribute „SKU“, „Name“ und „Kategorie“ standardmäßig durchsuchbar sind und nicht von der Suche ausgeschlossen werden können. Verwenden Sie für optimale Ergebnisse keine Leerzeichen in Ihren SKUs.
+Stellen Sie sicher, dass [&#x200B; genaue und detaillierte Produktattribute als durchsuchbar eingerichtet sind](workspace.md#set-attributes-as-searchable). Beachten Sie, dass die Attribute „SKU“, „Name“ und „Kategorie“ standardmäßig durchsuchbar sind und nicht von der Suche ausgeschlossen werden können. Verwenden Sie für optimale Ergebnisse keine Leerzeichen in Ihren SKUs.
 
 Die Auswahl der Attribute, die durchsuchbar gemacht werden sollen, hat einen großen Einfluss auf die Suchqualität. Wenn Sie zu viele Attribute durchsuchbar machen, kann dies die Relevanz reduzieren und zu unerwarteten Übereinstimmungen führen, selbst wenn es die Anzahl der zurückgegebenen Ergebnisse erhöht. In diesem Abschnitt wird erläutert, wie Sie durchsuchbare Attribute bewusst auswählen, um ein Gleichgewicht zwischen Abdeckung und Relevanz herzustellen.
 
