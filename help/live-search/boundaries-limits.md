@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
+source-git-commit: 24e62676bf78c0e825c70e1b03fcf0d9f640c8b5
 workflow-type: tm+mt
-source-wordcount: '1471'
+source-wordcount: '1284'
 ht-degree: 0%
 ---
 # Grenzen und Beschränkungen
@@ -125,10 +125,4 @@ Wenn es um die Site-Suche geht, bietet Ihnen Adobe Commerce Optionen. Um sicherz
 
 ## Fehlerbehebung
 
-Hilfe bei der Fehlerbehebung bei häufigen Problemen in [!DNL Live Search] finden Sie in den folgenden Knowledgebase-Artikeln:
-
-- [[!DNL Live Search] Katalog nicht synchronisiert](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-catalog-data-sync) - Bietet Lösungen für Fälle, in denen Produktkatalogdaten nicht ordnungsgemäß zwischen Ihrem Adobe Commerce-Store und dem Live Search-Service synchronisiert werden. In diesem Artikel wird beschrieben, wie Sie den Synchronisierungsstatus überprüfen, Synchronisierungsfehler identifizieren und Datensynchronisierungsprobleme beheben.
-- [[!DNL Live Search] Dashboard und Suchergebnis-Ranking sind falsch](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-dashboard-ranking-incorrect) - Behebt Probleme, bei denen die im Dashboard der Live-Suche angezeigten Suchergebnisse oder Leistungsmetriken nicht wie erwartet angezeigt werden. In diesem Artikel wird erläutert, wie Sie bei Ranking-Diskrepanzen und Inkonsistenzen von Dashboard-Daten helfen können.
-- [[!DNL Live Search] Facetten sind nicht alphabetisch sortiert](https://experienceleague.adobe.com/de/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-facets-not-sorted) - Löst das Problem, dass Facettenwerte in unerwarteter Reihenfolge statt alphabetisch angezeigt werden. In diesem Artikel finden Sie Schritte zum Konfigurieren und Korrigieren des Facettensortierverhaltens in Ihrer Storefront.
-
-Wenn Sie zusätzliche Hilfe benötigen, wenden Sie sich an den [Support](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide).
+Lösungen für häufige [!DNL Live Search] Probleme finden Sie unter [Fehlerbehebung [!DNL Live Search]](playbook.md).

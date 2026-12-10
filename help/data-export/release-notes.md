@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 27d636e0b82e34475daeddaf79838d2c74312dfd
+source-git-commit: 94ad94a945c85540c28fd01034699d407322d6c3
 workflow-type: tm+mt
-source-wordcount: '3813'
+source-wordcount: '3851'
 ht-degree: 0%
 ---
 # [!DNL SaaS Data Export Extension] Versionshinweise
@@ -60,6 +60,14 @@ Zu den Aktualisierungen gehören:
 >Die Erweiterung [!DNL SaaS data export] ist eine Sammlung von Modulen, die automatisch mit [!DNL Live Search], [!DNL Product Recommendations] und [!DNL Catalog Service] installiert wird. Sie können die auf Ihrem System installierte Version mithilfe von [!DNL Composer] überprüfen. In einigen Fällen empfiehlt es sich, ein Upgrade der Datenexporterweiterung auf dem System durchzuführen, um Fehlerbehebungen oder neue Funktionen zu erhalten, ohne die Commerce Service-Version zu aktualisieren.
 
 ## Versionen 2026 {#release-notes-2026}
+
+### Version 103.6.3
+
+_9. Dezember 2026_
+
+![Korrektur](../assets/fix.svg) Es besteht nun die Möglichkeit, benutzerdefinierte Kategorieattribute über den Administrator zu definieren und zu verwalten. <!--MDEE-1463-->
+![Korrektur](../assets/fix.svg) der Preisgestaltung der Stufe, wenn verschiedene Rabatttypen angewendet werden. <!--MDEE-1494-->
+![Fehlerbehebung](../assets/fix.svg) Fehlerbehebung bei Produktverfügbarkeitsaktualisierungen beim Wechsel der Lager. <!--MDEE-729-->
 
 ### Version 103.6.2
 
