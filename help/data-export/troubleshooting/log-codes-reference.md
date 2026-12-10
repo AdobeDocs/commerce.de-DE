@@ -1,5 +1,5 @@
 ---
-title: '[!Data Export]-Log-Codes-Referenz'
+title: '[ !Data Export]-Log-Codes-Referenz'
 description: Referenzliste für Datenexport-Log-Codes, Meldungen und Schweregrade, um Synchronisierungsprobleme zu beheben und zu entscheiden, wann eine teilweise oder vollständige Neusynchronisierung erforderlich ist.
 autotag-review: '2026-06-17T15:08:59.000Z'
 feature: Services
