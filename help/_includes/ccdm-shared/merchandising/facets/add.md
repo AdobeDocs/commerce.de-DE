@@ -1,12 +1,12 @@
 ---
-source-git-commit: 4032a0871d0a9b129ad870c93f62a2a7596ea8b7
+source-git-commit: 06042742e80262e45d6f0ccd11036d48a861f267
 workflow-type: tm+mt
-source-wordcount: '463'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.de-DE/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
+https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -22,24 +22,24 @@ Jedes filterbare Produktattribut kann als Facette verwendet werden. Facetten hel
 
 ## Facette erstellen
 
-1. Wählen Sie im Menü _Merchandising_ > **Facetten** und klicken Sie dann auf **Facetten erstellen**.
-1. In der Liste *Facetten erstellen* verfügt jedes verfügbare Attribut über eine separate ![Hinzufügen](/help/assets/ccdm-shared/facets/btn-add.png). Führen Sie einen der folgenden Schritte aus:
+1. Wählen Sie im Menü _Merchandising_ > **Facetten** aus und klicken Sie dann auf **Facetten erstellen**.
+1. In der Liste *Facetten erstellen* verfügt jedes verfügbare Attribut über eine separate ![Schaltfläche zum Hinzufügen](/help/assets/ccdm-shared/facets/btn-add.png). Führen Sie einen der folgenden Schritte aus:
 
-   - Wählen Sie in *Liste* Facettenattribute“ das Produktattribut aus, das Sie als Facette verwenden möchten, und klicken Sie auf **Hinzufügen**.
-   - Um ein bestimmtes Produktattribut zu finden, geben Sie die ersten Zeichen des Attributnamens in das Feld *Suche* ein. Klicken Sie dann auf **Hinzufügen**.
+   - Wählen Sie in der Liste *Facettenattribute* das Produktattribut aus, das Sie als Facette verwenden möchten, und klicken Sie auf **Hinzufügen**.
+   - Um ein bestimmtes Produktattribut zu finden, geben Sie die ersten Zeichen des Attributnamens in das Feld *Suchen* ein. Klicken Sie anschließend auf **Hinzufügen**.
 
-   Die Facette wird am unteren Rand der Liste *Dynamische Facetten* hinzugefügt und die Schaltfläche *Änderungen veröffentlichen* wird verfügbar.
+   Die Facette wird am Ende der Liste *Dynamische Facetten* hinzugefügt.
 
-1. Wenn die hinzuzufügende Facette nicht gefunden werden kann, verwenden Sie die [Metadaten-API](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"}, um den `filterable` Parameter festzulegen:
+1. Wenn die hinzuzufügende Facette nicht gefunden werden kann, verwenden Sie die [Metadaten-API](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"}, um den `filterable`-Parameter festzulegen:
 
    `"filterable": true`
 
-   Die Facette wird in der Storefront verfügbar, wenn der Katalog das nächste Mal mit der Merchandising Services-Datenschicht synchronisiert wird. Wenn die Facette nach zwei Stunden nicht verfügbar ist, finden Sie weitere Informationen unter [Datensynchronisierung](../../setup/data-sync.md).
+   Die Facette wird in der Storefront verfügbar, wenn der Katalog das nächste Mal mit der Merchandising Services-Datenschicht synchronisiert wird. Wenn die Facette nach zwei Stunden nicht verfügbar ist, lesen Sie [Datensynchronisierung](../../setup/data-sync.md).
 
 ## Facetteneigenschaften bearbeiten (optional)
 
 1. Suchen Sie die Facette, die Sie bearbeiten möchten.
-1. Klicken Sie auf den (![Mehr-Selektor](/help/assets/ccdm-shared/recommendations/btn-more.png)) mehr-Selektor.
+1. Klicken Sie auf den Selektor (![Weitere Auswahl](/help/assets/ccdm-shared/recommendations/btn-more.png)).
 1. Klicken Sie im Menü auf **Bearbeiten**. Passen Sie dann die folgenden Eigenschaften nach Bedarf an:
 
    - Beschriftung - Geben Sie die Facettenbeschriftung ein, die Sie verwenden möchten.
@@ -52,15 +52,15 @@ Jedes filterbare Produktattribut kann als Facette verwendet werden. Facetten hel
 
 ## Facetten anheften/lösen
 
-Die Nadel ändert ihre Farbe, wenn Sie darauf klicken, und wird verwendet, um die Facette entweder in den Abschnitt *Angeheftete Facetten* oder in den Abschnitt *Dynamische Facetten* zu verschieben.
+Die Nadel ändert sich, wenn sie angeklickt wird, und wird verwendet, um die Facette entweder in den Abschnitt *Angeheftete Facetten* oder in den Abschnitt *Dynamische Facetten* zu verschieben.
 
 1. Um eine Facette an den Anfang der Liste *Filter* zu setzen, suchen Sie die Facette in der Liste *Dynamische Facetten* und klicken Sie auf den grauen Pin (![Pin-Auswahl](/help/assets/ccdm-shared/facets/btn-pin-gray.png)).
 
-   Die Nadel wird blau und die Facette wird in den Abschnitt *Facetten*.
+   Die Nadel wird blau und die Facette wird in den Abschnitt *Facetten mit Pins* verschoben.
 
-1. Um eine Facette zu lösen, suchen Sie die Facette in der Liste *Facetten angeheftet* und klicken Sie auf die blaue Nadel (![Nadel-Selektor](/help/assets/ccdm-shared/facets/btn-pin-blue.png)).
+1. Um eine Facette zu lösen, suchen Sie die Facette in der Liste *Angeheftete Facetten* und klicken Sie auf die blaue Nadel (![Pin-Auswahl](/help/assets/ccdm-shared/facets/btn-pin-blue.png)).
 
-   Der Stift wird grau und die Facette wird in den Abschnitt *Dynamische Facetten* verschoben.
+   Der Stift wird grau und die Facette wird zum Abschnitt *Dynamische Facetten* verschoben.
 
 >[!NOTE]
 >
@@ -68,17 +68,13 @@ Die Nadel ändert ihre Farbe, wenn Sie darauf klicken, und wird verwendet, um di
 
 ## Facetten löschen
 
-1. Suchen Sie die Facette in der Liste und klicken Sie auf den Selektor ![Weitere Auswahl](/help/assets/ccdm-shared/recommendations/btn-more.png).
-1. Klicken Sie **Löschen**.
-1. Wenn Sie zum Bestätigen aufgefordert werden, klicken Sie auf **Facette löschen**.
-Die Facette wird aus der Storefront entfernt, nachdem die Änderungen veröffentlicht wurden.
+1. Suchen Sie die Facette in der Liste und klicken Sie auf die Auswahl (![Weitere Auswahl](/help/assets/ccdm-shared/recommendations/btn-more.png)).
+1. Klicken Sie auf **Löschen**.
+1. Klicken Sie nach Aufforderung zur Bestätigung auf **Facette löschen**.
 
-## Änderungen veröffentlichen
-
-1. Um die Storefront mit Ihren Änderungen zu aktualisieren, klicken Sie auf **[!UICONTROL Publish]**.
-1. Warten Sie etwa 15 Minuten, bis die Aktualisierungen in Ihrem Store angezeigt werden.
+   Die gelöschte Facette verschwindet sofort aus nicht zwischengespeicherten Storefront-Anfragen. Zwischengespeicherte Anfragen können ihn bis zu 15 Minuten lang anzeigen.
 
 ## Weitere Informationen
 
-- Informationen zum Konfigurieren von Preisvarianten und Gruppierungen finden Sie unter [Einstellungen](../../settings.md).
-- Erfahren Sie mehr über die [Arten](type.md) von Facetten.
+- Informationen zum Konfigurieren von Preisfacettierungsintervallen und Gruppierungen finden Sie unter [Einstellungen](../../settings.md).
+- Erfahren Sie mehr über die [Facettentypen](type.md).

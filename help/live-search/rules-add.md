@@ -17,23 +17,21 @@ role_v2:
 topic_v2:
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 0a8adc9dc2c13e0f74fa21b0fbdeb3b904a9bcc6
+source-git-commit: f04d6b923f27116409c9b3b51a3431c8053653df
 workflow-type: tm+mt
-source-wordcount: 2878
+source-wordcount: '2833'
 ht-degree: 0%
-
 ---
-
 # Regeln hinzufügen
 
 Um eine Regel zu erstellen, müssen Sie zunächst mit dem Regeleditor die Bedingungen im Abfragetext des Käufers definieren, unter denen die zugehörigen Ereignisse Trigger werden. Füllen Sie dann die Regeldetails aus, testen Sie die Ergebnisse und veröffentlichen Sie die Regel.
 
 ## Regel hinzufügen
 
-1. Gehen Sie im Admin zu **Marketing** > SEO &amp; Search > **[!DNL Live Search]**.
-1. Legen Sie den **Bereich** fest, um die [Store-Ansicht](https://experienceleague.adobe.com/de/docs/commerce-admin/start/setup/websites-stores-views#scope-settings) zu identifizieren, für die die Regel gilt.
-1. Klicken Sie auf den **Merchandising suchen**-Arbeitsbereich.
-1. Klicken Sie **Regel hinzufügen**, um den Regeleditor zu starten.
+1. Gehen Sie im Administrator zu **Marketing** > SEO und Suche > **[!DNL Live Search]**.
+1. Legen Sie den **Bereich** fest, um die [Store-Ansicht](https://experienceleague.adobe.com/en/docs/commerce-admin/start/setup/websites-stores-views#scope-settings) zu identifizieren, für die die Regel gilt.
+1. Klicken Sie auf den **Merchandising-Arbeitsbereich durchsuchen**.
+1. Klicken Sie auf **Regel hinzufügen**, um den Regeleditor zu starten.
 
 ## Regeltyp
 
@@ -54,10 +52,10 @@ Bedingungen sind die Voraussetzungen für den Trigger eines Ereignisses. Eine Re
 
 ### Einzel-Bedingung
 
-1. Wählen *unter „Regel erstellen* die **Bedingung** aus und befolgen Sie die Anweisungen, um die Anweisung abzuschließen.
+1. Wählen Sie unter *Regel erstellen* die zu erfüllende **Bedingung** aus und befolgen Sie die Anweisungen, um die Anweisung abzuschließen.
 
-   * Suchanfrage enthält : Geben Sie die Textzeichenfolge ein, die in der Abfrage des Erstkäufers enthalten sein muss. Die Einstellung Übereinstimmung bestimmt das Ausmaß, in dem die Abfrage des Käufers mit dem Katalog übereinstimmt. Optionen: <br /> Beliebig - Jeder Teil des Abfragetextes des Käufers kann mit der Bedingung übereinstimmen.<br />Alle - Die Abfrage des Käufers muss der Bedingung entsprechen.
-   * Suchabfrage ist - Geben Sie eine Textzeichenfolge ein, die genau mit der Abfrage des Erstkäufers übereinstimmt. Zum Beispiel: „Yogahose“. Regeln mit den `All` &quot;`Search query is`&quot; und „Übereinstimmung“ können nur eine Bedingung haben.
+   * Suchanfrage enthält : Geben Sie die Textzeichenfolge ein, die in der Abfrage des Erstkäufers enthalten sein muss. Die Einstellung Übereinstimmung bestimmt das Ausmaß, in dem die Abfrage des Käufers mit dem Katalog übereinstimmt. Optionen:<br /> Beliebig - Jeder Teil des Abfragetextes des Käufers kann mit der Bedingung übereinstimmen.<br />Alle - Alle Abfragen des Käufers müssen mit der Bedingung übereinstimmen.
+   * Suchabfrage ist - Geben Sie eine Textzeichenfolge ein, die genau mit der Abfrage des Erstkäufers übereinstimmt. Zum Beispiel: „Yogahose“. Regeln mit `Search query is` und Übereinstimmung `All` können nur eine Bedingung haben.
    * Suchabfrage beginnt mit : Geben Sie ein Zeichen oder eine Zeichenfolge ein, die am Anfang der Abfrage des Erstkäufers stehen muss.
    * Suchabfrage endet mit : Geben Sie ein Zeichen oder eine Zeichenfolge ein, die am Ende der Abfrage des Erstkäufers stehen muss.
 
@@ -67,22 +65,22 @@ Bedingungen sind die Voraussetzungen für den Trigger eines Ereignisses. Eine Re
 
 1. Um andere Abfragen zu testen, ändern Sie den Abfragetext im Suchfeld *Regel testen* und drücken Sie **Return**.
 Zunächst rendert der Testbereich die Abfrage aus dem Suchfeld Bedingungen . Jetzt wird die Abfrage jedoch aus dem Feld Testabfrage gerendert. Im Testbereich wird jeweils nur eine Abfrage gerendert.
-1. Wenn Ihnen das Ergebnis gefällt, aktualisieren Sie den Text im Suchfeld *Bedingungen* . Klicken Sie dann auf eine beliebige Stelle auf der Seite, um die Ergebnisse im Testbereich zu aktualisieren.
+1. Wenn Ihnen das Ergebnis gefällt, aktualisieren Sie den Text im Suchfeld *Bedingungen*. Klicken Sie dann auf eine beliebige Stelle auf der Seite, um die Ergebnisse im Testbereich zu aktualisieren.
 1. Um eine einfache Regel mit einer Bedingung zu erstellen, gehen Sie zu Schritt 3: [Ereignisse hinzufügen](#manual-ranking).
 
 ### Mehrere Bedingungen
 
 1. Um eine Regel mit mehreren Bedingungen zu erstellen, klicken Sie auf **Bedingung hinzufügen**.
-Eine Regel kann bis zu zehn Bedingungen enthalten. Der logische Operator, der zwei Bedingungen verknüpft, basiert auf der aktuellen Einstellung *Übereinstimmung*. Standardmäßig ist *Match* `All` und der logische Operator ist `AND`.
+Eine Regel kann bis zu zehn Bedingungen enthalten. Der logische Operator, der zwei Bedingungen verknüpft, basiert auf der aktuellen Einstellung für *Übereinstimmung*. Standardmäßig ist *Übereinstimmung* `All` und der logische Operator `AND`.
 
-1. Wählen Sie die zweite Bedingung aus und geben Sie den erforderlichen Abfragetext ein.
+1. Select erstellt die zweite Bedingung und gibt den erforderlichen Abfragetext ein.
 
-1. Um die Logik der Regel zu ändern, ändern Sie die Einstellung **Übereinstimmung**, um zu bestimmen, wie genau die Suchkriterien des Käufers mit der Abfragebedingung übereinstimmen müssen. Legen **Match** auf eine der folgenden Einstellungen fest:
+1. Um die Logik der Regel zu ändern, ändern Sie die Einstellung **Übereinstimmung**, um zu bestimmen, wie genau die Suchkriterien des Käufers mit der Abfragebedingung übereinstimmen müssen. Legen Sie **Übereinstimmung** auf einen der folgenden Werte fest:
 
    * Beliebig - (Standard) Alle logischen Operatoren in der Regel sind auf `OR` festgelegt, und die Ergebnisse werden im Testbereich angezeigt.
    * Alle - Alle logischen Operatoren in der Regel sind auf `AND` festgelegt, und die Ergebnisse werden im Testbereich angezeigt.
 
-   Der *Match*-Wert bestimmt den logischen Operator, der zum Verbinden mehrerer Bedingungen verwendet wird. Durch Ändern der *Übereinstimmung*-Einstellung werden alle logischen Operatoren in der Regel geändert. `AND` und `OR` können nicht in derselben Regel kombiniert werden.
+   Der Wert *Übereinstimmung* bestimmt den logischen Operator, der zum Verbinden mehrerer Bedingungen verwendet wird. Durch Ändern der Einstellung *Übereinstimmung* werden alle logischen Operatoren in der Regel geändert. `AND` und `OR` können nicht in derselben Regel kombiniert werden.
 
    In diesem Beispiel gibt es zwei separate Abfragen, die nach „Yoga“ oder „Hose“ suchen, anstatt nach „Yoga-Hose“ zu suchen. Diese Regel ist weniger spezifisch und wird häufiger in der Storefront ausgelöst als in der anderen.
 
@@ -100,56 +98,52 @@ Store-Inhaber können die folgenden Arten von Rangfolgestrategien einrichten:
 * Am häufigsten gekauft: Hierbei werden Produkte nach Gesamteinkäufen pro SKU in den letzten 7 Tagen sortiert.
 * Am häufigsten zum Warenkorb hinzugefügt - Ordnet die Aktivitäten „Zum Warenkorb hinzufügen“ in den letzten 7 Tagen der Reihe nach zu.
 * Am häufigsten angezeigt: Sortiert die Gesamtzahl der Ansichten pro SKU in den letzten 7 Tagen.
-* Empfohlen für Sie - Verwendet den `viewed-viewed` Datenpunkt - Käufer, die diese SKU angesehen haben, haben sich auch diese anderen SKUs angesehen.
+* Empfohlen für Sie - Verwendet den Datenpunkt `viewed-viewed` - Käufer, die diese SKU angesehen haben, haben sich auch diese anderen SKUs angesehen.
 * Trends: Blicken Sie auf die Seitenansichtsereignisse der letzten 72 Stunden für Hintergrundereignisse und 24 Stunden für Vordergrundereignisse zurück.
 * Keine: Die Produkte werden nach Relevanz sortiert.
 
-Wählen Sie den Strategietyp für die Regel aus. Das **[!UICONTROL Test your rule]** zeigt die erwarteten Ergebnisse an.
+Select : Der Strategietyp für die Regel. Das Fenster **[!UICONTROL Test your rule]** zeigt die erwarteten Ergebnisse an.
 
 ### Verhaltenssignale für konfigurierbare Produkte und Varianten {#behavioral-signals-variants}
 
-**[!DNL Live Search]** erfasst Verhaltenssignale wie Ansichten, Warenkorbereignisse und Käufe für das spezifische Produkt, mit dem ein Käufer interagiert. Für ein konfigurierbares Produkt bedeutet dies, dass Signale auf der Ebene **Variante** (einfaches Produkt) aufgezeichnet werden, nicht gegen das konfigurierbare übergeordnete Element.
+**[!DNL Live Search]** sammelt Verhaltenssignale, z. B. Ansichten, Warenkorbereignisse und Käufe, für das spezifische Produkt, mit dem ein Käufer interagiert. Für ein konfigurierbares Produkt bedeutet dies, dass Signale auf der Ebene **Variante** (einfaches Produkt) aufgezeichnet werden, nicht auf der Ebene des konfigurierbaren übergeordneten Elements.
 
-Beim Einordnen eines konfigurierbaren Produkts aggregiert **[!DNL Live Search]** die Verhaltenssignale, die von allen Varianten erfasst werden, und rollt sie zum konfigurierbaren übergeordneten Element hoch. Die Rangfolge eines konfigurierbaren Produkts spiegelt die kombinierten Signale jeder Variante wider, nicht nur einer.
+Beim Einordnen eines konfigurierbaren Produkts aggregiert **[!DNL Live Search]** die Verhaltenssignale, die von allen Varianten erfasst werden, und aggregiert sie zum konfigurierbaren übergeordneten Element. Die Rangfolge eines konfigurierbaren Produkts spiegelt die kombinierten Signale jeder Variante wider, nicht nur einer.
 
 Diese Aggregation erfolgt innerhalb des Bereichs der durchsuchten Kategorie. Eine Variante trägt ihre Verhaltenssignale nur zum Ranking-Score des konfigurierbaren übergeordneten Elements für Kategorien bei, denen diese **Variante** zugewiesen ist. Wenn eine Variante in einer Kategorie fehlt, werden ihre Signale nicht auf den Rang des übergeordneten Elements in dieser Kategorie angerechnet, auch wenn das konfigurierbare übergeordnete Element selbst dort zugewiesen ist.
 
-**Best Practice:** Überprüfen Sie Kategoriezuweisungen für alle Produktvarianten, insbesondere in Katalogen, die größen-, farbige oder andere variantenspezifische Kategoriestrukturen verwenden, um zu bestätigen, dass jede Variante jeder Kategorie zugewiesen ist, in der sie angezeigt wird und das Ranking beeinflusst.
+**Best Practice:** Prüfen Sie Kategoriezuweisungen für alle Produktvarianten, insbesondere in Katalogen, die größen-, farbige oder andere variantenspezifische Kategoriestrukturen verwenden, um zu bestätigen, dass jede Variante jeder Kategorie zugewiesen ist, in der sie angezeigt wird und die Rangfolge beeinflusst.
 
 **Beispiel:**
 
-Ein Merchandiser organisiert einen Katalog in größenspezifische Unterkategorien, wie **200g** und **500g**. Ein konfigurierbares Produkt hat zwei Varianten, eine für jede Größe. Wenn nur die Variante 200g der Kategorie 200g zugewiesen wird, tragen Käufe und Ansichten der Variante 500g nicht zum Ranking-Score des konfigurierbaren Produkts auf der Kategorieseite für 200g bei, auch wenn sich die Variante 500g an anderer Stelle gut verkauft. Das konfigurierbare Produkt kann dann auf der Kategorieseite 200g einen niedrigeren Rang als erwartet oder außerhalb des Bereichs mit der tatsächlichen Verkaufsleistung liegen. Durch die Zuweisung beider Varianten zu ihren jeweiligen Kategorien wird die Nichtübereinstimmung behoben.
+Ein Merchandiser organisiert einen Katalog in größenspezifische Unterkategorien, z. B. **200g** und **500g**. Ein konfigurierbares Produkt hat zwei Varianten, eine für jede Größe. Wenn nur die Variante 200g der Kategorie 200g zugewiesen wird, tragen Käufe und Ansichten der Variante 500g nicht zum Ranking-Score des konfigurierbaren Produkts auf der Kategorieseite für 200g bei, auch wenn sich die Variante 500g an anderer Stelle gut verkauft. Das konfigurierbare Produkt kann dann auf der Kategorieseite 200g einen niedrigeren Rang als erwartet oder außerhalb des Bereichs mit der tatsächlichen Verkaufsleistung liegen. Durch die Zuweisung beider Varianten zu ihren jeweiligen Kategorien wird die Nichtübereinstimmung behoben.
 
 ### Intelligente Ranking-Optimierung {#intelligent-ranking-boost}
 
-Für **Empfohlen für Sie**, **Am häufigsten angezeigt**, **Am häufigsten gekauft**, **Am häufigsten zum Warenkorb hinzugefügt** und **Trending** zeigt der Editor **[!UICONTROL Intelligent Ranking Boost]** (den Verstärkungsfaktor) an. Er wird nicht verwendet, wenn Sie &quot;**&quot;**.
+Für **Empfohlen für Sie**, **Am häufigsten angezeigt**, **Am häufigsten gekauft**, **Am häufigsten zum Warenkorb hinzugefügt** und **Trend**, zeigt der Editor **[!UICONTROL Intelligent Ranking Boost]** (den Verstärkungsfaktor) an. Er wird nicht verwendet, wenn Sie **Keine** auswählen.
 
-Verwenden Sie diese Steuerung, um abzuwägen, wie stark **Verhaltenssignale** die Sortierung in Bezug auf **textliche Relevanz** auf der Suche und in Bezug auf andere Rangfolgesignale auf **Kategorieseiten** und **Standardlisten**. Der Boost ist für **Suchabfrageregeln**, **Standardregeln** und **Kategorie-Merchandising-Regeln** verfügbar. Jede Regel speichert ihren eigenen Wert.
+Verwenden Sie dieses Steuerelement, um abzuwägen, wie stark **Verhaltenssignale** die Sortierung in Bezug auf die **Textrelevanz** bei der Suche und in Bezug auf andere Rangfolgesignale auf **Kategorieseiten** und **Standardlisten** beeinflussen. Der Boost ist für **Suchabfrageregeln**, **Standardregeln** und **Kategorie-Merchandising-Regeln** verfügbar. Jede Regel speichert ihren eigenen Wert.
 
 | Verhalten | Detail |
 | --- | --- |
 | Standard | `5` (entspricht dem vorherigen festen Verhaltensmultiplikator). |
-| Bereich | Von `1` (sanfter Verhaltenseinfluss) bis `100` (stärkerer Einfluss). |
+| Bereich | Von `1` (sanfterer Verhaltenseinfluss) bis `100` (stärkerer Einfluss). |
 | Umfang | Gilt nur für Abfragen oder Listeneinträge, die das Ziel der Regel sind. Andere Regeln behalten ihre eigenen Verstärkungswerte bei. |
 | Vorschau | Die Regelvorschau verwendet denselben Verstärkungsfaktor wie Live-Ergebnisse für diese Regel. |
-| Indizierung | Wird zur **Abfragezeit** angewendet. Sie benötigen keinen Katalog neu synchronisieren oder vollständig neu indizieren, nur weil Sie diese Einstellung geändert haben. |
+| Indizierung | Wird zur **Abfragezeit** angewendet. Sie benötigen keinen Katalog, der neu synchronisiert oder vollständig neu indiziert werden muss, nur weil Sie diese Einstellung geändert haben. |
 
-**Wann muss der Verstärker erhöht oder verringert werden**
+**Wann der Verstärker erhöht oder verringert werden soll**
 
-* **Erhöhen** Wenn Strategien wie **Am häufigsten angezeigt** SKUs mit hohem Engagement für mehrdeutige oder umfassende Abfragen aggressiver aufzeigen sollten, ohne jeden Steckplatz manuell anzuheften.
-* **Niedriger** Der Boost, wenn Sie die Qualität der Textübereinstimmung benötigen, um die Liste strenger zu gestalten, und Verhaltensdaten sollten die Reihenfolge nur geringfügig verbessern.
+* **Erhöhen** Sie den Schub, wenn Strategien wie **Am häufigsten angezeigt** für mehrdeutige oder umfassende Abfragen mit hoher Interaktion aggressiver SKUs aufzeigen sollten, ohne jeden Steckplatz manuell anzuheften.
+* **Verringern** Sie den Boost, wenn Sie die Qualität der Textübereinstimmung verbessern möchten, um die Liste strenger zu gestalten, und wenn Verhaltensdaten die Reihenfolge nur geringfügig verbessern sollten.
 
 **Wann sollte stattdessen die manuelle Rangfolge verwendet werden**
 
-Verwenden Sie **Pin**, **Boost** oder **Bury**, wenn Sie bestimmte Produkte in exakten Positionen oder garantierter Sichtbarkeit benötigen, unabhängig von katalogweiten Signalen. **[!UICONTROL Intelligent Ranking Boost]** passt für diese Regel eine **globale** Verhaltensgewichtung an; sie ersetzt nicht die Steuerung auf SKU-Ebene.
-
->[!NOTE]
->
-> Eine hohe **[!UICONTROL Intelligent Ranking Boost]** kann einen **manuellen Schub** auf demselben Produkt überwiegen. Wenn eine erweiterte SKU niedriger ist als erwartet, **[!UICONTROL Test your rule]** oder in der Storefront, **[!UICONTROL Intelligent Ranking Boost]** niedriger oder **Pin** das Produkt an eine bestimmte Position gebracht. Jede Änderung verschiebt das manuell sortierte Produkt in den Ergebnissen nach oben.
+Verwenden Sie **Pin**, **Boost** oder **Bury**, wenn Sie bestimmte Produkte an exakten Positionen oder garantierter Sichtbarkeit benötigen, unabhängig von katalogweiten Signalen. **[!UICONTROL Intelligent Ranking Boost]** stimmt eine **globale** Verhaltensgewichtung für diese Regel ab; sie ersetzt nicht die Steuerung auf SKU-Ebene.
 
 ### Funktionsweise der intelligenten Rangfolgenbewertung (Suche)
 
-Für **Suchregeln** (und die Testabfrage im Regeleditor) bestimmt ein intelligentes Ranking die endgültige Produktreihenfolge, indem zwei Schlüsselfaktoren kombiniert werden: **Textrelevanz** und **Verhaltenssignale**. Wenn Sie verstehen, wie diese Faktoren interagieren, können Sie realistische Erwartungen an Ihre Suchergebnisse stellen.
+Für **Suchregeln** (und die Testabfrage im Regeleditor) bestimmt das intelligente Ranking die endgültige Produktreihenfolge, indem zwei Schlüsselfaktoren kombiniert werden: **Textrelevanz** und **Verhaltenssignale**. Wenn Sie verstehen, wie diese Faktoren interagieren, können Sie realistische Erwartungen an Ihre Suchergebnisse stellen.
 
 **Bewertungskomponenten:**
 
@@ -158,35 +152,35 @@ Für **Suchregeln** (und die Testabfrage im Regeleditor) bestimmt ein intelligen
   * Häufigkeit des Auftretens von übereinstimmenden Wörtern.
   * Länge (in Worten) der Produktnamen/-beschreibungen.
 
-* **Verhaltenssignale**: Ein begrenzter Verstärker, der zusätzlich zum Textrelevanzwert angewendet wird. Wenn Sie eine intelligente Rangfolgestrategie wie „Am häufigsten angezeigt“ oder „Am häufigsten gekauft“ auswählen, erhalten Produkte mit höheren Verhaltenssignalen eine höhere relative Gewichtung. Die Stärke dieser Gewichtung wird durch **[!UICONTROL Intelligent Ranking Boost]** gesteuert (siehe [Intelligente Rangverstärkung](#intelligent-ranking-boost)). Die Steigerung bleibt begrenzt, aber Sie können erhöhen, wie viel sie der Reihenfolge nach verschiebt.
+* **Verhaltenssignale**: Ein begrenzter Anstieg, der zusätzlich zum Textrelevanzwert angewendet wird. Wenn Sie eine intelligente Rangfolgestrategie wie „Am häufigsten angezeigt“ oder „Am häufigsten gekauft“ auswählen, erhalten Produkte mit höheren Verhaltenssignalen eine höhere relative Gewichtung. Die Stärke dieser Gewichtung wird durch **[!UICONTROL Intelligent Ranking Boost]** gesteuert (siehe [Intelligente Rangverstärkung](#intelligent-ranking-boost)). Die Steigerung bleibt begrenzt, aber Sie können erhöhen, wie viel sie der Reihenfolge nach verschiebt.
 
-**Warum das am häufigsten angezeigte Produkt möglicherweise nicht zuerst angezeigt wird:**
+**Warum das am häufigsten angezeigte Produkt nicht zuerst angezeigt wird:**
 
-Die textliche Relevanz dominiert oft das Ranking, da die Punktzahl unbegrenzt ist, während der verhaltensbezogene Einfluss durch das Boost-Modell begrenzt wird. Produkte mit sehr starken Textübereinstimmungen können SKUs mit höherer Interaktion immer noch übertreffen, es sei denn, Sie erhöhen die **[!UICONTROL Intelligent Ranking Boost]** für diese Regel. Selbst bei höheren Verstärkungswerten kann eine extreme Textrelevanzlücke die Liste nicht vollständig umkehren, da die Qualität der Textübereinstimmung ein primärer Treiber bleibt. Überprüfen Sie die Ergebnisse immer in **[!UICONTROL Test your rule]** für Ihre Zielgruppenabfragen.
+Die textliche Relevanz dominiert oft das Ranking, da die Punktzahl unbegrenzt ist, während der verhaltensbezogene Einfluss durch das Boost-Modell begrenzt wird. Produkte mit sehr starken Textübereinstimmungen können SKUs mit höherer Interaktion immer noch übertreffen, es sei denn, Sie erhöhen **[!UICONTROL Intelligent Ranking Boost]** für diese Regel. Selbst bei höheren Verstärkungswerten kann eine extreme Textrelevanzlücke die Liste nicht vollständig umkehren, da die Qualität der Textübereinstimmung ein primärer Treiber bleibt. Ergebnisse für Ihre Zielgruppenabfragen immer in **[!UICONTROL Test your rule]** validieren.
 
 **Beispiel:**
 
-Ein Händler verwendet die „am häufigsten angesehene“ intelligente Rangfolgestrategie und sucht nach **Kerze**. Sie erwarten, dass die Produkt-SKU YAN-K-E-512 an der Spitze der Ergebnisse angezeigt wird, da sie die höchste Ansichtsanzahl aufweist. Andere Produkte sind jedoch höher:
+Ein Händler verwendet die intelligente Rangfolgestrategie „Am häufigsten angezeigt“ und sucht nach **Kerze**. Sie erwarten, dass die Produkt-SKU YAN-K-E-512 an der Spitze der Ergebnisse angezeigt wird, da sie die höchste Ansichtsanzahl aufweist. Andere Produkte sind jedoch höher:
 
-* **Texas Candle** (1. Position): Hat einen kürzeren, saubereren Produktnamen, der einen sehr hohen Textrelevanzwert erzeugt. Obwohl es weniger Ansichten als **YAN-K-E-512** hat, überwiegt seine überlegene Textübereinstimmung den Verhaltensschub.
+* **Texas Candle** (1. Position): Hat einen kürzeren, saubereren Produktnamen, der einen sehr hohen Textrelevanzwert erzeugt. Auch wenn es weniger Ansichten als **YAN-K-E-512** hat, überwiegt seine überlegene Textübereinstimmung den Verhaltensschub.
 
-* **YAN-K-E-512** (untere Position): Obwohl der Name das höchste Ansichts-Perzentil in den Verhaltensdaten mit dem Status „Am häufigsten angezeigt“ hat, erzeugt sein komplexer, auf SKU basierender Name einen niedrigeren Textrelevanzwert. Im **[!UICONTROL Intelligent Ranking Boost]** (`5`) reicht der Verhaltenseinfluss möglicherweise nicht aus, um diese Textlücke zu schließen. Bei Produkten, die bereits mit der **übereinstimmen, kann die Steigerung** YAN-K-E-512) höher ausfallen. **YAN-K-E-512** muss auch mit der Abfrage übereinstimmen: Mindestens ein durchsuchbares Attribut für diese SKU muss **candle** enthalten, sonst wird es nicht in den Ergebnissen angezeigt und die Steigerung kann nicht angewendet werden.
+* **YAN-K-E-512** (untere Position): Obwohl der Name den höchsten Ansichts-Perzentil in den Verhaltensdaten mit dem Status „Am häufigsten angezeigt“ hat, erzeugt sein komplexer, auf SKU basierender Name einen niedrigeren Textrelevanzwert. Standardmäßig **[!UICONTROL Intelligent Ranking Boost]** (`5`) reicht der Verhaltenseinfluss möglicherweise nicht aus, um diese Textlücke zu schließen. Durch eine Erhöhung der Steigerung kann **YAN-K-E-512** bei Produkten, die bereits mit der Abfrage übereinstimmen, höher verschoben werden. **YAN-K-E-512** muss auch mit der Abfrage übereinstimmen: Mindestens ein durchsuchbares Attribut für diese SKU muss **candle** enthalten, da es sonst nicht in den Ergebnissen angezeigt wird und die Steigerung nicht angewendet werden kann.
 
-**Beispiel (allgemeine Abfrage):**
+**Beispiel (weite Abfrage):**
 
-Bei einer Abfrage wie **Holz** können mehrere Produkte eine ähnliche Textrelevanz aufweisen, während die Anzahl der Ansichten unterschiedlich ist. Wenn **Am häufigsten angezeigt** ausgewählt ist, steigt die Wahrscheinlichkeit, dass die historisch am häufigsten angezeigte relevante SKU mit zunehmender **[!UICONTROL Intelligent Ranking Boost]** über leichtere Übereinstimmungen auftaucht. Durch das Verringern der Steigerung können die Ergebnisse näher an der reinen Textreihenfolge liegen.
+Bei einer Abfrage wie **Holz** können mehrere Produkte eine ähnliche Textrelevanz aufweisen, während die Anzahl der Ansichten unterschiedlich ist. Wenn **Am häufigsten angezeigt** ausgewählt ist, erhöht sich die Wahrscheinlichkeit, dass die historisch am häufigsten angezeigte relevante SKU höher als leichtere Übereinstimmungen angezeigt wird, wenn **[!UICONTROL Intelligent Ranking Boost]** erhöht wird. Durch das Verringern der Steigerung können die Ergebnisse näher an der reinen Textreihenfolge liegen.
 
-Unter [Suchregeln](./best-practice.md#search-rules) erfahren Sie, wie Sie die Auffindbarkeit von Produkten mithilfe von Regeln verbessern.
+Unter [Suchregeln](./best-practice.md#search-rules) erfahren Sie, wie Sie die Auffindbarkeit von Produkten mithilfe von Regeln verbessern können.
 
 ### Einschränkungen
 
 * Apostrophe und Anführungszeichen in Abfragen können zu einigen kleineren Problemen mit Rangfolge und Relevanz in einigen Sprachen führen.
 * Wenn intelligente Ranking-Ergebnisse nicht mit dem tatsächlichen Umsatz oder der Ansichtsleistung korrelieren, bestätigen Sie, dass alle relevanten Produktvarianten der zu überprüfenden Kategorie zugewiesen sind. Fehlende Variantenkategoriezuweisungen sind eine häufige und leicht zu übersehende Ursache für unerwartetes Ranking-Verhalten. Siehe [Verhaltenssignale für konfigurierbare Produkte und Varianten](#behavioral-signals-variants).
-* Um sicherzustellen, dass das intelligente Ranking ordnungsgemäß funktioniert, stellen Sie sicher, dass **Suchgewichtung** für alle Produktattribute, die für die Suche oder Filterung (Facetten) verwendet werden, `5` oder kleiner ist. So finden Sie diese Einstellung im [!DNL Commerce] Admin:
+* Um sicherzustellen, dass das intelligente Ranking ordnungsgemäß funktioniert, stellen Sie sicher, dass die **Suchgewichtung** für alle Produktattribute, die für die Suche oder Filterung (Facetten) verwendet werden, `5` oder weniger beträgt. So finden Sie diese Einstellung in der Admin [!DNL Commerce]:
 
-  1. Wählen Sie **Stores** > _Attribute_ > **product** aus.
+  1. Select **Stores** > _Attribute_ > **Produkt**.
   1. Suchen Sie nach dem Attribut, z. B. „name“.
-  1. Legen Sie auf der **Attributinformationen** > **Storefront-Eigenschaften** die Suchgewichtung auf kleiner oder gleich `5` fest.
+  1. Legen Sie auf der Seite **Attributinformationen** > **Storefront-Eigenschaften** die Suchgewichtung auf maximal `5` fest.
 
      ![Produkt - Suchgewichtung](assets/set-search-weight.png)
 
@@ -217,7 +211,7 @@ Sie können auch auf das Anheften-Symbol klicken, um ein Produkt an seinen aktue
 
 Oder Ereignisse können manuell festgelegt werden:
 
-1. Wählen *unter* die Option **Ereignis** aus, die ausgeführt werden soll, wenn die zugehörigen Bedingungen erfüllt sind.
+1. Wählen Sie unter *Ereignisse* das **Ereignis** aus, das stattfinden soll, wenn die zugehörigen Bedingungen erfüllt sind.
 
    Wählen Sie beispielsweise **[!UICONTROL Hide a product]**. Geben Sie dann den Namen des Produkts ein, das Sie ausblenden möchten. Produkte werden bei der Eingabe vorgeschlagen.
 
@@ -227,19 +221,19 @@ Oder Ereignisse können manuell festgelegt werden:
 
 Die hier eingegebenen Informationen werden im Bedienfeld [Regeldetails](rules-workspace.md) angezeigt.
 
-1. Geben *unter* einen **Namen** für die Regel ein. Alle Regelnamen müssen eindeutig sein.
+1. Geben Sie unter *Details* einen **Namen** für die Regel ein. Alle Regelnamen müssen eindeutig sein.
 1. Geben Sie eine kurze **Beschreibung** der Regel ein.
-1. Geben Sie **Startdatum** und **Enddatum** ein, damit die Regel aktiv ist, oder wählen Sie die Datumsangaben aus dem Kalender aus.
+1. Geben Sie das **Startdatum** und das **Enddatum** ein, damit die Regel aktiv ist, oder wählen Sie die Daten aus dem Kalender aus.
 
    Um einen Datumsbereich auszuwählen, klicken Sie auf das erste Datum und ziehen Sie, um den Bereich auszuwählen.
 
-   ![Regel - Abgeschlossen](assets/rule-add-details.png)
+   ![Regel - abgeschlossen](assets/rule-add-details.png)
 
 ## Regel abschließen
 
 1. Untersuchen Sie die Ergebnisse der Regel im Testbereich.
 1. Wenn die Regel mehrere Abfragen umfasst, testen Sie jede, die von der Regel betroffen sein könnte.
-1. Klicken Sie abschließend auf **Speichern und**.
+1. Klicken Sie abschließend auf **Speichern und veröffentlichen**.
 
    Die Regel wird der Liste im Arbeitsbereich *Regeln* hinzugefügt.
 
@@ -301,4 +295,4 @@ Die hier eingegebenen Informationen werden im Bedienfeld [Regeldetails](rules-wo
 
 | Feld | Beschreibung |
 | --- | --- |
-| [!UICONTROL Intelligent Ranking Boost] | Wenn eine andere intelligente Strategie als **Keine** ausgewählt wird, steuert diese Einstellung, wie stark sich Verhaltenssignale auf das Ranking für diese Regel auswirken. `5`; zulässiger Bereich `1`-`100`. Wird zur Abfragezeit angewendet. Die Regelvorschau entspricht dem Live-Verhalten der konfigurierten Regel. |
+| [!UICONTROL Intelligent Ranking Boost] | Wenn eine andere intelligente Strategie als **Keine** ausgewählt ist, steuert diese Einstellung, wie stark sich Verhaltenssignale auf das Ranking für diese Regel auswirken. Standard `5`; zulässiger Bereich `1`-`100`. Wird zur Abfragezeit angewendet. Die Regelvorschau entspricht dem Live-Verhalten der konfigurierten Regel. |
