@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 27d636e0b82e34475daeddaf79838d2c74312dfd
+source-git-commit: 94ad94a945c85540c28fd01034699d407322d6c3
 workflow-type: tm+mt
-source-wordcount: '3813'
+source-wordcount: '3851'
 ht-degree: 0%
 ---
 # [!DNL SaaS Data Export Extension] Versionshinweise
@@ -60,6 +60,14 @@ Zu den Aktualisierungen gehören:
 >Die Erweiterung [!DNL SaaS data export] ist eine Sammlung von Modulen, die automatisch mit [!DNL Live Search], [!DNL Product Recommendations] und [!DNL Catalog Service] installiert wird. Sie können die auf Ihrem System installierte Version mithilfe von [!DNL Composer] überprüfen. In einigen Fällen empfiehlt es sich, ein Upgrade der Datenexporterweiterung auf dem System durchzuführen, um Fehlerbehebungen oder neue Funktionen zu erhalten, ohne die Commerce Service-Version zu aktualisieren.
 
 ## Versionen 2026 {#release-notes-2026}
+
+### Version 103.6.3
+
+_9. Dezember 2026_
+
+![Korrektur](../assets/fix.svg) Es besteht nun die Möglichkeit, benutzerdefinierte Kategorieattribute über den Administrator zu definieren und zu verwalten. <!--MDEE-1463-->
+![Korrektur](../assets/fix.svg) der Preisgestaltung der Stufe, wenn verschiedene Rabatttypen angewendet werden. <!--MDEE-1494-->
+![Fehlerbehebung](../assets/fix.svg) Fehlerbehebung bei Produktverfügbarkeitsaktualisierungen beim Wechsel der Lager. <!--MDEE-729-->
 
 ### Version 103.6.2
 
@@ -219,7 +227,7 @@ _13. April 2026_
 - Es wurde ein Problem behoben, bei dem gelöschte Produkte nicht ordnungsgemäß aus den verbundenen Commerce-Services entfernt wurden, wenn der Exportservice beim Löschen nicht verfügbar war. Wiederholungs- und Neusynchronisierungsvorgänge stellen jetzt sicher, dass gelöschte Produkte in SaaS korrekt angezeigt werden. <!--MDEE-1319-->
 - Katalogentitäten (Produkte und Kategorien) können jetzt in verbundene Commerce-Services exportiert werden, auch wenn in der Admin Store-Ansicht Attributwerte fehlen. Dies verbessert die Kompatibilität mit Erweiterungen von Drittanbietern und reduziert Exportfehler aufgrund fehlender Standardwerte. <!--MDEE-1333-->
 
-![Behebung](../assets/fix.svg) eines Fehlers auf der Seite „Status der Daten-Feed-Synchronisierung“, der auftreten konnte, wenn Feed-Datensätze unerwartete oder fehlende Daten enthielten. Das System kann nun problemlos mit solchen Fällen umgehen, wodurch die Stabilität verbessert und Abstürze verhindert werden. Wenn Sie den Adobe Commerce Optimizer-Connector zum Synchronisieren von Daten aus Adobe Commerce mit Adobe Commerce Optimizer verwenden, aktualisieren Sie zur Fehlerbehebung auf [Adobe Commerce Optimizer-Connector, Version 1.0.11](https://experienceleague.adobe.com/de/docs/commerce/aco-optimizer-connector/release-notes) oder höher.<!--MDEE-1327-->
+![Behebung](../assets/fix.svg) eines Fehlers auf der Seite „Status der Daten-Feed-Synchronisierung“, der auftreten konnte, wenn Feed-Datensätze unerwartete oder fehlende Daten enthielten. Das System kann nun problemlos mit solchen Fällen umgehen, wodurch die Stabilität verbessert und Abstürze verhindert werden. Wenn Sie den Adobe Commerce Optimizer-Connector zum Synchronisieren von Daten aus Adobe Commerce mit Adobe Commerce Optimizer verwenden, aktualisieren Sie zur Fehlerbehebung auf [Adobe Commerce Optimizer-Connector, Version 1.0.11](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/release-notes) oder höher.<!--MDEE-1327-->
 
 ### Version 103.4.21
 
@@ -245,7 +253,7 @@ _6. Februar 2026_
 
 _2. Februar 2026_
 
-![Es wurde ein Problem behoben](../assets/fix.svg), bei dem Elementstapel während Aktualisierungen das zulässige Limit überschreiten konnten, was zu `items_limit_exceeded` Fehlern beim Synchronisieren von Daten mit [Commerce-Services](https://experienceleague.adobe.com/de/docs/commerce/user-guides/home) oder [Adobe Commerce Optimizer](https://experienceleague.adobe.com/de/docs/commerce/optimizer/setup/data-sync) führte. <!--MDEE-1264-->
+![Es wurde ein Problem behoben](../assets/fix.svg), bei dem Elementstapel während Aktualisierungen das zulässige Limit überschreiten konnten, was zu `items_limit_exceeded` Fehlern beim Synchronisieren von Daten mit [Commerce-Services](https://experienceleague.adobe.com/en/docs/commerce/user-guides/home) oder [Adobe Commerce Optimizer](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/data-sync) führte. <!--MDEE-1264-->
 
 ![Fehlerbehebung](../assets/fix.svg) Verbesserte Zuverlässigkeit von Produktdatenexporten durch Hinzufügen von Logik zum Registrieren fehlgeschlagener Elemente während der Sammlung von Bundle-Produktoptionen. <!--CCSAAS-4458-->
 
@@ -273,7 +281,7 @@ _24. November 2025_
 
 _22. Oktober 2025_
 
-![Neu](../assets/new.svg) Unterstützung für die Erweiterung „Status der Daten-Feed-Synchronisierung“ zur Überwachung und Fehlerbehebung bei Datenübertragungen von [!DNL Adobe Commerce] zu verbundenen Services ([!DNL Catalog Service], [!DNL Live Search] und [!DNL Product Recommendations]) wurde hinzugefügt. Weitere Informationen zur Installation und Verwendung dieser Erweiterung finden Sie unter [Überwachung des Synchronisierungsstatus von Daten-Feeds](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) im *Commerce-Administratorhandbuch*. <!--MDEE-954-->
+![Neu](../assets/new.svg) Unterstützung für die Erweiterung „Status der Daten-Feed-Synchronisierung“ zur Überwachung und Fehlerbehebung bei Datenübertragungen von [!DNL Adobe Commerce] zu verbundenen Services ([!DNL Catalog Service], [!DNL Live Search] und [!DNL Product Recommendations]) wurde hinzugefügt. Weitere Informationen zur Installation und Verwendung dieser Erweiterung finden Sie unter [Überwachung des Synchronisierungsstatus von Daten-Feeds](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) im *Commerce-Administratorhandbuch*. <!--MDEE-954-->
 
 ### Version 103.4.14
 
@@ -299,7 +307,7 @@ _18. September 2025_
 
 _29. August 2025_
 
-![Neu](../assets/new.svg) [!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/de/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."}
+![Neu](../assets/new.svg) [!BADGE Nur PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Gilt nur für Adobe Commerce in Cloud-Projekten (von Adobe verwaltete PaaS-Infrastruktur) und lokale Projekte."}
 Es wurde Unterstützung für zusätzliche Produktattribute hinzugefügt, um Steuerklasse-, Attributsatz- und Bestandsdaten aus Commerce-Produktkonfigurationen im Produkt-Feed einzuschließen. Kunden, die diese Attribute in Produktexport-Feeds einbeziehen möchten, müssen das Modul Zusätzliche Produktattribute zu ihrem Adobe Commerce-Projekt hinzufügen. Siehe [Hinzufügen von Steuerklasse, Attributsatz und Inventarattributen](add-tax-attribute-set-inventory-attributes.md).<!--MDEE-1135-->
 
 ![Es wurde ein Problem behoben, das zu einer falschen Synchronisierung gelöschter Produktaktualisierungen führte, wenn während eines vollständigen Produktindex ein Fehler auftrat.](../assets/fix.svg) Jetzt werden alle Produktlöschungen korrekt synchronisiert, selbst wenn während des Indizierungsprozesses ein Fehler auftritt. <!--MDEE-1144-->
@@ -308,7 +316,7 @@ Es wurde Unterstützung für zusätzliche Produktattribute hinzugefügt, um Steu
 
 _18. August 2025_
 
-![Es wurde ein Problem behoben, bei dem für einige dynamisch erstellte Attribute der falsche Typ (`text` statt `OBJECT`) zurückgegeben wurde. &#x200B;](../assets/fix.svg)Jetzt werden durchgängig die richtigen Typinformationen zurückgegeben, sodass keine manuellen Neusynchronisierungen oder Problemumgehungen mehr erforderlich sind.<!--MDEE-1131-->
+![Es wurde ein Problem behoben, bei dem für einige dynamisch erstellte Attribute der falsche Typ (`text` statt `OBJECT`) zurückgegeben wurde. ](../assets/fix.svg)Jetzt werden durchgängig die richtigen Typinformationen zurückgegeben, sodass keine manuellen Neusynchronisierungen oder Problemumgehungen mehr erforderlich sind.<!--MDEE-1131-->
 
 ![Fehlerkorrektur](../assets/fix.svg) Es wurde ein Problem behoben, bei dem die Erfassung von Produktdaten während partieller Synchronisierungen aufgrund von Fehlern im Lagerplatzanbieter fehlschlagen konnte. Diese Fehlerbehebung stellt sicher, dass Produktdaten zuverlässig exportiert werden und keine Produkt-IDs aufgrund von Fehlern im Zusammenhang mit LowStock übersprungen werden.<!--MDEE-1132-->
 
@@ -344,7 +352,7 @@ _20. Juni 2025_
 
 ![Fehlerbehebung](../assets/fix.svg) Exportieren Sie herunterladbare Adobe Commerce-Produktdaten mithilfe des Attributs `ac_downloadable` zur Verwendung mit Adobe Commerce Optimizer. <!--MDEE-1043-->
 
-![Fehlerbehebung bei kritischen Installationsfehlern in &#x200B;](../assets/fix.svg) für Adobe Commerce Version 2.4.4. <!--MDEE-1074-->
+![Fehlerbehebung bei kritischen Installationsfehlern in ](../assets/fix.svg) für Adobe Commerce Version 2.4.4. <!--MDEE-1074-->
 
 ### Version 103.4.5
 
