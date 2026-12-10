@@ -4,9 +4,9 @@ description: Verbinden Sie einen MCP-Client mit dem MCP-Server von Shopper, inde
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: f6aecbdb07afd8915c004d0988a60c9dc91227b4
 workflow-type: tm+mt
-source-wordcount: '687'
+source-wordcount: '710'
 ht-degree: 1%
 ---
 
@@ -17,7 +17,7 @@ Verbinden Sie Ihren MCP-Client mit dem MCP Server-Endpunkt von Shopper, der Ihre
 ## Bevor Sie beginnen {#before-you-begin}
 
 - Vergewissern Sie sich, dass Ihre Bereitstellung die [Voraussetzungen](prerequisites.md) erfüllt.
-- Richten Sie für die Tools „Warenkorb“, „Bestellung“ und „Konto“ [die Kundenauthentifizierung ein](authentication.md). Richten Sie am [!DNL Adobe Commerce Optimizer] [&#x200B; die Shopper-Authentifizierung für benutzerdefinierte Tools ein](authentication/aco-merchant.md).
+- Richten Sie für die Tools „Warenkorb“, „Bestellung“ und „Konto“ [die Kundenauthentifizierung ein](authentication.md). Richten Sie am [!DNL Adobe Commerce Optimizer] [ die Shopper-Authentifizierung für benutzerdefinierte Tools ein](authentication/aco-merchant.md).
 - Verwenden Sie einen MCP-Client, der HTTP POST und JSON-RPC 2.0 unterstützt.
 - Beginnen Sie in einer Nicht-Produktionsumgebung.
 
@@ -28,7 +28,7 @@ Suchen Sie die Kennung für die Commerce-Instanz und -Umgebung, die Sie verbinde
 | Bereitstellung | Kennung | Wo sie zu finden sind |
 | --- | --- | --- |
 | [!DNL Adobe Commerce] in der Cloud-Infrastruktur oder lokal | Umgebungs-ID oder SaaS-Datenspeicher-ID (eine UUID) | Wechseln Sie in der Commerce-Admin zu **[!UICONTROL System]** > **[!UICONTROL Services]** > **[!UICONTROL Commerce Services Connector]** und wählen Sie dann den Produktions- oder Nicht-Produktionsdatenbereich aus. |
-| [!DNL Adobe Commerce as a Cloud Service] | Mandanten-ID oder Instanz-ID (ein kurzer, nicht-UUID-Wert) | In [!DNL Commerce Cloud Manager] oder im Mandantensegment des GraphQL-Endpunkts für die Storefront oder `config.json`. |
+| [!DNL Adobe Commerce as a Cloud Service] | Mandanten-ID oder Instanz-ID (ein kurzer, nicht-UUID-Wert) und Zell-ID | In [!DNL Commerce Cloud Manager] oder im Mandantensegment des GraphQL-Endpunkts für die Storefront oder `config.json`. Zell-ID ist Ihre Region. In Nordamerika ist er beispielsweise `na1` und in Europa `eu1`. |
 | [!DNL Adobe Commerce Optimizer] | Kennung des zugewiesenen Mandanten oder der Instanz und Ansichtskennung (`X-View-Id`) | Bestätigen Sie beide Werte mit Ihrem [!DNL Adobe Commerce]-Support-Mitarbeiter. |
 
 ## Schritt 2: Endpunkt abrufen {#get-endpoint}
@@ -39,7 +39,7 @@ Verwenden Sie den Endpunkt, der Ihrem Mandanten und Ihrer Umgebung zugewiesen is
 | --- | --- |
 | [!DNL Adobe Commerce] in der Cloud-Infrastruktur oder lokal (Produktion) | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce] in der Cloud-Infrastruktur oder lokal (Sandbox) | `https://commerce-storefront-sandbox.adobe.io/mcp` |
-| [!DNL Adobe Commerce as a Cloud Service] | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
+| [!DNL Adobe Commerce as a Cloud Service] (`<cell-id>` ist Ihre Region, z. B. `na1`) | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
 | [!DNL Adobe Commerce Optimizer] (Produktion) | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce Optimizer] (Sandbox) | `https://commerce-storefront-sandbox.adobe.io/mcp` |
 
