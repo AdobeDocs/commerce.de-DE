@@ -87,7 +87,7 @@ Verwenden Sie diesen Ansatz, wenn Sie die Anfrage nicht 체ber das [PLP-Widget f�
 Um nicht vorr채tige Produkte im Ergebnissatz, aber bei der Sortierung nach Relevanz immer nach vorr채tigen Produkten zu behalten, kann Adobe eine interne Feature Flag f체r Ihre Umgebung aktivieren.
 
 - Dieses Feature Flag wird in der Admin-Benutzeroberfl채che von [!DNL Live Search] nicht angezeigt.
-- Um sie anzufordern, [wenden Sie sich an den Adobe-Support](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide){target="_blank"} und verweisen Sie auf die Funktion, um nicht vorr채tige Produkte an das Ende der Suchergebnisse zu verschieben.
+- Um sie anzufordern, [wenden Sie sich an den Adobe-Support](https://experienceleague.adobe.com/de/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide){target="_blank"} und verweisen Sie auf die Funktion, um nicht vorr채tige Produkte an das Ende der Suchergebnisse zu verschieben.
 
 >[!NOTE]
 >
@@ -110,4 +110,4 @@ Um nicht vorr채tige Produkte im gesamten Katalog auszublenden oder zu priorisier
 >[!MORELIKETHIS]
 >
 > - [Merchandising-Regeln suchen](rules.md)
-> - [Globale Inventory management-Optionen konfigurieren](https://experienceleague.adobe.com/en/docs/commerce-admin/inventory/configuration/configuration)
+> - [Globale Inventory management-Optionen konfigurieren](https://experienceleague.adobe.com/de/docs/commerce-admin/inventory/configuration/configuration)
