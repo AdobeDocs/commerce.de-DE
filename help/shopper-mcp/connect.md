@@ -17,7 +17,7 @@ Verbinden Sie Ihren MCP-Client mit dem MCP Server-Endpunkt von Shopper, der Ihre
 ## Bevor Sie beginnen {#before-you-begin}
 
 - Vergewissern Sie sich, dass Ihre Bereitstellung die [Voraussetzungen](prerequisites.md) erfüllt.
-- Richten Sie für die Tools „Warenkorb“, „Bestellung“ und „Konto“ [die Kundenauthentifizierung ein](authentication.md). Richten Sie am [!DNL Adobe Commerce Optimizer] [ die Shopper-Authentifizierung für benutzerdefinierte Tools ein](authentication/aco-merchant.md).
+- Richten Sie für die Tools „Warenkorb“, „Bestellung“ und „Konto“ [die Kundenauthentifizierung ein](authentication.md). Richten Sie am [!DNL Adobe Commerce Optimizer] [&#x200B; die Shopper-Authentifizierung für benutzerdefinierte Tools ein](authentication/aco-merchant.md).
 - Verwenden Sie einen MCP-Client, der HTTP POST und JSON-RPC 2.0 unterstützt.
 - Beginnen Sie in einer Nicht-Produktionsumgebung.
 
