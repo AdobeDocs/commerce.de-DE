@@ -55,7 +55,7 @@ Ihr Katalog enthält möglicherweise genau das, was dieser Käufer benötigt. We
 
 Die Möglichkeit, eine Kaufentscheidung zu beeinflussen, kann verloren gehen, bevor der Käufer überhaupt Ihre Storefront besucht.
 
-Adobes Untersuchung vom [Oktober 2026](https://business.adobe.com/de/blog/ai-traffic-higher-revenue-per-visit-retail-holiday) zeigt, dass der von KI bezogene Traffic auf Einzelhandels-Websites in den USA im September 2026 im Jahresvergleich um 71 % gestiegen ist. Diese Besuche generierten 83 % mehr Umsatz pro Besuch als der Traffic aus Nicht-KI-Quellen.
+Adobes Untersuchung vom [Oktober 2026](https://business.adobe.com/blog/ai-traffic-higher-revenue-per-visit-retail-holiday) zeigt, dass der von KI bezogene Traffic auf Einzelhandels-Websites in den USA im September 2026 im Jahresvergleich um 71 % gestiegen ist. Diese Besuche generierten 83 % mehr Umsatz pro Besuch als der Traffic aus Nicht-KI-Quellen.
 
 Für Handelsunternehmen stellt dies mehr als nur eine aufstrebende Traffic-Quelle dar. Es führt ein neues Wettbewerbsumfeld ein, in dem die Fähigkeit von KI-Systemen, Produkte zu entdecken, zu verstehen und zu empfehlen, für die Kundenakquise immer wichtiger wird.
 
@@ -183,7 +183,7 @@ Adobe Commerce erfüllt diese komplementären Anforderungen durch zwei native Fu
 
 ### PDP-Anreicherung: Machen Sie Ihre Produktmerkmale erkennbar
 
-[Die Anreicherung von Produktdetailseiten](https://experienceleague.adobe.com/de/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment) hilft KI-Crawler, auf eine vollständigere Darstellung der in Ihrem Commerce-Katalog verfügbaren Informationen zuzugreifen.
+[Die Anreicherung von Produktdetailseiten](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment) hilft KI-Crawler, auf eine vollständigere Darstellung der in Ihrem Commerce-Katalog verfügbaren Informationen zuzugreifen.
 
 Adobe Commerce generiert eine strukturierte Produktdaten-Payload, die Informationen wie Produktattribute, Spezifikationen, Varianten, Optionen und Kategorienbeziehungen enthält.
 
@@ -205,7 +205,7 @@ Für Händler ist dies hilfreich:
 
 ### Kataloganreicherung: Verbinden von Produktmerkmalen mit dem Kundenwunsch
 
-[Die Kataloganreicherung](https://experienceleague.adobe.com/de/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment) hilft Händlern, das Verständnis von Produkten zu verbessern, indem sie vorhandene Produktinformationen in kundenorientierte Namen und Beschreibungen umwandelt.
+[Die Kataloganreicherung](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment) hilft Händlern, das Verständnis von Produkten zu verbessern, indem sie vorhandene Produktinformationen in kundenorientierte Namen und Beschreibungen umwandelt.
 
 Die Funktion verwendet Kataloginformationen, um Inhalte zu generieren, die Produktvorteile, Funktionen und reale Anwendungen kommunizieren.
 
@@ -229,7 +229,7 @@ Die Bedürfnisse der Käufer sind nicht statisch. Saisonale Ereignisse, sich än
 
 Ein Möbelhändler, der sich auf die Schulzeit vorbereitet, kann kompakte Schreibtische und Sitzgelegenheiten für die Unterbringung von Schülern priorisieren. Ein Schuhhändler, der sich auf den Winter vorbereitet, kann sich auf Produkte mit nachgewiesenen witterungsbeständigen Eigenschaften konzentrieren.
 
-Mit [Brand Governance](https://experienceleague.adobe.com/de/docs/commerce-admin/ai-product-discovery/catalog-enrichment/brand-governance) können Händler Anforderungen für generierte Kataloginhalte definieren, einschließlich Ton, Terminologie, Groß-/Kleinschreibung und kampagnenspezifische Regeln. Adobe Commerce ermöglicht es Händlern, die Anreicherung durch agentische Traffic-Signale zu priorisieren oder Produkte für bestimmte Geschäftsinitiativen manuell auszuwählen.
+Mit [Brand Governance](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/brand-governance) können Händler Anforderungen für generierte Kataloginhalte definieren, einschließlich Ton, Terminologie, Groß-/Kleinschreibung und kampagnenspezifische Regeln. Adobe Commerce ermöglicht es Händlern, die Anreicherung durch agentische Traffic-Signale zu priorisieren oder Produkte für bestimmte Geschäftsinitiativen manuell auszuwählen.
 
 Dadurch wird die Produktanreicherung zu einer fortlaufenden, von Händlern kontrollierten Aktivität und nicht zu einer einmaligen Inhaltsoptimierung.
 
@@ -239,10 +239,10 @@ Dadurch wird die Produktanreicherung zu einer fortlaufenden, von Händlern kontr
 
 ## Vorbereiten der Storefront auf die KI-gesteuerte Produkterkennung
 
-Erste Schritte mit den [Funktionen in Adobe Commerce](https://experienceleague.adobe.com/de/docs/commerce-admin/ai-product-discovery/guide-overview):
+Erste Schritte mit den [Funktionen in Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview):
 
-- [Anreicherung der Produktdetailseite](https://experienceleague.adobe.com/de/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment): Gestalten Sie AI-Crawler den Zugriff auf strukturierte Produktmerkmale.
-- [Kataloganreicherung](https://experienceleague.adobe.com/de/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment): Verbessern Sie Produktnamen und Beschreibungen, um sie besser an die Kundeninteressen anzupassen.
+- [Anreicherung der Produktdetailseite](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment): Gestalten Sie AI-Crawler den Zugriff auf strukturierte Produktmerkmale.
+- [Kataloganreicherung](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment): Verbessern Sie Produktnamen und Beschreibungen, um sie besser an die Kundeninteressen anzupassen.
 
 Commerce-Unternehmen können ihre Kataloge anhand von drei grundlegenden Fragen bewerten:
 
