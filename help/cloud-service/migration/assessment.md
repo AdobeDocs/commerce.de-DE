@@ -95,7 +95,7 @@ Die IMS-Organisations-ID ist optional, sie hilft Adobe jedoch, den Bewertungsber
 1. Drücken Sie **Strg+i**, um das Modal „Benutzerprofil-Tools“ zu öffnen.
 1. Kopieren Sie auf der Registerkarte **[!UICONTROL User Information]** den Wert **[!UICONTROL Current Org ID]**.
 
-Administratoren können die Organisations-ID](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#view-your-organization-id) auch in der URL [[!DNL Adobe Admin Console]](https://adminconsole.adobe.com) finden.[
+Administratoren können die Organisations-ID[&#128279;](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#view-your-organization-id) auch in der URL [[!DNL Adobe Admin Console]](https://adminconsole.adobe.com) finden.
 
 ## Zugriff auf die Migrationsbewertung
 
