@@ -187,7 +187,7 @@ _11. März 2026_
 
 ![Neues Problem](../assets/new.svg)<!-- Issue PAY-1041 --> Unterstützung für Adobe Commerce 2.4.9-beta1 und PHP 8.5 hinzugefügt.
 
-![Neues Problem](../assets/new.svg)<!-- Issue ACCS-169 --> Die Felder **[!UICONTROL Program ID]**, **[!UICONTROL Environment ID]** und [**[!UICONTROL Domain mapping]**](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/domain-mappings/add-domain-mapping){target=_blank} werden jetzt basierend auf der IMS-Sitzung [ des Benutzers automatisch als Dropdown-Listen ausgefüllt](https://experienceleague.adobe.com/en/docs/commerce/aem-assets-integration/get-started/permissions#user-permissions-and-ims){target=_blank}.
+![Neues Problem](../assets/new.svg)<!-- Issue ACCS-169 --> Die Felder **[!UICONTROL Program ID]**, **[!UICONTROL Environment ID]** und [**[!UICONTROL Domain mapping]**](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/domain-mappings/add-domain-mapping){target=_blank} werden jetzt basierend auf der IMS-Sitzung [&#x200B; des Benutzers automatisch als Dropdown-Listen ausgefüllt](https://experienceleague.adobe.com/en/docs/commerce/aem-assets-integration/get-started/permissions#user-permissions-and-ims){target=_blank}.
 
 ## v1.2.14
 
@@ -325,4 +325,4 @@ _11. Februar 2025_
 
 [!BADGE Unterstützt]{type=Informative tooltip="Unterstützt"} Adobe Commerce Version 2.4.5 und höher.
 
-![Neue ](../assets/new.svg)<!-- Issue ACAP-xx --> allgemeine Verfügbarkeitsversion.
+![Neue &#x200B;](../assets/new.svg)<!-- Issue ACAP-xx --> allgemeine Verfügbarkeitsversion.
