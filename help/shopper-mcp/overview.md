@@ -60,7 +60,7 @@ Die Tools und Abhängigkeiten der einzelnen Szenarien finden Sie in der [Tools-R
 
 Das folgende Video zeigt einen Demo-Shopping-Assistenten, der den Shopper-MCP-Server verwendet, um die Produkterkennung, die Warenkorbverwaltung und den Checkout in einem Gespräch zusammenzuführen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492285)
+>[!VIDEO](https://video.tv.adobe.com/v/3492321?captions=ger)
 
 ## Verfügbarkeit nach Bereitstellung {#availability}
 
