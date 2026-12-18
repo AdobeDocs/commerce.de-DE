@@ -95,6 +95,6 @@ Auf [!DNL Adobe Commerce] in der Cloud-Infrastruktur oder On-Premise und [!DNL A
 
 ## Verwandte Dokumentation {#related}
 
-- [ [!DNL Adobe Brand Concierge]  mit Commerce integrieren](/help/comm-bc-integration/overview.md)
+- [&#x200B; [!DNL Adobe Brand Concierge]  mit Commerce integrieren](/help/comm-bc-integration/overview.md)
 - [Einrichten von Commerce-Services](/help/information-center/implementation-guides/set-up-commerce-services.md)
 - [Schaufenster](/help/information-center/storefronts/overview.md)
