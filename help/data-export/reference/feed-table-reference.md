@@ -36,11 +36,11 @@ ht-degree: 0%
 
 # Referenz zum Feed-Tabellenschema
 
-Jeder Feed verfügt über eine dedizierte MySQL-Tabelle in der [!DNL Adobe Commerce]. Alle Feed-Tabellen verwenden dieselbe Spaltenstruktur. In der folgenden Tabelle sind alle Feeds mit ihrem CLI-Feed-Namen, ihrer Indexer-ID und ihrem Feed-Tabellennamen aufgeführt.
+Jeder Feed verfügt über eine dedizierte MySQL-Tabelle in der Datenbank [!DNL Adobe Commerce]. Alle Feed-Tabellen verwenden dieselbe Spaltenstruktur. In der folgenden Tabelle sind alle Feeds mit ihrem CLI-Feed-Namen, ihrer Indexer-ID und ihrem Feed-Tabellennamen aufgeführt.
 
 ## Unterstützte Feeds
 
-Die tatsächliche Liste der Feeds hängt vom installierten [!DNL SaaS Data Export] ab.
+Die tatsächliche Liste der Feeds hängt vom installierten Paket [!DNL SaaS Data Export] ab.
 
 
 | Feed (`--feed`) | Zweck | Indexer-ID | Vorschubtisch | Exportmodus |
@@ -56,10 +56,10 @@ Die tatsächliche Liste der Feeds hängt vom installierten [!DNL SaaS Data Expor
 | `categoryPermissions` *(EE)* | Rohdaten für Kategorieberechtigungen | `catalog_data_exporter_category_permissions` | `cde_category_permissions_feed` | Immediate |
 | `orders` | Status der Kundenaufträge | `sales_order_data_exporter_v2` | `sales_data_exporter_orders_v2` | Veraltet |
 
-Die Spalte **Exportmodus** gibt an, wie jeder Feed Daten erfasst und sendet:
+Die Spalte **Exportmodus** gibt an, wie jeder Feed Daten erfasst und übermittelt:
 
 - **Feeds im sofortigen Modus** - Erfassen Sie Daten, überspringen Sie unveränderte Elemente mithilfe von Inhalts-Hashes (Hash-Deduplizierung) und senden Sie Aktualisierungen im selben Indexerlauf.
-- **Legacy-Modus-Feeds** (`scopesWebsite`, `scopesCustomerGroup`, `orders`) - Speichern Sie zusammengestellte Daten zuerst in der Feed-Tabelle und senden Sie sie über einen separaten Cron-Auftrag.
+- **Legacy-Modus-Feeds** (`scopesWebsite`, `scopesCustomerGroup`, `orders`) — Speichern Sie zusammengestellte Daten zuerst in der Feed-Tabelle und senden Sie sie über einen separaten Cron-Auftrag.
 
 Siehe [Synchronisierungsmodi](../sync-overview.md#synchronization-modes).
 
@@ -69,20 +69,20 @@ Siehe [Synchronisierungsmodi](../sync-overview.md#synchronization-modes).
 | --- | --- | ---------------- |
 | `id` | INT (PK) | Primärschlüssel automatisch inkrementieren |
 | `source_entity_id` | INT | Entitäts-ID aus der Commerce-Quelltabelle (z. B. `catalog_product_entity.entity_id`) |
-| `feed_id` | VARCHAR | Eindeutige Kennung für ein Feed-Element. Wird als Hash der Identitätsfelder des Elements (z. B. `sku + storeViewCode`) berechnet und nicht als automatischer Inkrementwert. |
+| `feed_id` | VARCHAR | Eindeutige Kennung für ein Feed-Element. Wird als Hash der Identitätsfelder des Elements (z. B. `sku + storeViewCode`) und nicht als automatischer Inkrementwert berechnet. |
 | `feed_data` | JSON | Feed-Payload für dieses Element. Es werden nur minimale Informationen als Entitätskennung und Umfang ausgefüllt. Wenn `PERSIST_EXPORTED_FEED=1` festgelegt ist, wird die vollständige Payload gespeichert. |
 | `feed_hash` | VARCHAR | Für die Änderungserkennung verwendeter Inhaltshash Aus der Payload berechnet, ohne Zeitstempel (`modifiedAt`, `updatedAt`). Wenn der Hash mit dem vorherigen Export übereinstimmt, wird das Element nicht erneut übermittelt. |
-| `is_deleted` | TINYINT | Markierung für Soft-Löschen. Legen Sie dies auf `1` fest, wenn die Entität in Commerce gelöscht wird. |
+| `is_deleted` | TINYINT | Markierung für Soft-Löschen. Festgelegt auf `1`, wenn die Entität in Commerce gelöscht wird. |
 | `modified_at` | ZEITSTEMPEL | Letztes Mal, als dieses Feed-Element geändert wurde |
-| `status` | INT | Übermittlungsstatus-Code vom letzten Exportversuch. Siehe [Feed-Übermittlung und HTTP-](../sync-overview.md#feed-submission-and-http-error-handling). |
+| `status` | INT | Übermittlungsstatus-Code vom letzten Exportversuch. Siehe [Feed-Übermittlung und HTTP-Fehlerbehandlung](../sync-overview.md#feed-submission-and-http-error-handling). |
 | `errors` | TEXT | JSON-kodierte Fehlerdetails, die vom SaaS-Service für dieses Element zurückgegeben werden |
 | `metadata` | JSON | Interne Synchronisierungs-Flags und Sperr-Metadateninformationen, die vom Export-Framework verwendet werden |
 
 ## Häufige Diagnoseabfragen
 
-Verwenden Sie die folgenden SQL-Abfragen, um den Status der Feed-Tabelle direkt zu überprüfen. Ersetzen Sie Platzhalterwerte wie `<SKU>`, `<ATTRIBUTE_CODE>` und `<CATEGORY_ID>` durch tatsächliche Werte aus Ihrer Umgebung. Siehe [Unterstützte Feeds](#supported-feeds) für die vollständige Liste der Tabellennamen.
+Verwenden Sie die folgenden SQL-Abfragen, um den Status der Feed-Tabelle direkt zu überprüfen. Ersetzen Sie Platzhalterwerte wie `<SKU>`, `<ATTRIBUTE_CODE>` und `<CATEGORY_ID>` durch tatsächliche Werte aus Ihrer Umgebung. Unter [Unterstützte Feeds](#supported-feeds) finden Sie eine vollständige Liste der Tabellennamen.
 
-**Produkt-Feed — nach SKU:**
+**Produkt-Feed - nach SKU:**
 
 ```sql
 SELECT JSON_EXTRACT(f.feed_data, '$.sku') AS 'SKU',
@@ -130,7 +130,7 @@ LEFT JOIN customer_group cg
 WHERE JSON_EXTRACT(f.feed_data, '$.sku') IN ('<SKU>');
 ```
 
-**Feed-Kategorien - nach Kategorie-ID:**
+**Feed der Kategorien - nach Kategorie-ID:**
 
 ```sql
 SELECT JSON_EXTRACT(feed_data, '$.categoryId') AS 'Category ID',
@@ -154,6 +154,6 @@ WHERE JSON_EXTRACT(feed_data, '$.parentSku') = '<SKU>';
 
 >[!MORELIKETHIS]
 >
->- [Synchronisieren von Daten mit dem SaaS-Datenexport](../sync-overview.md)
+>- [Daten mit SaaS-Datenexport synchronisieren](../sync-overview.md)
 >- [Synchronisierung anzeigen und verwalten](../data-sync-manage.md)
->- [Synchronisieren Sie Feeds mithilfe der Commerce-CLI](../data-export-cli-commands.md)
+>- [Feeds mithilfe der Commerce-CLI synchronisieren](../data-export-cli-commands.md)

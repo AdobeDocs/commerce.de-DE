@@ -1,6 +1,6 @@
 ---
 title: Synchronisieren von Daten mit dem SaaS-Datenexport
-description: Erfahren Sie, wie  [!DNL SaaS Data Export]  Daten zwischen Adobe Commerce-Instanzen und verbundenen Commerce-Services erfasst und synchronisiert.
+description: Erfahren Sie, wie [!DNL SaaS Data Export] Daten zwischen Adobe Commerce-Instanzen und verbundenen Commerce-Services erfasst und synchronisiert.
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 2ca7c92a-fb52-4055-ae16-11e99b38d161
@@ -37,46 +37,44 @@ topic_v2:
     internal-label: Data management
 source-git-commit: c09c161ca293b14918bd1ea3248978c12190584c
 workflow-type: tm+mt
-source-wordcount: 921
+source-wordcount: '922'
 ht-degree: 0%
-
 ---
-
 # Synchronisieren von Daten mit dem SaaS-Datenexport
 
 Wenn Sie einen [!DNL Adobe Commerce]-Service installieren, für den ein Datenexport erforderlich ist, z. B. Catalog Service, Live Search oder Product Recommendations, wird eine Sammlung von SaaS-Datenexportmodulen installiert, um den Datenerfassungs- und Synchronisierungsprozess zu verwalten.
 
-Der SaaS-Datenexport verschiebt Produktdaten laufend von einer Adobe Commerce-Instanz auf die Commerce Services-Plattform, um die Daten auf dem neuesten Stand zu halten. Beispielsweise benötigen Sie für Produktempfehlungen aktuelle Kataloginformationen, um Empfehlungen mit korrekten Namen, Preisen und Verfügbarkeit genau zurückzugeben. Einzelheiten zur Überwachung des Synchronisierungsprozesses finden Sie unter [Synchronisierungsprozess anzeigen und verwalten](data-sync-manage.md).
+Der SaaS-Datenexport verschiebt Produktdaten laufend von einer Adobe Commerce-Instanz auf die Commerce Services-Plattform, um die Daten auf dem neuesten Stand zu halten. Beispielsweise benötigen Sie für Produktempfehlungen aktuelle Kataloginformationen, um Empfehlungen mit korrekten Namen, Preisen und Verfügbarkeit genau zurückzugeben. Weitere Informationen zur Überwachung des Synchronisierungsprozesses finden Sie unter [Synchronisierungsprozess anzeigen und verwalten](data-sync-manage.md).
 
 Das folgende Diagramm zeigt den SaaS-Datenexportfluss.
 
-![SaaS-Datenexporterfassung und -synchronisierungsfluss für Adobe Commerce](assets/data-export-flow.png){width="900" zoomable="yes"}
+![SaaS-Datenexporterfassung und -Synchronisierungsfluss für Adobe Commerce](assets/data-export-flow.png){width="900" zoomable="yes"}
 
 Wenn sich Katalogdaten in [!DNL Adobe Commerce] ändern, durchläuft die Synchronisierung diese Phasen.
 
 1. **Erkennung von Entitätsänderungen** - Das Mview-System von Magento erkennt Zeilenänderungen in abonnierten Datenbanktabellen (z. B. `catalog_product_entity`) und schreibt Einträge in eine Änderungsprotokolltabelle.
 1. **Feed-Indizierung** - Der Feed-Indexer liest das Änderungsprotokoll, lädt Entitätsdaten aus den Quelltabellen und stellt Feed-Elemente zusammen.
-1. **Datenerfassung und -umwandlung** - Im Feed-Schema registrierte Anbieter [`et_schema.xml`](extensibility-and-customizations.md#feed-schema-overview) Erfassen von Felddaten.
+1. **Datenerfassung und -transformation** - Im Feed-Schema [`et_schema.xml`](extensibility-and-customizations.md#feed-schema-overview) registrierte Anbieter erfassen Felddaten.
 1. **Hash-Deduplizierung** - Für jedes Feed-Element wird ein Inhalts-Hash berechnet. Elemente, deren Hash seit dem letzten Export nicht geändert wurde, werden übersprungen, sodass nur geänderte Daten übertragen werden.
 1. **HTTP-Übermittlung** - Feed-Elemente werden als authentifizierte HTTP-POST-Batches an den Adobe SaaS-Feed-Aufnahme-Service gesendet.
-1. **Status persistent** - Der API-Antwortstatus wird für jedes Element zurück in die [Feed-](reference/feed-table-reference.md)) geschrieben.
-1. **Fehlgeschlagener Wiederholungsversuch** - Elemente, die nicht exportiert werden konnten, werden automatisch durch einen geplanten Cron-Auftrag erneut versucht.
+1. **Status beibehalten** - Der API-Antwortstatus wird für jedes Element in die [Feed-Tabelle](reference/feed-table-reference.md) zurückgeschrieben.
+1. **Fehlgeschlagener Wiederholungsversuch** - Elemente, die nicht exportiert werden konnten, werden automatisch von einem geplanten Cron-Auftrag erneut versucht.
 
 >[!NOTE]
 >
->Für [!DNL Adobe Commerce Optimizer Connector] Bereitstellungen übernimmt [!DNL SaaS Data Export] die Erkennung von Entitätsänderungen und die Feed-Assembly. Der Connector ordnet dann Feeds dem [!DNL Catalog Data Ingestion API]-Format zu und sendet sie an [!DNL Adobe Commerce Optimizer]. Siehe [Connector-Synchronisierungs](../aco-connector/connector-sync-pipeline.md)Pipeline für die Umfangskontrolle, Übermittlung und Fehlerbehandlung.
+>Für [!DNL Adobe Commerce Optimizer Connector]-Bereitstellungen verarbeitet [!DNL SaaS Data Export] die Erkennung von Entitätsänderungen und die Feed-Assembly. Der Connector ordnet dann Feeds dem Format [!DNL Catalog Data Ingestion API] zu und übermittelt sie an [!DNL Adobe Commerce Optimizer]. Siehe [Connector-Synchronisierungs-Pipeline](../aco-connector/connector-sync-pipeline.md) für Umfangskontrolle, Übermittlung und Fehlerbehandlung.
 
 >[!NOTE]
 >
->Um eine reibungslose Planung sicherzustellen und Unterbrechungen im Site-Betrieb zu vermeiden, empfiehlt Adobe, das Datenvolumen und die Synchronisierungszeit zu schätzen, bevor Sie eine Daten-Feed-Synchronisierung starten. Diese Schätzung ist wichtig bei der Planung von anfänglichen Synchronisationen oder umfangreichen Katalogaktualisierungen, z. B. Massenpreisänderungen. Weitere Informationen finden Sie unter [Schätzen des Datenvolumens und der Übertragungszeit für die Datensynchronisation](estimate-data-volume-sync-time.md)
+>Um eine reibungslose Planung sicherzustellen und Unterbrechungen im Site-Betrieb zu vermeiden, empfiehlt Adobe, das Datenvolumen und die Synchronisierungszeit zu schätzen, bevor Sie eine Daten-Feed-Synchronisierung starten. Diese Schätzung ist wichtig bei der Planung von anfänglichen Synchronisationen oder umfangreichen Katalogaktualisierungen, z. B. Massenpreisänderungen. Weitere Informationen finden Sie unter [Geschätztes Datenvolumen und geschätzte Übertragungszeit für die Datensynchronisation](estimate-data-volume-sync-time.md)
 
 ## Synchronisationsmodi
 
 Der SaaS-Datenexport verfügt über zwei Modi zur Verarbeitung von Entitäts-Feeds:
 
-- **Modus für sofortigen Export** - In diesem Modus werden Daten in einer einzigen Iteration erfasst und sofort an den Commerce-Service gesendet. Dieser Modus beschleunigt die Bereitstellung von Entitätenaktualisierungen an den Commerce-Service und reduziert die Speichergröße der Feed-Tabellen.
+- **Modus für sofortigen Export**: In diesem Modus werden Daten in einer einzigen Iteration erfasst und sofort an den Commerce-Service gesendet. Dieser Modus beschleunigt die Bereitstellung von Entitätenaktualisierungen an den Commerce-Service und reduziert die Speichergröße der Feed-Tabellen.
 
-- **Alter Exportmodus** - In diesem Modus werden Daten in einem einzigen Prozess erfasst. Dann sendet ein Cron-Auftrag die erfassten Daten an die verbundenen Commerce-Services. In Datenexportprotokolleinträgen sind Feeds, die den alten Modus verwenden, mit `(legacy)` gekennzeichnet.
+- **Legacy-Exportmodus**: In diesem Modus werden Daten in einem einzigen Prozess erfasst. Dann sendet ein Cron-Auftrag die erfassten Daten an die verbundenen Commerce-Services. In Datenexportprotokolleinträgen sind Feeds, die den alten Modus verwenden, mit `(legacy)` gekennzeichnet.
 
 ## Synchronisierungstypen
 
@@ -100,11 +98,11 @@ Bei teilweiser Synchronisierung sendet der SaaS-Datenexport automatisch Aktualis
 Damit die partielle Synchronisierung funktioniert, benötigt die Commerce-Anwendung die folgende Konfiguration:
 
 - [Die Aufgabenplanung wird über Cron-Aufträge aktiviert](https://experienceleague.adobe.com/de/docs/commerce-operations/installation-guide/next-steps/configuration)
-- Alle SaaS-Datenexportindizierer sind im `Update by Schedule`-Modus konfiguriert.
+- Alle SaaS-Datenexportindizierer sind im Modus `Update by Schedule` konfiguriert.
 
 ### Synchronisierung fehlgeschlagener Elemente wiederholen {#retry-failed-items-sync}
 
-Die Synchronisierung fehlgeschlagener Elemente wiederholen verwendet einen separaten Prozess zum erneuten Senden von Elementen, die aufgrund von Fehlern während des Synchronisierungsprozesses nicht synchronisiert werden konnten, z. B. ein Anwendungsfehler, eine Netzwerkunterbrechung oder ein SaaS-Service-Fehler. Die `*_resend_failed_items` Cron-Aufträge in der `resync_failed_feeds_data_exporter` bearbeiten dies automatisch alle 5 Minuten.
+Die Synchronisierung fehlgeschlagener Elemente wiederholen verwendet einen separaten Prozess zum erneuten Senden von Elementen, die aufgrund von Fehlern während des Synchronisierungsprozesses nicht synchronisiert werden konnten, z. B. ein Anwendungsfehler, eine Netzwerkunterbrechung oder ein SaaS-Service-Fehler. Die `*_resend_failed_items` Cron-Aufträge in der Gruppe `resync_failed_feeds_data_exporter` behandeln dies automatisch alle 5 Minuten.
 
 ## Geplante Cron-Aufträge
 
@@ -125,17 +123,17 @@ Feed-Elemente werden als authentifizierte gzip-komprimierte JSON-Batches über H
 | Status-Code | Erneut versuchen? | Bedeutung |
 |-------------|--------|---------------------------------------------------------------------------------------------------------------------|
 | 200 | Nein | Erfolgreich akzeptiert |
-| 400 | Nein | Fehlerhafte Daten oder Validierungsfehler - Erfordert manuelle Untersuchung. `var/log/saas-export-errors.log` Details finden Sie. |
-| 429 | Ja | Ratenbegrenzungstreffer - Reduzieren der `thread_count` in [Exportverarbeitungseinstellungen](customize-export-processing.md) |
+| 400 | Nein | Fehlerhafte Daten oder Validierungsfehler - Erfordert manuelle Untersuchung. Details zu `var/log/saas-export-errors.log`. |
+| 429 | Ja | Ratenbeschränkung erreicht - `thread_count` in [Exportverarbeitungseinstellungen](customize-export-processing.md) reduzieren |
 | 5xx | Ja | SaaS-seitiger Fehler - automatischer erneuter Versuch |
 | 2 | Ja | Element ist für einen erneuten Versuch geplant |
 
-Zusätzlich zu Fehlern auf HTTP-Ebene werden Fehler auf Anwendungsebene, wie lokale Verarbeitungsfehler oder Netzwerkstörungen, auch für automatische erneute Versuche durch die `*_resend_failed_items` Cron-Aufträge geplant.
+Zusätzlich zu Fehlern auf HTTP-Ebene sind Fehler auf Anwendungsebene, wie lokale Verarbeitungsfehler oder Netzwerkstörungen, auch für automatische erneute Versuche durch die `*_resend_failed_items` Cron-Aufträge geplant.
 
-Überwachen Sie den Status der einzelnen Feeds über die Seite [[!UICONTROL Data Feed Sync Status]](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) in Commerce Admin.
+Überwachen Sie den Status pro Feed über die Seite [[!UICONTROL Data Feed Sync Status]](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) in Commerce Admin.
 
 >[!MORELIKETHIS]
 >
 > - [Synchronisierung verwalten](data-sync-manage.md) — Synchronisierungsstatus überprüfen und Feeds manuell neu synchronisieren.
-> - [Feed-Tabellenschema](reference/feed-table-reference.md) — Überprüfen Sie den Status und die Fehlerdetails auf Elementebene.
-> - [Leistung beim Datenexport verbessern](customize-export-processing.md) - Stimmen Sie die Batch-Größe und die Thread-Anzahl ab.
+> - [Feed-Tabellenschema](reference/feed-table-reference.md) — Prüfen Sie den Status und die Fehlerdetails auf Elementebene.
+> - [Leistung beim Datenexport verbessern](customize-export-processing.md) — Batch-Größe und Thread-Anzahl anpassen.
