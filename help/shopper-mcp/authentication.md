@@ -4,9 +4,9 @@ description: Ermöglichen Sie Käufern, sich von einem KI-Agenten bei ihrem [!DN
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 0a91b6c66de4d395b5fcda90166e63c2570c9304
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1591'
 ht-degree: 3%
 ---
 
@@ -177,7 +177,7 @@ Um Aktualisierungen anzuwenden, nachdem Sie Store-Ansichten hinzugefügt oder ge
 
 Um den MCP für Erstkäufer zu deaktivieren, klicken Sie auf **[!UICONTROL Deactivate]**.  Durch Deaktivieren wird Ihr Store nicht aus der Registrierung entfernt.
 
-Die Commerce Services-Connector-Umgebung bestimmt die Registrierung: Produktionsschlüssel werden in der Produktion veröffentlicht, Sandbox-Schlüssel werden in der Sandbox veröffentlicht.
+Die Commerce Services-Connector-Umgebung bestimmt die Registrierung: Produktionsschlüssel werden in der Produktion veröffentlicht, Sandbox-Schlüssel werden in der Sandbox veröffentlicht. Die Registrierungsendpunkte finden Sie unter [Endpunkte nach Region und Umgebung](connect.md#endpoints).
 
 ## Schritt 5: Überprüfen Sie die Einrichtung {#verify}
 

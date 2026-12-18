@@ -4,9 +4,9 @@ description: Registrieren Sie Ihren OAuth 2.0-Autorisierungs-Server und -Client 
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 22fcfefc59f343a04e289023495023c6b877f90f
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '2542'
+source-wordcount: '2548'
 ht-degree: 0%
 ---
 
@@ -72,11 +72,7 @@ Bei späteren Aufrufen mit derselben Sitzungs-ID wird das Token wiederverwendet.
 
 ### Endpunkte nach Umgebung {#endpoints}
 
-| Service | Produktion | Sandbox |
-| --- | --- | --- |
-| MCP-Server (Agenten) | `https://commerce-storefront.adobe.io/mcp` | `https://commerce-storefront-sandbox.adobe.io/mcp` |
-| MCP Registry GraphQL API | EU: `https://eu1.api.commerce.adobe.com/mcp-registry/api/graphql`<br>N.V.: `https://na1.api.commerce.adobe.com/mcp-registry/api/graphql` | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
-| MCP-Authentifizierungsserver-Callback | `https://commerce-merchandising-mcp-auth-server.adobe.io/oauth2/callback` | `https://commerce-merchandising-mcp-auth-server-sandbox.adobe.io/oauth2/callback` |
+Die Endpunkte „MCP Server“, „MCP Registry“ und „MCP Auth Server“ für jede Region und Umgebung finden Sie unter [Endpunkte nach Region und Umgebung](../connect.md#endpoints).
 
 >[!TIP]
 >
