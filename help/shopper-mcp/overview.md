@@ -6,7 +6,7 @@ feature: Storefront, Integration
 recommendations: noCatalog
 product_v2:
   - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
-    internal-label: Commerce on Prem
+    internal-label: Commerce
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
   - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1e9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 62592cc7a81ed0c52f9b675f069a1401e60645d6
+source-git-commit: 006b1c7eca1622f6e8eb4695a8df175de262fa99
 workflow-type: tm+mt
-source-wordcount: '660'
-ht-degree: 1%
+source-wordcount: '725'
+ht-degree: 0%
 ---
 
 # MCP-Server-Übersicht
@@ -60,7 +60,7 @@ Die Tools und Abhängigkeiten der einzelnen Szenarien finden Sie in der [Tools-R
 
 Das folgende Video zeigt einen Demo-Shopping-Assistenten, der den Shopper-MCP-Server verwendet, um die Produkterkennung, die Warenkorbverwaltung und den Checkout in einem Gespräch zusammenzuführen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492321?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/3492285)
 
 ## Verfügbarkeit nach Bereitstellung {#availability}
 
@@ -77,9 +77,11 @@ Die Verfügbarkeit der Tools hängt auch von der Aktivierung der Funktionen und 
 
 | Bereitstellung | Unterstützte Regionen | Andere Regionen |
 | --- | --- | --- |
-| [!DNL Adobe Commerce as a Cloud Service] | Nordamerika (NA) und Europäische Union (EU) | Demnächst verfügbar |
-| [!DNL Adobe Commerce Optimizer] | Nordamerika (NA) und Europäische Union (EU) | Demnächst verfügbar |
+| [!DNL Adobe Commerce as a Cloud Service] | Nordamerika (NA), Europäische Union (EU), Australien (AU), Großbritannien (UK), Singapur (SG), Indien (IN) und Japan (JP) | Demnächst verfügbar |
+| [!DNL Adobe Commerce Optimizer] | Nordamerika (NA), Europäische Union (EU), Australien (AU), Großbritannien (UK), Singapur (SG), Indien (IN) und Japan (JP) | Demnächst verfügbar |
 | [!DNL Adobe Commerce] in der Cloud-Infrastruktur oder lokal | Nordamerika (NA) | Alle Regionen führen nach Nordamerika |
+
+Checkout- und Zahlungstools sind nur in Nordamerika (NA), der Europäischen Union (EU), Großbritannien (UK), Singapur (SG) und Australien (AU) für den frühzeitigen Zugang verfügbar. Sie sind in Indien (IN) und Japan (JP) noch nicht verfügbar, auch nicht für einen frühen Zugang. Siehe [Frühzeitiger Zugriff](early-access.md#regions).
 
 ## Erste Schritte {#get-started}
 
@@ -95,6 +97,6 @@ Auf [!DNL Adobe Commerce] in der Cloud-Infrastruktur oder On-Premise und [!DNL A
 
 ## Verwandte Dokumentation {#related}
 
-- [&#x200B; [!DNL Adobe Brand Concierge]  mit Commerce integrieren](/help/comm-bc-integration/overview.md)
+- [ [!DNL Adobe Brand Concierge]  mit Commerce integrieren](/help/comm-bc-integration/overview.md)
 - [Einrichten von Commerce-Services](/help/information-center/implementation-guides/set-up-commerce-services.md)
 - [Schaufenster](/help/information-center/storefronts/overview.md)

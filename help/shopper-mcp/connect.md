@@ -4,9 +4,9 @@ description: Verbinden Sie einen MCP-Client mit dem MCP-Server von Shopper, inde
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f6aecbdb07afd8915c004d0988a60c9dc91227b4
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '710'
+source-wordcount: '823'
 ht-degree: 1%
 ---
 
@@ -17,7 +17,7 @@ Verbinden Sie Ihren MCP-Client mit dem MCP Server-Endpunkt von Shopper, der Ihre
 ## Bevor Sie beginnen {#before-you-begin}
 
 - Vergewissern Sie sich, dass Ihre Bereitstellung die [Voraussetzungen](prerequisites.md) erfüllt.
-- Richten Sie für die Tools „Warenkorb“, „Bestellung“ und „Konto“ [die Kundenauthentifizierung ein](authentication.md). Richten Sie am [!DNL Adobe Commerce Optimizer] [&#x200B; die Shopper-Authentifizierung für benutzerdefinierte Tools ein](authentication/aco-merchant.md).
+- Richten Sie für die Tools „Warenkorb“, „Bestellung“ und „Konto“ [die Kundenauthentifizierung ein](authentication.md). Richten Sie am [!DNL Adobe Commerce Optimizer] [ die Shopper-Authentifizierung für benutzerdefinierte Tools ein](authentication/aco-merchant.md).
 - Verwenden Sie einen MCP-Client, der HTTP POST und JSON-RPC 2.0 unterstützt.
 - Beginnen Sie in einer Nicht-Produktionsumgebung.
 
@@ -42,6 +42,31 @@ Verwenden Sie den Endpunkt, der Ihrem Mandanten und Ihrer Umgebung zugewiesen is
 | [!DNL Adobe Commerce as a Cloud Service] (`<cell-id>` ist Ihre Region, z. B. `na1`) | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
 | [!DNL Adobe Commerce Optimizer] (Produktion) | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce Optimizer] (Sandbox) | `https://commerce-storefront-sandbox.adobe.io/mcp` |
+
+### Endpunkte nach Region und Umgebung {#endpoints}
+
+[!DNL Adobe Commerce as a Cloud Service] und [!DNL Adobe Commerce Optimizer] verwenden die folgenden MCP-Registry- und MCP-Auth-Server-Endpunkte für die Kundenauthentifizierung. Informationen zum MCP Server-Endpunkt von Shopper finden Sie in der Tabelle in diesem Schritt.
+
+| Service | Produktion | Sandbox |
+| --- | --- | --- |
+| MCP Registry GraphQL API | `https://<region>1.api.commerce.adobe.com/mcp-registry/api/graphql`, wobei `<region>` der aus zwei Buchstaben bestehende Code Ihrer Region ist. Siehe [MCP-Registry-Endpunkte nach Region](#registry-endpoints). | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| MCP-Authentifizierungsserver-Callback | `https://commerce-merchandising-mcp-auth-server.adobe.io/oauth2/callback` | `https://commerce-merchandising-mcp-auth-server-sandbox.adobe.io/oauth2/callback` |
+
+Sandbox-Umgebungen sind nur in Nordamerika (NA) verfügbar, sodass jede Region die Sandbox-Endpunkte in Nordamerika verwendet.
+
+#### MCP Registry-Endpunkte nach Region {#registry-endpoints}
+
+Verwenden Sie den Produktions-Endpunkt für die Region Ihres Mandanten:
+
+| Region | Produktions-MCP-Registry-GraphQL-API |
+| --- | --- |
+| Nordamerika (NA) | `https://na1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Europäische Union (EU) | `https://eu1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Vereinigtes Königreich (UK) | `https://uk1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Singapur (SG) | `https://sg1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Australien (AU) | `https://au1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Indien (IN) | `https://in1.api.commerce.adobe.com/mcp-registry/api/graphql` |
+| Japan (MP) | `https://jp1.api.commerce.adobe.com/mcp-registry/api/graphql` |
 
 ## Schritt 3: Erfassen Sie die Kopfzeilenwerte {#headers}
 

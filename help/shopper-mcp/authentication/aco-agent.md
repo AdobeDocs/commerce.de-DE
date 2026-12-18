@@ -4,9 +4,9 @@ description: Integrieren Sie Ihren KI-Agenten mit der MCP-Registrierung, senden 
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1085'
+source-wordcount: '1091'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,7 @@ Informationen zur Funktionsweise des Flusses und den Einstellungen des Händlers
 - Sie haben einen Ort, an dem Sie geheime Daten speichern können (den Agenten-API-Schlüssel), z. B. einen Geheim-Manager.
 - Vom Händler erhalten Sie die Mandanten-ID (`X-Environment-Id`) und die Ansicht-ID (`X-View-Id`).
 
-Unter [Endpunkte nach Umgebung](aco-merchant.md#endpoints) finden Sie die URLs für den MCP-Server und die MCP-Registrierung.
+Die URLs für den MCP-Server und die MCP-Registry finden Sie unter [Endpunkte abrufen](../connect.md#get-endpoint) und [Endpunkte nach Region und Umgebung abrufen](../connect.md#endpoints).
 
 ## Schritt 1: Registrieren des Agenten {#register-agent}
 

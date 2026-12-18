@@ -4,9 +4,9 @@ description: Sehen Sie sich die Tools für Produkterkennung, Warenkorbverwaltung
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f67470cdd954f660eb4cb0b6e591aff2a88206dc
+source-git-commit: afadc9ce864a922e23ec7931137ee6442e2d87e5
 workflow-type: tm+mt
-source-wordcount: '966'
+source-wordcount: '997'
 ht-degree: 0%
 ---
 
@@ -48,7 +48,7 @@ Senden Sie für Mandanten mit einem OAuth 2.0-Client in der MCP-Registrierung st
 
 ## Checkout und Zahlung {#checkout}
 
-Checkout- und Zahlungs-Tools sind in [Early Access](early-access.md).
+Für den [Early Access](early-access.md) stehen Checkout- und Zahlungs-Tools nur in Nordamerika (NA), der Europäischen Union (EU), Großbritannien (UK), Singapur (SG) und Australien (AU) zur Verfügung. Sie sind in Indien (IN) und Japan (JP) noch nicht verfügbar. Siehe [Regionale Verfügbarkeit](early-access.md#regions).
 
 | Tool | Zweck | Abhängigkeit oder Hinweis |
 | --- | --- | --- |
