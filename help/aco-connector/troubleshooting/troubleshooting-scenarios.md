@@ -1,6 +1,6 @@
 ---
-title: Fehlerbehebungsszenarien für die [!DNL Adobe Commerce Optimizer Connector]
-description: Diagnostizieren und beheben Sie unerwartetes Verhalten in [!DNL Adobe Commerce Optimizer Connector], das durch eine falsche Konfiguration oder Fehlinterpretation von Synchronisierungsergebnissen verursacht wurde.
+title: Fehlerbehebungsszenarien für [!DNL Adobe Commerce Optimizer Connector]
+description: Diagnostizieren und beheben Sie unerwartetes Verhalten in [!DNL Adobe Commerce Optimizer Connector], das durch eine falsche Konfiguration oder Interpretation von Synchronisierungsergebnissen verursacht wurde.
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 feature: Integration, Configuration
@@ -37,31 +37,31 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 012ab087be50faf10a24cae58a9adc4b46ef7a08
 workflow-type: tm+mt
-source-wordcount: '646'
+source-wordcount: '703'
 ht-degree: 0%
 ---
 
-# Fehlerbehebungsszenarien für die [!DNL Adobe Commerce Optimizer Connector]
+# Fehlerbehebungsszenarien für [!DNL Adobe Commerce Optimizer Connector]
 
-Auf dieser Seite werden Verhaltensweisen beschrieben, die Sie beim Arbeiten mit den [!DNL Adobe Commerce Optimizer Connector] beobachten können und die normalerweise durch eine falsche Konfiguration oder Interpretation von Synchronisierungsergebnissen verursacht werden. Verwenden Sie die folgenden Beschreibungen, um die Grundursache zu identifizieren und die entsprechende Lösung anzuwenden.
+Auf dieser Seite werden Verhaltensweisen beschrieben, die Sie bei der Arbeit mit den [!DNL Adobe Commerce Optimizer Connector] beobachten können und die normalerweise durch eine falsche Konfiguration oder Interpretation der Synchronisierungsergebnisse verursacht werden. Verwenden Sie die folgenden Beschreibungen, um die Grundursache zu identifizieren und die entsprechende Lösung anzuwenden.
 
 ## Der Feedstatus zeigt „Erfolg“ an, aber die Daten sind in [!DNL Adobe Commerce Optimizer] nicht sichtbar
 
-**Problem:** Die **[!UICONTROL Data Feed Sync Status]** meldet eine erfolgreiche Synchronisierung, aber Produkte, Preise usw. werden in [!DNL Adobe Commerce Optimizer] nicht wie erwartet angezeigt.
+**Problem:** Die Seite **[!UICONTROL Data Feed Sync Status]** meldet eine erfolgreiche Synchronisierung, aber Produkte, Preise usw. werden in [!DNL Adobe Commerce Optimizer] nicht wie erwartet angezeigt.
 
-**Ursache:** Ein erfolgreicher Feed-Status bedeutet, dass die Daten vom Aufnahme-Endpunkt akzeptiert wurden und nicht, dass die Übertragung durch [!DNL Adobe Commerce Optimizer] abgeschlossen ist. Die Vermehrung kann mehrere Minuten nach der Aufnahme dauern.
+**Ursache:** Ein erfolgreicher Feed-Status bedeutet, dass die Daten vom Aufnahme-Endpunkt akzeptiert wurden und nicht, dass die Weiterleitung an [!DNL Adobe Commerce Optimizer] abgeschlossen ist. Nicht zwischengespeicherte Abfragen spiegeln Aktualisierungen in der Regel innerhalb von 3 Minuten wider. Es kann bis zu 20 Minuten dauern, bis über eine Storefront oder einen CDN-Cache bereitgestellte Änderungen angezeigt werden.
 
 **Lösung:**
 
-- Warten Sie einige Minuten und aktualisieren Sie die [!DNL Adobe Commerce Optimizer].
-- Vergewissern Sie sich, dass die in [!DNL Adobe Commerce] konfigurierte Mandanten-ID mit der [!DNL Commerce Optimizer] Umgebung übereinstimmt, die Sie überprüfen.
-- Überprüfen Sie, ob [&#x200B; richtige (](../../optimizer/setup/catalog-sources.md)) oder das richtige Preisbuch in [!DNL Commerce Optimizer] ausgewählt ist.
+- Warten Sie bis zu 20 Minuten für die Übertragung und für das Aktualisieren eines Storefront- oder CDN-Cache und laden Sie dann die Ansicht [!DNL Adobe Commerce Optimizer] neu. Nicht zwischengespeicherte Abfragen werden in der Regel innerhalb von 3 Minuten aktualisiert. Wenn die Daten nach 20 Minuten noch fehlen, fahren Sie mit den unten stehenden Prüfungen fort und öffnen Sie ein Support-Ticket, falls das Problem nicht behoben wurde.
+- Vergewissern Sie sich, dass die in [!DNL Adobe Commerce] konfigurierte Mandanten-ID mit der [!DNL Commerce Optimizer]-Umgebung übereinstimmt, die Sie überprüfen.
+- Überprüfen Sie, ob die richtige [Katalogquelle](../../optimizer/setup/catalog-sources.md) (Shop-Ansicht-Code) oder das richtige Preisbuch in [!DNL Commerce Optimizer] ausgewählt ist.
 
 ## Produkte fehlen im exportierten Katalog
 
-**Problem** Einige Produkte werden nach einer vollständigen Katalogsynchronisierung nicht in [!DNL Adobe Commerce Optimizer] angezeigt.
+**Problem:** Einige Produkte werden nach einer vollständigen Katalogsynchronisierung nicht in [!DNL Adobe Commerce Optimizer] angezeigt.
 
 **Ursache:** Wenn die Validierung von Produkten beim Export fehlschlägt, werden sie nicht synchronisiert. Produkte, die deaktiviert oder im Katalog nicht sichtbar sind, werden von der Produkt-API nicht zurückgegeben.
 
@@ -69,24 +69,24 @@ Auf dieser Seite werden Verhaltensweisen beschrieben, die Sie beim Arbeiten mit 
 
 - Vergewissern Sie sich, dass die betroffenen Produkte der Website zugewiesen sind und die Store-Ansicht als Katalogquelle verwendet wird.
 - Vergewissern Sie sich, dass die Produkte aktiviert sind und auf eine Sichtbarkeit eingestellt sind, die Kataloglisten enthält.
-- Überprüfen Sie die Fehlerdetails pro Element für den Katalog-Feed unter **[!UICONTROL System]** > **[!UICONTROL Data Transfer]** > **[!UICONTROL Data Feed Sync Status]**.
+- Überprüfen Sie die Fehlerdetails pro Element für den Katalog-Feed in **[!UICONTROL System]** > **[!UICONTROL Data Transfer]** > **[!UICONTROL Data Feed Sync Status]**.
 
 ## Preise sind falsch oder fehlen in [!DNL Adobe Commerce Optimizer]
 
-**Problem:** Produkte werden in [!DNL Adobe Commerce Optimizer] angezeigt, zeigen aber keinen Preis an, der mit [Produkte - GraphQL-](https://developer.adobe.com/commerce/services/reference/graphql/#products){target="_blank"}) zurückgegeben wurde, oder der Preis stimmt nicht mit dem überein, was in [!DNL Adobe Commerce] konfiguriert ist.
+**Problem:** Produkte erscheinen in [!DNL Adobe Commerce Optimizer], zeigen aber keinen Preis an, der mit [Produkten zurückgegeben wurde, die GraphQL-Abfrage](https://developer.adobe.com/commerce/services/reference/graphql/#products){target="_blank"}, oder der Preis stimmt nicht mit dem überein, was in [!DNL Adobe Commerce] konfiguriert ist.
 
-**Ursache:** Der Preisbuchfeed verwendet einen Bereich, der einer bestimmten Website und Kundengruppe zugeordnet ist. Eine falsche Konfiguration [Katalogansicht](../../optimizer/setup/catalog-view.md) kann zu fehlenden oder falschen Preisen führen.
+**Ursache:** Der Preisbuchfeed verwendet einen Bereich, der einer bestimmten Website und Kundengruppe zugeordnet ist. Eine falsche Konfiguration der [Katalogansicht](../../optimizer/setup/catalog-view.md) kann zu fehlenden oder falschen Preisen führen.
 
 **Lösung:**
 
 - Stellen Sie sicher, dass die Website in der Exportkonfiguration des Connectors für die Synchronisierung konfiguriert ist. Siehe [Anpassen der Datenexportkonfiguration](../get-started.md#customize-the-commerce-scopes-export-configuration).
-- Vergewissern Sie sich, dass die in [!DNL Commerce Optimizer] verwendete Preisbuch-ID in der Konfiguration [Katalogansicht](../../optimizer/setup/catalog-view.md){target="_blank"} vorhanden ist, die für die Produktabfrage verwendet wird.
+- Vergewissern Sie sich, dass die in [!DNL Commerce Optimizer] verwendete Preisbuch-ID in der Konfiguration [Katalogansicht](../../optimizer/setup/catalog-view.md){target="_blank"} vorhanden ist, die zur Durchführung der Produktabfrage verwendet wird.
 
 ## Storefront-Anfragen geben einen Fehler „Zugriff verweigert“ zurück oder Katalogdaten verschwinden vollständig
 
-**Problem** Anfragen an die Merchandising-API für eine Katalogansicht, die zuvor zurückgegebene Daten zurückgegeben hat, schlagen jetzt mit einem `access-key-invalid` Fehler fehl oder eine funktionierende Storefront zeigt keine Katalogdaten mehr an.
+**Problem:** Anfragen an die Merchandising-API für eine Katalogansicht, die zuvor zurückgegebene Daten zurückgegeben hat, schlagen jetzt mit einem `access-key-invalid` Fehler fehl oder eine funktionierende Storefront zeigt keine Katalogdaten mehr an.
 
-**Ursache:** In der Katalogansicht ist [Katalogschutz](../../optimizer/setup/private-catalog-view.md) aktiviert, und entweder fehlt in der Anfrage die erforderliche `AC-Catalog-View-Access-Token`-Kopfzeile oder alle der Ansicht zugewiesenen eingeschränkten Zugriffsschlüssel sind abgelaufen. Die [!DNL Adobe Commerce Optimizer Connector] erstellt, weist eingeschränkte Zugriffsschlüssel nicht automatisch zu und dreht sie nicht. Die Schlüsselverwaltung erfolgt vollständig durch Ihre Client-Anwendung.
+**Ursache:** Für die Katalogansicht ist [Katalogschutz](../../optimizer/setup/private-catalog-view.md) aktiviert, und entweder fehlt der Anfrage die erforderliche `AC-Catalog-View-Access-Token`-Kopfzeile oder alle der Ansicht zugewiesenen eingeschränkten Zugriffsschlüssel sind abgelaufen. Das [!DNL Adobe Commerce Optimizer Connector] erstellt, weist eingeschränkte Zugriffsschlüssel nicht automatisch zu und dreht sie nicht. Die Schlüsselverwaltung wird vollständig von Ihrer Client-Anwendung übernommen.
 
 **Lösung:**
 
@@ -95,15 +95,15 @@ Auf dieser Seite werden Verhaltensweisen beschrieben, die Sie beim Arbeiten mit 
 
 ## Daten in [!DNL Adobe Commerce Optimizer] werden nach der Synchronisierung überschrieben oder unerwartet geändert
 
-**Problem** Datenänderungen, die direkt in [!DNL Adobe Commerce Optimizer] von einem externen System (z. B. einem PIM oder ERP) angewendet werden, gehen verloren oder werden rückgängig gemacht, nachdem der Connector eine Synchronisierung ausgeführt hat.
+**Problem:** Datenänderungen, die von einem externen System (z. B. einem PIM oder ERP) direkt in [!DNL Adobe Commerce Optimizer] angewendet werden, gehen verloren oder werden zurückgesetzt, nachdem der Connector eine Synchronisierung ausgeführt hat.
 
-**Ursache:** Wenn andere Systeme als [!DNL Adobe Commerce] direkt in [!DNL Adobe Commerce Optimizer] schreiben, z. B. ein PIM oder ein anderes externes System, können Datenkonflikte auftreten. Der Connector synchronisiert *auf eine Weise* von [!DNL Adobe Commerce] nach [!DNL Adobe Commerce Optimizer] und synchronisiert keine Änderungen zurück nach [!DNL Adobe Commerce]. Folglich werden direkt in [!DNL Adobe Commerce Optimizer] geschriebene Daten nicht in [!DNL Adobe Commerce] übernommen und können bei einer späteren Synchronisierung überschrieben werden.
+**Ursache:** Wenn andere Systeme als [!DNL Adobe Commerce] direkt in [!DNL Adobe Commerce Optimizer] schreiben, z. B. ein PIM oder ein anderes externes System, können Datenkonflikte auftreten. Der Connector synchronisiert Daten *unidirektional* von [!DNL Adobe Commerce] nach [!DNL Adobe Commerce Optimizer] und synchronisiert keine Änderungen zurück nach [!DNL Adobe Commerce]. Daher werden die direkt in [!DNL Adobe Commerce Optimizer] geschriebenen Daten nicht in [!DNL Adobe Commerce] angezeigt und können bei einer späteren Synchronisierung überschrieben werden.
 
 
 **Lösung:**
 
-Anstatt Katalogänderungen direkt in [!DNL Adobe Commerce Optimizer] zu schreiben, verwenden Sie [Katalogebenen](../../optimizer/setup/catalog-layer.md){target="_blank"}, um Änderungen außerhalb von [!DNL Adobe Commerce] anzuwenden. Mit Katalogschichten können externe Systeme Katalogdaten innerhalb von [!DNL Adobe Commerce Optimizer] anreichern oder überschreiben, ohne dass es zu Konflikten mit der Connector-Synchronisierung kommt.
+Anstatt Katalogänderungen direkt in [!DNL Adobe Commerce Optimizer] zu schreiben, verwenden Sie [Katalogebenen](../../optimizer/setup/catalog-layer.md){target="_blank"}, um Änderungen außerhalb von [!DNL Adobe Commerce] anzuwenden. Katalogebenen ermöglichen es externen Systemen, Katalogdaten innerhalb von [!DNL Adobe Commerce Optimizer] anzureichern oder zu überschreiben, ohne dass es zu Konflikten mit der Connector-Synchronisierung kommt.
 
-## Fehlerbehebungsszenarien für häufige [!DNL SaaS Data Export]
+## Fehlerbehebungsszenarien für häufige [!DNL SaaS Data Export] Probleme
 
-Informationen zu Problemen im Zusammenhang mit den zugrunde liegenden [!DNL SaaS Data Export], die sich auf den Connector auswirken können, finden Sie [Fehlerbehebung für Szenarien [!DNL SaaS Data Export]](../../data-export/troubleshooting/troubleshooting-scenarios.md).
+Probleme im Zusammenhang mit dem zugrunde liegenden [!DNL SaaS Data Export], die sich auf den Connector auswirken können, finden Sie unter [Fehlerbehebungsszenarien für [!DNL SaaS Data Export]](../../data-export/troubleshooting/troubleshooting-scenarios.md).
