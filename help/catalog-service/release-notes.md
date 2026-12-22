@@ -77,7 +77,7 @@ Unterstützung wird für die neueste Version bereitgestellt. Versionshinweise f�
 
 **Veröffentlichungsdatum**: 7. August 2026
 
-![Es wurde ein Problem mit der GraphQL-Abfrage `products` behoben, bei der das Feld `title` für anpassbare Optionen (`inputOptions` und `options`) fälschlicherweise `null` anstelle des eigenen Titels der Option zurückgab, wenn das Feld `sku` der Option leer oder nicht indiziert war. <!--DATA-7304-->](../assets/fix.svg)
+!&lbrack;Es wurde ein Problem mit der GraphQL-Abfrage `products` behoben, bei der das Feld `title` für anpassbare Optionen (`inputOptions` und `options`) fälschlicherweise `null` anstelle des eigenen Titels der Option zurückgab, wenn das Feld `sku` der Option leer oder nicht indiziert war. <!--DATA-7304-->&rbrack;(../assets/fix.svg)
 
 ### Juli 2026
 
@@ -333,7 +333,7 @@ Gilt für:
 ![Korrigieren Sie](../assets/fix.svg) Verbesserungen auf Systemebene und in der Infrastruktur, um Sicherheit, Leistung und Stabilität zu verbessern.<!--DATA-5732-->
 
 <!-- v1.33 -->
-![Die ](../assets/fix.svg)-Infrastruktur unterstützt jetzt extrem große Kataloge (bis zu ~440 Millionen SKUs), ohne dass sich dies auf die vorhandene Arbeitslast auswirkt.
+![Die &#x200B;](../assets/fix.svg)-Infrastruktur unterstützt jetzt extrem große Kataloge (bis zu ~440 Millionen SKUs), ohne dass sich dies auf die vorhandene Arbeitslast auswirkt.
 
 ### März 2025
 
@@ -577,7 +577,7 @@ Der ![neue](../assets/new.svg) Katalog-Service unterstützt jetzt die [`recommen
 [!BADGE Unterstützt]{type=Informative tooltip="Unterstützt"} Adobe Commerce-Versionen 2.4.x und neuer
 
 ![Neu](../assets/new.svg) Das Onboarding wurde vereinfacht und verbessert.
-![Neue ](../assets/new.svg) Kunden-Sandbox-Endpunkte stehen für Vorproduktionstests zur Verfügung.
+![Neue &#x200B;](../assets/new.svg) Kunden-Sandbox-Endpunkte stehen für Vorproduktionstests zur Verfügung.
 ![Neue](../assets/new.svg) Unterstützung für virtuelle Produkte hinzugefügt.
 ![Fehlerbehebung](../assets/fix.svg) API-Skalierbarkeit und Leistungsverbesserungen.
 
@@ -677,7 +677,7 @@ Aktualisierungen des PHP-Metapakets des Katalog-Services (`magento/catalog-servi
 
 [!BADGE Unterstützt]{type=Informative tooltip="Unterstützt"} Adobe Commerce-Versionen 2.4.4 und neuer
 
-![Neue ](../assets/new.svg) **Datendienst-Upgrade**-`magento/data-services`-Abhängigkeit aktualisiert auf ^8.0.0. Überprüfen Sie vor dem Upgrade die Verwendung der Umgebung und der benutzerdefinierten Data Services-API auf Kompatibilität mit 8.x.
+![Neue &#x200B;](../assets/new.svg) **Datendienst-Upgrade**-`magento/data-services`-Abhängigkeit aktualisiert auf ^8.0.0. Überprüfen Sie vor dem Upgrade die Verwendung der Umgebung und der benutzerdefinierten Data Services-API auf Kompatibilität mit 8.x.
 
 ![Neue](../assets/new.svg) aktualisierte Version und Metadaten für Version 3.3.0.
 
@@ -687,7 +687,7 @@ Aktualisierungen des PHP-Metapakets des Katalog-Services (`magento/catalog-servi
 
 [!BADGE Unterstützt]{type=Informative tooltip="Unterstützt"} Adobe Commerce-Versionen 2.4.4 und neuer
 
-![Neue ](../assets/new.svg) Version und Metadaten für 3.2.0 aktualisiert. Keine weiteren Abhängigkeitsänderungen.
+![Neue &#x200B;](../assets/new.svg) Version und Metadaten für 3.2.0 aktualisiert. Keine weiteren Abhängigkeitsänderungen.
 
 ### Version v3.1.0
 
