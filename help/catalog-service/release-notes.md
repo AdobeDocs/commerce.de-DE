@@ -91,7 +91,7 @@ Unterstützung wird für die neueste Version bereitgestellt. Versionshinweise f�
 **Veröffentlichungsdatum**: 20. Mai 2026
 <!-- v1.55 -->
 
-![Neu](../assets/new.svg) Erzwungenes Limit von maximal 100 SKUs pro Anfrage für Adobe Commerce- und Adobe Commerce as a Cloud Service-Clients gemäß [dokumentierten Limits und Limits](https://experienceleague.adobe.com/en/docs/commerce/optimizer/boundaries-limits).
+![Neu](../assets/new.svg) Erzwungenes Limit von maximal 100 SKUs pro Anfrage für Adobe Commerce- und Adobe Commerce as a Cloud Service-Clients gemäß [dokumentierten Limits und Limits](https://experienceleague.adobe.com/de/docs/commerce/optimizer/boundaries-limits).
 <!--DATA-7163-->
 
 **Veröffentlichungsdatum**: 13. Mai 2026
@@ -111,7 +111,7 @@ Unterstützung wird für die neueste Version bereitgestellt. Versionshinweise f�
 <!--v1.52-->
 
 ![Neu](../assets/new.svg) Erzwungenes Limit von maximal 100 SKUs pro Anfrage für Adobe Commerce Optimizer und Adobe Commerce as a Cloud Service
-Clients gemäß [dokumentierten Beschränkungen und Grenzen](https://experienceleague.adobe.com/en/docs/commerce/optimizer/boundaries-limits). <!--DATA-7156-->
+Clients gemäß [dokumentierten Beschränkungen und Grenzen](https://experienceleague.adobe.com/de/docs/commerce/optimizer/boundaries-limits). <!--DATA-7156-->
 
 **Veröffentlichungsdatum**: 17. April 2026
 <!--v1.51-->
@@ -295,7 +295,7 @@ Gilt für:
 **Veröffentlichungsdatum**: 20. Juni 2025
 <!-- v1.37 -->
 
-![Neu](../assets/new.svg) **Hierarchische Preisbuchkonfiguration** - Präzise Preisbereiche für über- und untergeordnete Preisbücher. Berechnungen berücksichtigen Hierarchie und übernommene Regeln; reduziert Preisfehler, wenn mehrere Preisbücher verknüpft sind. Nur Adobe Commerce Optimizer. Siehe [Preisbücher](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/pricebooks).
+![Neu](../assets/new.svg) **Hierarchische Preisbuchkonfiguration** - Präzise Preisbereiche für über- und untergeordnete Preisbücher. Berechnungen berücksichtigen Hierarchie und übernommene Regeln; reduziert Preisfehler, wenn mehrere Preisbücher verknüpft sind. Nur Adobe Commerce Optimizer. Siehe [Preisbücher](https://experienceleague.adobe.com/de/docs/commerce/optimizer/setup/pricebooks).
 
 ![Neue](../assets/new.svg) **Schlüssel ohne Unterscheidung der Groß-/Kleinschreibung**—Bei Schlüsselsuchen in Abfragen wird jetzt nicht mehr zwischen Groß-/Kleinschreibung unterschieden, wodurch Fehler durch Schlüsselschreibungen reduziert werden. <!--DATA-6494, DCAT-2495-->
 
@@ -432,7 +432,7 @@ Das ![neue](../assets/new.svg) GraphQL-Schema enthält jetzt `lastModifiedAt` in
 
 <!--DATA-5033-->
 
-![Korrektur](../assets/fix.svg) Es wurde Unterstützung für Produktpreise mit bis zu 16 Stellen und 4 Dezimalstellen hinzugefügt. Synchronisieren Sie über das [Daten-Management-Dashboard](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard) oder [CLI](../data-export/data-export-cli-commands.md) neu, um Aktualisierungen anzuwenden.
+![Korrektur](../assets/fix.svg) Es wurde Unterstützung für Produktpreise mit bis zu 16 Stellen und 4 Dezimalstellen hinzugefügt. Synchronisieren Sie über das [Daten-Management-Dashboard](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard) oder [CLI](../data-export/data-export-cli-commands.md) neu, um Aktualisierungen anzuwenden.
 <!--DATA-5033-->
 
 #### Bekannte Einschränkungen
@@ -469,7 +469,7 @@ Weitere Informationen und Beispiele finden Sie unter [Katalog-Service und API-Me
 
 [!BADGE Unterstützt]{type=Informative tooltip="Unterstützt"} Adobe Commerce-Versionen 2.4.4 und neuer
 
-![Neu](../assets/new.svg) Die [[!DNL Data Management Dashboard]](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard) ist jetzt für Datenströme (Produktempfehlungen, Live-Suche, Katalog-Service) verfügbar. Erfordert `catalog-service` Metapaket v3.1.0+.
+![Neu](../assets/new.svg) Die [[!DNL Data Management Dashboard]](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-dashboard) ist jetzt für Datenströme (Produktempfehlungen, Live-Suche, Katalog-Service) verfügbar. Erfordert `catalog-service` Metapaket v3.1.0+.
 
 **Veröffentlichungsdatum**: 13. Februar 2024
 <!-- v1.16 -->
@@ -667,7 +667,7 @@ Aktualisierungen des PHP-Metapakets des Katalog-Services (`magento/catalog-servi
 
 [!BADGE Unterstützt]{type=Informative tooltip="Unterstützt"} Adobe Commerce-Versionen 2.4.4 und neuer
 
-![Neu](../assets/new.svg) **Unterstützung für die Überwachung des Synchronisierungsstatus von Daten-Feeds**—Die Abhängigkeiten des Metapakets für den Katalog-Service wurden aktualisiert, um die Data Exporter Status-Erweiterung (`magento/module-data-exporter-status`) einzuschließen. Dies ermöglicht die [Überwachung des Synchronisierungsstatus von Daten-Feeds](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) über den Commerce-Administrator, ohne dass zusätzliche Installations- oder Konfigurationsschritte erforderlich sind
+![Neu](../assets/new.svg) **Unterstützung für die Überwachung des Synchronisierungsstatus von Daten-Feeds**—Die Abhängigkeiten des Metapakets für den Katalog-Service wurden aktualisiert, um die Data Exporter Status-Erweiterung (`magento/module-data-exporter-status`) einzuschließen. Dies ermöglicht die [Überwachung des Synchronisierungsstatus von Daten-Feeds](https://experienceleague.adobe.com/de/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) über den Commerce-Administrator, ohne dass zusätzliche Installations- oder Konfigurationsschritte erforderlich sind
 
 ![Neue](../assets/new.svg) Abhängigkeiten wurden aktualisiert, um die Kompatibilität zwischen dem Katalog-Service und Ihrem Commerce-Stack zu gewährleisten.
 
@@ -724,9 +724,9 @@ Jedes Mal, wenn Sie Composer zum Aktualisieren von `magento/catalog-service` ver
 
   - [Handbuch zum Katalog-Service](overview.md)
   - [Catalog Service GraphQL-API-Referenz](https://developer.adobe.com/commerce/webapi/graphql/schema/catalog-service/)
-  - [Adobe Commerce-Administratorhandbuch](https://experienceleague.adobe.com/en/docs/commerce-admin/user-guides/home)
+  - [Adobe Commerce-Administratorhandbuch](https://experienceleague.adobe.com/de/docs/commerce-admin/user-guides/home)
   - [Handbuch zu Adobe Commerce as a Cloud Service](../cloud-service/overview.md)
-  - [Handbuch zu Adobe Commerce in Cloud Manager](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/overview)
+  - [Handbuch zu Adobe Commerce in Cloud Manager](https://experienceleague.adobe.com/de/docs/commerce-on-cloud/user-guide/overview)
 
 - Für Projekte, die **Adobe Commerce Optimizer** oder **Adobe Commerce Optimizer Connector** verwenden, lesen Sie bitte die folgende Dokumentation:
 
