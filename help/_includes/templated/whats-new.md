@@ -1,7 +1,7 @@
 ---
-source-git-commit: fb52e7d90d83554e3ab9877acf26ca6e3f21f4d5
+source-git-commit: 7724a77cc15b3b82d7d904cb9535f1f6d1792ec4
 workflow-type: tm+mt
-source-wordcount: '2247'
+source-wordcount: '2074'
 ht-degree: 1%
 ---
 # Neue Vorlage
@@ -56,6 +56,3 @@ Diese Seite enthält die Änderungen, die in den letzten 60 Tagen vorgenommen wu
 | Es wurde ein Abschnitt [Versionshinweise](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/release-notes) hinzugefügt, in dem die neue Commerce Admin-Benutzeroberfläche in Unified Shell erläutert wird. | Größere Aktualisierung | [28. Oktober 2026](https://github.com/AdobeDocs/commerce.en/commit/deeb39e389025bc472e7a8e1502ad846b8844fa0) |
 | Produktions-[Versionshinweise](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/release-notes) für Adobe Commerce as a Cloud Service hinzugefügt. | Versionshinweise | [28. Oktober 2026](https://github.com/AdobeDocs/commerce.en/commit/602e3adbbe2e238c46b249ec9dd057a46e2b6456) |
 | Die Referenz [Datenexportprotokollcodes](https://experienceleague.adobe.com/de/docs/commerce/saas-data-export/logs-troubleshooting/log-codes-reference) wurde von der neuesten [Quellprotokollcodes.md](https://github.com/magento/commerce-data-export/blob/main/dev/tests/log-codes.md) aktualisiert. | Technisch | [26. Oktober 2026](https://github.com/AdobeDocs/commerce.en/commit/fd4ea4603999043844c786da3ab1e84fb8d4d4aa) |
-| Die Dokumentation zu <br/>Payment Services 2.17.0 enthält Anleitungen zu den optionalen [PayPal Express-Prüfungsseiten](https://experienceleague.adobe.com/de/docs/commerce/payment-services/payments-checkout/payments-options#paypal-express-review-page) und [Übererfassung](https://experienceleague.adobe.com/de/docs/commerce/payment-services/payments-checkout/manage/over-capture), einschließlich Konfigurations-, Berechtigungs- und Fakturierungs-Workflows. | Größere Aktualisierung | [23. Oktober 2026](https://github.com/AdobeDocs/commerce.en/commit/d2bcc58f34af50f26d4a4f082e5b3fc30089ab58) |
-| Das [Commerce Information Center](https://experienceleague.adobe.com/de/docs/commerce/information-center/overview) wurde hinzugefügt, ein neuer Ausgangspunkt für Kunden und Partner, um Adobe Commerce-Angebote zu erkunden, Implementierungsarchitekturen zu vergleichen und Migrationen und Integrationen zu planen. Enthält rollenbasierte Navigations- und Implementierungshandbücher für Storefronts, Zahlungen, Commerce-Services, AEM Assets, Adobe Commerce Optimizer, Sandbox-Umgebungen und Adobe Experience Platform sowie Links zu detaillierter Produktdokumentation. | Größere Aktualisierung, neues Thema | [21. Oktober 2026](https://github.com/AdobeDocs/commerce.en/commit/fcb3c575a9af82ee75408fba4b4fe7cee5dbffa4) |
-| Die Tabelle [Gemeinsame Verantwortung](https://experienceleague.adobe.com/de/docs/commerce/cloud-service/security/shared-responsibility) für Adobe Commerce as a Cloud Service wurde aktualisiert und enthält jetzt Adobe Managed Services. | Größere Aktualisierung | [21. Oktober 2026](https://github.com/AdobeDocs/commerce.en/commit/56bb1f5c9723842386af60afe5611c85213f4aeb) |
